@@ -515,5 +515,11 @@ window.ENGLISH_HISTORY = [
     topic: "Numbers, Counting and the Language of Mathematics（数字、计数与数学的语言）",
     articleTitle: "Numbers, Proof and the Language of Mathematics",
     words: ["arithmetic","numeral","digit","decimal","fraction","geometry","algebra","equation","theorem","calculate","computation","statistics","probability","integer","infinity","symmetry","pattern","quantity","abstract","logic","proof","axiom","variable","formula","abacus","tally","cipher","numeracy","mathematician","zero"]
+  },
+  {
+    date: "2026-11-28",
+    topic: "The Science of Flight: Birds, Airfoils and the Engineering of Aviation（飞行的科学：鸟类、翼型与航空工程）",
+    articleTitle: "How Birds and Machines Learned to Fly",
+    words: ["aerodynamics","lift","thrust","drag","airfoil","winglet","glide","soar","feather","plumage","talon","beak","nestling","fledgling","hover","propeller","cockpit","fuselage","altitude","ceiling","airship","balloon","glider","parachute","flapping","wingspan","buoyancy","stall","airframe","hangar"]
   }
 ];
