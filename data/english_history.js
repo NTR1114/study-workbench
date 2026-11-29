@@ -521,5 +521,11 @@ window.ENGLISH_HISTORY = [
     topic: "The Science of Flight: Birds, Airfoils and the Engineering of Aviation（飞行的科学：鸟类、翼型与航空工程）",
     articleTitle: "How Birds and Machines Learned to Fly",
     words: ["aerodynamics","lift","thrust","drag","airfoil","winglet","glide","soar","feather","plumage","talon","beak","nestling","fledgling","hover","propeller","cockpit","fuselage","altitude","ceiling","airship","balloon","glider","parachute","flapping","wingspan","buoyancy","stall","airframe","hangar"]
+  },
+  {
+    date: "2026-11-29",
+    topic: "Bones, Joints and the Biomechanics of the Human Body（骨骼、关节与人体生物力学）",
+    articleTitle: "The Living Framework: Bones, Joints and the Science of Movement",
+    words: ["biomechanics","skeletal","skull","cranium","spine","vertebra","rib","sternum","clavicle","pelvis","femur","patella","tibia","marrow","cartilage","joint","ligament","tendon","muscle","flexor","extensor","contraction","socket","hinge","pivot","fracture","sprain","dislocation","osteoporosis","brace"]
   }
 ];

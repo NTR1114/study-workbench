@@ -1,135 +1,135 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-11-28",
-  topic: "The Science of Flight: Birds, Airfoils and the Engineering of Aviation（飞行的科学：鸟类、翼型与航空工程）",
+  date: "2026-11-29",
+  topic: "Bones, Joints and the Biomechanics of the Human Body（骨骼、关节与人体生物力学）",
   article: {
-    title: "How Birds and Machines Learned to Fly",
-    titleCn: "鸟类与机器如何学会飞行",
+    title: "The Living Framework: Bones, Joints and the Science of Movement",
+    titleCn: "活的支架：骨骼、关节与运动的科学",
     paras: [
       {
-        en: "For millions of years, birds solved a problem that engineers still treat with respect: how to stay up without a runway. A bird's wing is not a flat board but a curved airfoil, shaped so that air moves faster above it than below. This difference produces lift, while the push of a feathered wing backward creates thrust. Gravity and drag pull in the opposite direction. When these four forces balance, the animal glides; when thrust exceeds drag, it climbs.",
-        cn: "数百万年来，鸟类解决了一个至今仍让工程师心生敬意的问题：如何在没有跑道的情况下留在空中。鸟的翅膀不是平平的板，而是弯曲的翼型，其形状使上方空气流动得比下方更快。这种差异产生升力，而长着羽毛的翅膀向后推动空气则产生推力。重力与阻力朝相反方向拉扯。当这四种力达到平衡时，鸟便滑翔；当推力超过阻力时，它就爬升。"
+        en: "Consider the body as a structure that grows and repairs itself. The skull, or cranium, shields the brain, while the spine is a column of stacked vertebrae. Each vertebra carries weight and protects the spinal cord. Each rib curves around the chest from the spine behind. The sternum sits at the front, and the clavicle braces the shoulder. The broad pelvis transfers upper-body weight to the legs. Nothing here is static: bone is living tissue, constantly remodelled.",
+        cn: "不妨把身体看作一种会生长、会自我修复的结构。颅骨保护大脑，脊柱则由一节节堆叠的椎骨构成。每节椎骨既承受重量，又保护脊髓。每一根肋骨从身后的脊柱出发，环抱胸腔。胸骨位于前方，锁骨撑起肩膀。宽阔的骨盆把上半身的重量传递到双腿。这里的一切都不是静止的：骨骼是活的组织，一直在不断重塑。"
       },
       {
-        en: "Not every bird flies the same way. A swift with a long wingspan can glide for hours, while a small warbler must flap continuously. Hummingbirds hover before a flower, beating their wings so quickly that they seem blurred. During migration, some species soar on warm air, saving energy by circling instead of flapping. Young nestlings practise short hops before they become fledglings, and their plumage hardens into reliable feathers. Even the talons and beak keep weight low.",
-        cn: "并非每只鸟都以同样的方式飞行。翼展很长的雨燕能滑翔数小时，而小小的莺却必须不停地拍翅。蜂鸟在花朵前悬停，翅膀振动得飞快，看上去一片模糊。迁徙期间，有些物种借暖空气翱翔，通过盘旋而非振翅来节省能量。幼雏在长成会飞的幼鸟之前，会练习短距离跳跃，它们的羽毛也逐渐变硬，成为可靠的飞羽。就连爪和喙也生得轻巧，以降低体重。"
+        en: "The femur, the longest bone, runs from hip to knee. The patella shields that joint, and the tibia carries the load down to the ankle. Inside these hollow cavities lies marrow, which produces blood cells. Where two bones meet, smooth cartilage reduces friction, and a tough capsule holds the joint together. Ligaments connect bone to bone, whereas tendons fasten muscle to bone. A flexor bends the limb and an extensor straightens it; their contraction is controlled by nerves.",
+        cn: "股骨是人体最长的骨头，从髋关节延伸到膝关节。髌骨保护着膝关节，胫骨则把负荷向下传到脚踝。这些中空腔隙里藏着骨髓，它负责制造血细胞。两块骨头相接之处，光滑的软骨减少摩擦，坚韧的关节囊把关节固定在一起。韧带把骨与骨相连，肌腱则把肌肉附着在骨上。屈肌使肢体弯曲，伸肌使它伸直；两者的收缩都由神经控制。"
       },
       {
-        en: "People watched birds for centuries before they built anything that could leave the ground. The first balloons rose because hot air was lighter than the air around them, a principle known as buoyancy. Airships added an engine and a steering fin, but they were slow and fragile. Real progress came with the fixed wing, the propeller and a light airframe. Inside the cockpit, instruments told the pilot the altitude and speed, while the fuselage carried passengers protected from the cold.",
-        cn: "在造出任何能离开地面的东西之前，人类观察鸟类已有数百年。最早的气球之所以升空，是因为里面的热空气比周围空气轻，这一原理称为浮力。飞艇增加了发动机和方向舵，但速度缓慢且脆弱。真正的进步来自固定机翼、螺旋桨和轻量化的机身结构。在驾驶舱内，仪表告诉飞行员高度与速度，而机身则载着不受寒冷侵袭的乘客。"
+        en: "Different joints permit different movements. The hip is a ball-and-socket joint: the rounded head of the femur turns inside a deep socket. The knee works more like a hinge, while the neck can pivot from side to side. Biomechanics studies these arrangements as levers, measuring the force muscles must produce to lift a weight. A small change in a joint angle can double the load on a tendon. Good posture is not merely aesthetic; it distributes force efficiently.",
+        cn: "不同的关节允许不同的运动。髋关节是球窝关节：股骨圆润的骨头在深深的关节窝里转动。膝关节更像合页，而颈部可以左右旋转。生物力学把这些结构当作杠杆来研究，测量肌肉举起重量时必须产生的力量。关节角度的微小变化，就可能让肌腱承受的负荷翻倍。因此，良好的姿势不只是为了好看，它还能有效地分散力量。"
       },
       {
-        en: "Modern aircraft owe much to biology. Winglets at the tips of wings reduce drag, just as a bird's separated feathers smooth the airflow. Engineers test shapes in simulations before a prototype leaves the hangar. A glider has no engine and must find rising air to stay aloft, while a parachute works by increasing drag. Safety depends on knowing when a wing may stall: at too steep an angle, lift suddenly disappears. New engines and cleaner fuels promise quieter, cleaner flight.",
-        cn: "现代飞机在很大程度上受益于生物学。翼尖的小翼能减小阻力，正如鸟儿彼此分开的羽毛能让气流平顺。在原型机离开机库之前，工程师已在模拟测试中检验各种外形。滑翔机没有发动机，必须找到上升气流才能停留在空中，而降落伞则是靠增大阻力发挥作用。安全的关键在于知道机翼何时可能失速：角度过陡时，升力会突然消失。新型发动机和更清洁的燃料有望带来更安静、更洁净的飞行。"
+        en: "Because bone is strong but not unbreakable, injuries are common. A fracture may heal in weeks, but a sprain tears a ligament and a dislocation forces a joint out of position. Doctors may immobilize the area with a brace or a splint until inflammation subsides. With age, density falls and osteoporosis makes bones porous and fragile. Regular weight-bearing exercise, adequate calcium and sunlight help bones calcify and stay supple. Modern scans can detect tiny fissures long before pain becomes severe.",
+        cn: "骨骼虽然坚固，却并非不可折断，因此损伤十分常见。骨折可能几周就能愈合，但扭伤会撕裂韧带，脱臼则会把关节推出正常位置。医生可能用支具或夹板固定受伤部位，直到炎症消退。随着年龄增长，骨密度下降，骨质疏松使骨骼变得多孔而脆弱。规律的负重运动、充足的钙和阳光有助于骨骼钙化并保持柔韧。现代扫描能在疼痛加剧之前很久就发现细小裂纹。"
       }
     ],
     glossary: [
-      { w: "airfoil", pos: "n.", p: "/ˈeəfɔɪl/", cn: "翼型；机翼剖面" },
-      { w: "lift", pos: "n.", p: "/lɪft/", cn: "升力；抬起" },
-      { w: "thrust", pos: "n.", p: "/θrʌst/", cn: "推力；推进力" },
-      { w: "drag", pos: "n.", p: "/dræɡ/", cn: "阻力；拖曳" },
-      { w: "glide", pos: "v.", p: "/ɡlaɪd/", cn: "滑翔；滑行" },
-      { w: "wingspan", pos: "n.", p: "/ˈwɪŋspæn/", cn: "翼展" },
-      { w: "hover", pos: "v.", p: "/ˈhɒvə(r)/", cn: "悬停；盘旋" },
-      { w: "soar", pos: "v.", p: "/sɔː(r)/", cn: "翱翔；急升" },
-      { w: "flapping", pos: "v.", p: "/ˈflæpɪŋ/", cn: "拍翅；振翅" },
-      { w: "nestlings", pos: "n.", p: "/ˈnestlɪŋz/", cn: "雏鸟（复数）" },
-      { w: "fledglings", pos: "n.", p: "/ˈfledʒlɪŋz/", cn: "刚会飞的幼鸟（复数）" },
-      { w: "plumage", pos: "n.", p: "/ˈpluːmɪdʒ/", cn: "羽毛（总称）" },
-      { w: "feathers", pos: "n.", p: "/ˈfeðəz/", cn: "羽毛（复数）" },
-      { w: "talons", pos: "n.", p: "/ˈtælənz/", cn: "猛禽的爪（复数）" },
-      { w: "beak", pos: "n.", p: "/biːk/", cn: "鸟喙" },
-      { w: "buoyancy", pos: "n.", p: "/ˈbɔɪənsi/", cn: "浮力" },
-      { w: "airships", pos: "n.", p: "/ˈeəʃɪps/", cn: "飞艇（复数）" },
-      { w: "propeller", pos: "n.", p: "/prəˈpelə(r)/", cn: "螺旋桨" },
-      { w: "airframe", pos: "n.", p: "/ˈeəfreɪm/", cn: "机身结构" },
-      { w: "cockpit", pos: "n.", p: "/ˈkɒkpɪt/", cn: "驾驶舱" },
-      { w: "altitude", pos: "n.", p: "/ˈæltɪtjuːd/", cn: "高度；海拔" },
-      { w: "fuselage", pos: "n.", p: "/ˈfjuːzəlɑːʒ/", cn: "机身" },
-      { w: "winglets", pos: "n.", p: "/ˈwɪŋləts/", cn: "翼梢小翼（复数）" },
-      { w: "airflow", pos: "n.", p: "/ˈeəfləʊ/", cn: "气流" },
-      { w: "hangar", pos: "n.", p: "/ˈhæŋə(r)/", cn: "机库" },
-      { w: "glider", pos: "n.", p: "/ˈɡlaɪdə(r)/", cn: "滑翔机" },
-      { w: "parachute", pos: "n.", p: "/ˈpærəʃuːt/", cn: "降落伞" },
-      { w: "stall", pos: "v.", p: "/stɔːl/", cn: "失速；停顿" }
+      { w: "cranium", pos: "n.", p: "/ˈkreɪniəm/", cn: "颅骨" },
+      { w: "vertebra", pos: "n.", p: "/ˈvɜːtɪbrə/", cn: "椎骨" },
+      { w: "rib", pos: "n.", p: "/rɪb/", cn: "肋骨" },
+      { w: "sternum", pos: "n.", p: "/ˈstɜːnəm/", cn: "胸骨" },
+      { w: "clavicle", pos: "n.", p: "/ˈklævɪkl/", cn: "锁骨" },
+      { w: "pelvis", pos: "n.", p: "/ˈpelvɪs/", cn: "骨盆" },
+      { w: "femur", pos: "n.", p: "/ˈfiːmə(r)/", cn: "股骨" },
+      { w: "patella", pos: "n.", p: "/pəˈtelə/", cn: "髌骨；膝盖骨" },
+      { w: "tibia", pos: "n.", p: "/ˈtɪbiə/", cn: "胫骨" },
+      { w: "marrow", pos: "n.", p: "/ˈmærəʊ/", cn: "骨髓" },
+      { w: "cartilage", pos: "n.", p: "/ˈkɑːtɪlɪdʒ/", cn: "软骨" },
+      { w: "joint", pos: "n.", p: "/dʒɔɪnt/", cn: "关节" },
+      { w: "ligament", pos: "n.", p: "/ˈlɪɡəmənt/", cn: "韧带" },
+      { w: "tendon", pos: "n.", p: "/ˈtendən/", cn: "肌腱" },
+      { w: "flexor", pos: "n.", p: "/ˈfleksə(r)/", cn: "屈肌" },
+      { w: "extensor", pos: "n.", p: "/ɪkˈstensə(r)/", cn: "伸肌" },
+      { w: "contraction", pos: "n.", p: "/kənˈtrækʃn/", cn: "收缩" },
+      { w: "socket", pos: "n.", p: "/ˈsɒkɪt/", cn: "关节窝；插座" },
+      { w: "hinge", pos: "n.", p: "/hɪndʒ/", cn: "合页；铰链关节" },
+      { w: "pivot", pos: "v.", p: "/ˈpɪvət/", cn: "旋转；以……为轴转动" },
+      { w: "biomechanics", pos: "n.", p: "/ˌbaɪəʊməˈkænɪks/", cn: "生物力学" },
+      { w: "fracture", pos: "n.", p: "/ˈfræktʃə(r)/", cn: "骨折；断裂" },
+      { w: "sprain", pos: "n.", p: "/spreɪn/", cn: "扭伤" },
+      { w: "dislocation", pos: "n.", p: "/ˌdɪsləʊˈkeɪʃn/", cn: "脱臼；错位" },
+      { w: "immobilize", pos: "v.", p: "/ɪˈməʊbɪlaɪz/", cn: "使固定；使不能活动" },
+      { w: "brace", pos: "n.", p: "/breɪs/", cn: "支具；支架" },
+      { w: "density", pos: "n.", p: "/ˈdensəti/", cn: "密度" },
+      { w: "osteoporosis", pos: "n.", p: "/ˌɒstɪəʊpəˈrəʊsɪs/", cn: "骨质疏松症" }
     ]
   },
   words: [
-    { w: "aerodynamics", pos: "n.", p: "/ˌeərəʊdaɪˈnæmɪks/", cn: "空气动力学", ex: "A basic understanding of aerodynamics explains why a curved wing produces lift.", exCn: "对空气动力学的基本理解能解释弯曲机翼为何产生升力。" },
-    { w: "lift", pos: "n.", p: "/lɪft/", cn: "升力；抬起", ex: "The wing generates lift as air passes over its curved surface.", exCn: "气流经过弯曲的翼面时，机翼便产生升力。" },
-    { w: "thrust", pos: "n.", p: "/θrʌst/", cn: "推力；推进力", ex: "The engine provides the thrust needed to overcome drag.", exCn: "发动机提供克服阻力所需的推力。" },
-    { w: "drag", pos: "n.", p: "/dræɡ/", cn: "阻力；拖曳", ex: "A streamlined shape reduces drag and saves fuel.", exCn: "流线型外形能减小阻力并节省燃料。" },
-    { w: "airfoil", pos: "n.", p: "/ˈeəfɔɪl/", cn: "翼型；机翼剖面", ex: "Engineers tested an airfoil inspired by the wing of a swift.", exCn: "工程师测试了一种受雨燕翅膀启发的翼型。" },
-    { w: "winglet", pos: "n.", p: "/ˈwɪŋlət/", cn: "翼梢小翼", ex: "Winglets help aircraft burn less fuel on long flights.", exCn: "翼梢小翼帮助飞机在长途飞行中减少燃油消耗。" },
-    { w: "glide", pos: "v.", p: "/ɡlaɪd/", cn: "滑翔；滑行", ex: "The bird can glide for minutes without beating its wings.", exCn: "这只鸟可以不拍翅膀滑翔数分钟。" },
-    { w: "soar", pos: "v.", p: "/sɔː(r)/", cn: "翱翔；急升", ex: "Eagles soar high above the valley on warm air.", exCn: "鹰借着暖空气在山谷上空高高翱翔。" },
-    { w: "feather", pos: "n.", p: "/ˈfeðə(r)/", cn: "羽毛", ex: "Each feather must be light, strong and flexible.", exCn: "每根羽毛都必须轻盈、结实而柔韧。" },
-    { w: "plumage", pos: "n.", p: "/ˈpluːmɪdʒ/", cn: "羽毛（总称）", ex: "The bird's winter plumage is duller than its summer colours.", exCn: "这只鸟的冬季羽毛比夏日的色彩暗淡。" },
-    { w: "talon", pos: "n.", p: "/ˈtælən/", cn: "猛禽的爪", ex: "The eagle seized the fish with a sharp talon.", exCn: "老鹰用一只锋利的爪抓住了鱼。" },
-    { w: "beak", pos: "n.", p: "/biːk/", cn: "鸟喙", ex: "A pelican uses its huge beak to scoop up fish.", exCn: "鹈鹕用巨大的喙捞起鱼。" },
-    { w: "nestling", pos: "n.", p: "/ˈnestlɪŋ/", cn: "雏鸟", ex: "The nestling chirped loudly whenever its mother returned.", exCn: "母鸟一回来，雏鸟就大声鸣叫。" },
-    { w: "fledgling", pos: "n.", p: "/ˈfledʒlɪŋ/", cn: "刚会飞的幼鸟", ex: "The fledgling made a clumsy first flight from the branch.", exCn: "这只刚会飞的幼鸟从树枝上笨拙地完成了第一次飞行。" },
-    { w: "hover", pos: "v.", p: "/ˈhɒvə(r)/", cn: "悬停；盘旋", ex: "A hummingbird can hover in front of a flower.", exCn: "蜂鸟能在花朵前方悬停。" },
-    { w: "propeller", pos: "n.", p: "/prəˈpelə(r)/", cn: "螺旋桨", ex: "The small aircraft was driven by a single propeller.", exCn: "这架小型飞机由一个螺旋桨驱动。" },
-    { w: "cockpit", pos: "n.", p: "/ˈkɒkpɪt/", cn: "驾驶舱", ex: "The pilot checked the instruments in the cockpit before takeoff.", exCn: "起飞前，飞行员检查了驾驶舱里的仪表。" },
-    { w: "fuselage", pos: "n.", p: "/ˈfjuːzəlɑːʒ/", cn: "机身", ex: "The fuselage was designed to carry two hundred passengers.", exCn: "这架飞机的机身设计可搭载两百名乘客。" },
-    { w: "altitude", pos: "n.", p: "/ˈæltɪtjuːd/", cn: "高度；海拔", ex: "At a high altitude, the air is too thin for easy breathing.", exCn: "在高海拔地区，空气稀薄，呼吸不那么容易。" },
-    { w: "ceiling", pos: "n.", p: "/ˈsiːlɪŋ/", cn: "升限；云幕高度", ex: "Bad weather lowered the ceiling and delayed the flight.", exCn: "恶劣天气压低了云幕高度，导致航班延误。" },
-    { w: "airship", pos: "n.", p: "/ˈeəʃɪp/", cn: "飞艇", ex: "Early airships were filled with hydrogen and difficult to steer.", exCn: "早期的飞艇充有氢气，很难操纵。" },
-    { w: "balloon", pos: "n.", p: "/bəˈluːn/", cn: "气球", ex: "The hot-air balloon drifted slowly over the fields.", exCn: "热气球在田野上空缓缓飘过。" },
-    { w: "glider", pos: "n.", p: "/ˈɡlaɪdə(r)/", cn: "滑翔机", ex: "A glider must find rising air to remain airborne.", exCn: "滑翔机必须找到上升气流才能保持飞行。" },
-    { w: "parachute", pos: "n.", p: "/ˈpærəʃuːt/", cn: "降落伞", ex: "The parachute opened and slowed his fall dramatically.", exCn: "降落伞打开后，他的下落速度大大减慢。" },
-    { w: "flapping", pos: "v.", p: "/ˈflæpɪŋ/", cn: "拍翅；振翅", ex: "Flapping is energetically expensive compared with gliding.", exCn: "与滑翔相比，拍翅飞行消耗的能量更多。" },
-    { w: "wingspan", pos: "n.", p: "/ˈwɪŋspæn/", cn: "翼展", ex: "Albatrosses have the largest wingspan of any living bird.", exCn: "信天翁的翼展是所有现存鸟类中最大的。" },
-    { w: "buoyancy", pos: "n.", p: "/ˈbɔɪənsi/", cn: "浮力", ex: "Buoyancy keeps a hot-air balloon above the ground.", exCn: "浮力使热气球保持在空中。" },
-    { w: "stall", pos: "n.", p: "/stɔːl/", cn: "失速；停顿", ex: "If the angle is too steep, the wing may stall.", exCn: "如果角度过陡，机翼可能会失速。" },
-    { w: "airframe", pos: "n.", p: "/ˈeəfreɪm/", cn: "机身结构", ex: "A light airframe helps the aircraft use less fuel.", exCn: "轻量化的机身结构有助于飞机减少燃油消耗。" },
-    { w: "hangar", pos: "n.", p: "/ˈhæŋə(r)/", cn: "机库", ex: "The mechanic rolled the aircraft back into the hangar.", exCn: "机械师把飞机推回机库。" }
+    { w: "biomechanics", pos: "n.", p: "/ˌbaɪəʊməˈkænɪks/", cn: "生物力学", ex: "Studying biomechanics helps designers build chairs that support the spine.", exCn: "研究生物力学有助于设计者制造出能支撑脊柱的椅子。" },
+    { w: "skeletal", pos: "adj.", p: "/ˈskelɪtl/", cn: "骨骼的；骨架的", ex: "The skeletal system gives the body shape and protection.", exCn: "骨骼系统赋予身体形状并提供保护。" },
+    { w: "skull", pos: "n.", p: "/skʌl/", cn: "颅骨；头骨", ex: "A cyclist should wear a helmet to protect the skull.", exCn: "骑自行车的人应戴头盔以保护颅骨。" },
+    { w: "cranium", pos: "n.", p: "/ˈkreɪniəm/", cn: "颅骨", ex: "The cranium forms a hard case around the delicate brain.", exCn: "颅骨在脆弱的大脑周围形成坚硬的外壳。" },
+    { w: "spine", pos: "n.", p: "/spaɪn/", cn: "脊柱；脊椎", ex: "Sitting for hours puts unnecessary pressure on the spine.", exCn: "久坐会给脊柱带来不必要的压力。" },
+    { w: "vertebra", pos: "n.", p: "/ˈvɜːtɪbrə/", cn: "椎骨", ex: "Each vertebra is shaped to absorb shock and allow movement.", exCn: "每节椎骨的形状都能缓冲震动并允许活动。" },
+    { w: "rib", pos: "n.", p: "/rɪb/", cn: "肋骨", ex: "A broken rib can make deep breathing painful.", exCn: "肋骨骨折会让深呼吸变得疼痛。" },
+    { w: "sternum", pos: "n.", p: "/ˈstɜːnəm/", cn: "胸骨", ex: "The sternum connects the ribs at the front of the chest.", exCn: "胸骨在胸前把肋骨连接起来。" },
+    { w: "clavicle", pos: "n.", p: "/ˈklævɪkl/", cn: "锁骨", ex: "A fall on the shoulder may fracture the clavicle.", exCn: "肩膀着地摔倒可能导致锁骨骨折。" },
+    { w: "pelvis", pos: "n.", p: "/ˈpelvɪs/", cn: "骨盆", ex: "The pelvis supports the trunk and connects it to the legs.", exCn: "骨盆支撑躯干，并将它与双腿连接起来。" },
+    { w: "femur", pos: "n.", p: "/ˈfiːmə(r)/", cn: "股骨", ex: "The femur is both the longest and one of the strongest bones.", exCn: "股骨既是最长的骨头，也是最坚固的骨头之一。" },
+    { w: "patella", pos: "n.", p: "/pəˈtelə/", cn: "髌骨；膝盖骨", ex: "The patella protects the front of the knee joint.", exCn: "髌骨保护膝关节的前部。" },
+    { w: "tibia", pos: "n.", p: "/ˈtɪbiə/", cn: "胫骨", ex: "Runners often feel pain along the front of the tibia.", exCn: "跑步者常感到胫骨前侧疼痛。" },
+    { w: "marrow", pos: "n.", p: "/ˈmærəʊ/", cn: "骨髓", ex: "Bone marrow produces the cells that carry oxygen.", exCn: "骨髓制造负责输送氧气的细胞。" },
+    { w: "cartilage", pos: "n.", p: "/ˈkɑːtɪlɪdʒ/", cn: "软骨", ex: "Smooth cartilage wears down slowly when a joint is overused.", exCn: "关节使用过度时，软骨会慢慢磨损。" },
+    { w: "joint", pos: "n.", p: "/dʒɔɪnt/", cn: "关节", ex: "The knee is a joint that must be both stable and mobile.", exCn: "膝关节是一个既必须稳定又必须灵活的关节。" },
+    { w: "ligament", pos: "n.", p: "/ˈlɪɡəmənt/", cn: "韧带", ex: "A twisted ankle can tear a ligament in seconds.", exCn: "扭伤脚踝可能在几秒钟内撕裂韧带。" },
+    { w: "tendon", pos: "n.", p: "/ˈtendən/", cn: "肌腱", ex: "The tendon became inflamed after repeated lifting.", exCn: "反复提重物后，肌腱发炎了。" },
+    { w: "muscle", pos: "n.", p: "/ˈmʌsl/", cn: "肌肉", ex: "Strong muscles reduce the strain on vulnerable joints.", exCn: "强壮的肌肉能减轻脆弱关节承受的负担。" },
+    { w: "flexor", pos: "n.", p: "/ˈfleksə(r)/", cn: "屈肌", ex: "The flexor on the front of the arm bends the elbow.", exCn: "手臂前侧的屈肌使肘部弯曲。" },
+    { w: "extensor", pos: "n.", p: "/ɪkˈstensə(r)/", cn: "伸肌", ex: "An extensor straightens the fingers when you release a grip.", exCn: "松开握拳时，伸肌会让手指伸直。" },
+    { w: "contraction", pos: "n.", p: "/kənˈtrækʃn/", cn: "收缩", ex: "Muscle contraction requires energy and careful nerve control.", exCn: "肌肉收缩需要能量和精细的神经控制。" },
+    { w: "socket", pos: "n.", p: "/ˈsɒkɪt/", cn: "关节窝；插座", ex: "The shoulder has a shallow socket, which allows wide movement.", exCn: "肩关节窝较浅，因此活动范围很大。" },
+    { w: "hinge", pos: "n.", p: "/hɪndʒ/", cn: "合页；铰链关节", ex: "Like a hinge, the elbow mainly bends in one direction.", exCn: "肘部像合页一样，主要朝一个方向弯曲。" },
+    { w: "pivot", pos: "v.", p: "/ˈpɪvət/", cn: "旋转；以……为轴转动", ex: "The head can pivot to look over the shoulder.", exCn: "头部可以转动，以便越过肩膀向后看。" },
+    { w: "fracture", pos: "n.", p: "/ˈfræktʃə(r)/", cn: "骨折；断裂", ex: "A small fracture may not appear on an early scan.", exCn: "细小骨折在早期扫描中可能看不出来。" },
+    { w: "sprain", pos: "n.", p: "/spreɪn/", cn: "扭伤", ex: "A mild sprain often needs rest rather than surgery.", exCn: "轻度扭伤通常只需休息，而不需要手术。" },
+    { w: "dislocation", pos: "n.", p: "/ˌdɪsləʊˈkeɪʃn/", cn: "脱臼；错位", ex: "A dislocation must be corrected by a trained doctor.", exCn: "脱臼必须由受过训练的医生复位。" },
+    { w: "osteoporosis", pos: "n.", p: "/ˌɒstɪəʊpəˈrəʊsɪs/", cn: "骨质疏松症", ex: "In older adults, osteoporosis is more common, especially among women.", exCn: "骨质疏松症在老年人中更常见，女性尤其如此。" },
+    { w: "brace", pos: "n.", p: "/breɪs/", cn: "支具；支架", ex: "He wore a brace for six weeks after the injury.", exCn: "受伤后他戴了六周支具。" }
   ],
   vocabArticle: {
-    title: "From Nestling to Airliner（从雏鸟到客机）",
-    titleCn: "从雏鸟到客机",
+    title: "A Body Built to Move（为运动而生的身体）",
+    titleCn: "为运动而生的身体",
     paras: [
       {
-        en: "A nestling cannot fly on the day it hatches. Its plumage is soft, its feather shafts are short, and each talon grips the branch. Within weeks it becomes a fledgling and practises short flights. A young swift already has a wingspan that lets it glide, while a hummingbird learns to hover in place. Even the beak matters: a light beak shifts the centre of balance. These stages show how aerodynamics shapes a bird before it ever leaves the nest.",
-        cn: "雏鸟孵化的当天还不会飞。它的羽毛柔软，羽轴很短，每只爪只是抓住树枝。几周后，它变成刚会飞的幼鸟，练习短距离飞行。幼年雨燕已经有了足以滑翔的翼展，而蜂鸟则学会原地悬停。就连鸟喙也很重要：轻巧的喙会改变身体的平衡中心。这些阶段表明，空气动力学在鸟儿离巢之前就已经塑造了它。"
+        en: "The skeletal system begins at the skull. Inside the cranium lies the brain, protected by bone. Down the back runs the spine, built from one vertebra after another; each vertebra supports the body and shelters the cord. A curved rib leaves the spine on each side, meeting the sternum in front. Above the chest, the clavicle braces the shoulder, while the pelvis below carries the weight of the trunk. Even this framework is alive, changing throughout life.",
+        cn: "骨骼系统从颅骨开始。颅骨之内是受到骨骼保护的大脑。沿背部向下延伸的是脊柱，由一节又一节椎骨构成；每节椎骨既支撑身体，也保护脊髓。一根根弯曲的肋骨从脊柱两侧伸出，在前方与胸骨相接。胸腔上方，锁骨撑起肩膀，下方的骨盆则承担躯干的重量。即便这样的支架也是活的，一生都在变化。"
       },
       {
-        en: "The same rules govern machines. An airfoil curved on top generates lift as air speeds up over it; an engine supplies thrust to overcome drag. A winglet at the tip calms the swirling air, and a smooth airframe saves fuel. Early designers copied birds, but a balloon climbed only because of buoyancy. An airship added a propeller and a steering fin, yet it drifted with the wind. Pilots sat in an open cockpit, reading the altitude with crude instruments.",
-        cn: "同样的规律也支配着机器。上表面弯曲的翼型会使气流加速，从而产生升力；发动机则提供推力来克服阻力。翼尖的小翼让旋转的气流趋于平稳，光滑的机身结构能节省燃料。早期的设计者模仿鸟类，但气球升空靠的只是浮力。飞艇加装了螺旋桨和方向舵，却仍会随风飘移。飞行员坐在敞开的驾驶舱里，用简陋的仪器读取高度。"
+        en: "The femur is the longest bone in the leg; it ends near the patella, and the tibia continues down to the foot. Soft marrow inside these bones produces blood cells. At every joint, cartilage keeps the surfaces smooth. A ligament ties one bone to another, whereas a tendon attaches a muscle. When a flexor shortens, the limb bends; when an extensor tightens, it straightens. Each contraction depends on precise signals from the nervous system.",
+        cn: "股骨是腿部最长的骨头，它的末端靠近髌骨，胫骨则继续向下延伸到脚部。这些骨头内部柔软的骨髓负责制造血细胞。在每个关节处，软骨让接触面保持光滑。韧带把一块骨头与另一块连接起来，肌腱则把肌肉附着在骨上。屈肌缩短时，肢体弯曲；伸肌绷紧时，肢体伸直。每一次收缩都依赖神经系统发出的精确信号。"
       },
       {
-        en: "Later engineers built a glider that could soar for hours on rising air without an engine. Its pilots studied the ceiling of clouds and learned when a wing might stall. For emergencies, a parachute increased drag and slowed the fall. Flapping wings had inspired the first designs, but fixed wings proved easier to build. Long wings gave aircraft the kind of glide that seabirds use, and every new winglet promised a little less noise.",
-        cn: "后来，工程师造出了无需发动机、能借上升气流翱翔数小时的滑翔机。飞行员研究云幕高度，学会了判断机翼何时可能失速。在紧急情况下，降落伞通过增大阻力减缓下落。振翅的翅膀启发了最初的设计，但固定机翼被证明更容易制造。长机翼让飞机拥有海鸟那样的滑翔能力，而每一种新翼梢小翼都意味着噪音能再小一点。"
+        en: "Biomechanics explains why shape matters. The hip is a deep socket in which the head of the femur turns, while the knee behaves like a hinge and the neck can pivot. Levers in the arm multiply speed or force depending on where a tendon pulls. A small shift in the angle of a joint changes the load dramatically. The health of a vertebra or a rib therefore depends not only on minerals but also on how the body moves.",
+        cn: "生物力学解释了形状为何重要。髋关节是一个深深的关节窝，股骨头在其中转动；膝关节的表现更像合页，而颈部可以旋转。手臂中的杠杆会依据肌腱牵引的位置，放大速度或力量。关节角度的微小改变，就会显著改变负荷。因此，一节椎骨或一根肋骨的健康，不仅取决于矿物质，也取决于身体如何运动。"
       },
       {
-        en: "Today a pilot can cross a continent above the weather, while a fuselage full of passengers stays warm and quiet. The wing must produce enough lift at takeoff, and thrust must exceed drag before the aircraft climbs. Nothing in the hangar is accidental: each feather-like panel and each curved airfoil reflects lessons learned from birds. Even a fledgling's first clumsy glide contains the same physics that keeps an airliner safely aloft.",
-        cn: "如今，飞行员可以飞越云层横穿大陆，满载乘客的机身依然温暖而安静。机翼在起飞时必须产生足够升力，推力必须超过阻力，飞机才能爬升。机库里没有一处设计是偶然的：每一块羽状翼板和每一道弯曲翼型，都体现了从鸟类身上学到的经验。就连一只刚会飞的幼鸟那笨拙的第一次滑翔，也蕴含着让大型客机安全飞行同样的物理原理。"
+        en: "Injury reveals the same design. A fracture breaks the bone, a sprain overstretches a ligament, and a dislocation pushes a joint out of place. A brace or a splint may hold the part still while it heals. In later life, osteoporosis makes the structure thin and fragile. Good food, sunlight and exercise help bone stay dense. The skeleton, in short, is not a rigid machine but an adaptable living system.",
+        cn: "损伤揭示了同一套设计。骨折使骨头断裂，扭伤过度拉伸韧带，脱臼则把关节推出原位。支具或夹板可以在愈合期间固定受伤部位。到了晚年，骨质疏松会让骨骼结构变薄、变脆。良好的饮食、阳光和运动有助于骨骼保持致密。简而言之，骨骼并不是僵硬的机器，而是一个能不断适应的生命系统。"
       }
     ]
   },
   grammar: [
     {
-      q: "The young ___ more willing to experiment with new technology than the elderly in this survey.",
+      q: "The femur is longer than ___ bone in the human body.",
       options: [
-        "is",
-        "are",
-        "was",
-        "has been"
+        "any",
+        "any other",
+        "other",
+        "any else"
       ],
       answer: 1,
-      explain: "考点：主谓一致。「the + 形容词」表示一类人时，相当于复数名词，谓语动词必须用复数；本句比较年轻人与老年人两组人群，且陈述调查所反映的一般情况，故用 are，选 B。A（is）、C（was）、D（has been）都是单数谓语，不能与表示群体的 the young 搭配；若改成 the young generation（年轻一代）这一单数名词短语，才可以用单数谓语。补充：「the + 形容词」表示抽象概念时谓语用单数，例如 The unknown is often feared.（未知事物常令人畏惧。）同理，the elderly（老年人）在句中也视为复数。"
+      explain: "考点：比较结构中表达最高级含义。「比较级 + than + any other + 单数名词」表示「比同一范围内其他任何一个都……」，隐含把自身排除在外，因此股骨与人体其他骨头比较时应选 B（any other），全句意思是「股骨比人体中其他任何一根骨头都长」，即它是最长的骨头。A（any）会把股骨自身也纳入比较，等于说「股骨比股骨长」，逻辑矛盾；只有在不同范围的比较中才可用 any，例如 The climate of Beijing is drier than any city in the south 一类跨地域比较。C（other）后接单数名词缺少限定词，应改为 any other；D（any else）中 else 不能作前置定语修饰名词，只能用于 something else、anyone else 等复合不定代词之后。同类结构还有「比较级 + than all the other + 复数名词」与「the + 最高级 + in/of 范围」。"
     },
     {
-      q: "Our physics teacher explained that hot air ___ upward because it is lighter than cold air.",
+      q: "Beneath the skin ___ a dense network of tendons and ligaments.",
       options: [
-        "rose",
-        "rises",
-        "will rise",
-        "had risen"
+        "lies",
+        "does lie",
+        "lay",
+        "is lying"
       ],
-      answer: 1,
-      explain: "考点：宾语从句的时态。虽然主句谓语 explained 是过去时，但从句表达的是不受时间限制的客观真理与科学事实，时态仍用一般现在时 rises，故选 B。A（rose）把普遍规律误写为一次性发生的过去事件；C（will rise）表示将来，不符合科学事实的陈述习惯；D（had risen）表示「过去的过去」，需要有另一个过去时间点作为参照，本句没有。对比：若从句说的是过去具体事件，就要随主句时态退后，例如 She said that the balloon rose slowly.（她说那只气球缓缓升空。）另外，句末 because 从句也用一般现在时 is，正是为了保持科学事实前后一致。"
+      answer: 0,
+      explain: "考点：地点状语置于句首引起的完全倒装。当表示地点的介词短语（如 Beneath the skin）位于句首，且主语是名词而非代词时，句子常用完全倒装，即把谓语动词整个提到主语之前。本句主语是 a dense network（单数），陈述的是一般事实，故用 lies，选 A，正常语序为 A dense network of tendons and ligaments lies beneath the skin。B（does lie）是部分倒装，用于 never、rarely、not until 等否定或半否定副词置于句首时，本句并无此类词，且强调式 does lie 与句首地点状语不搭配；C（lay）为过去式，与客观事实的常态叙述不符；D（is lying）表示「正躺着、暂时位于」，不适合描述稳定的解剖结构。注意区别：若主语是代词（如 it），即使地点状语在前也不倒装。"
     }
   ]
 };
