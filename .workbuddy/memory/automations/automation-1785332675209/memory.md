@@ -177,3 +177,11 @@
 - 信号：黄金=观望、恒指=持有、纳指=持有。四类各5 hot/5 picks、orderflow四维度+dir，sources 22。
 - 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / sources 22），signal/dir/rating/probability 枚举合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`；修正一处繁体字笔误。
 - 提交：本地 commit `7cbc37b` 成功；推送失败——`git push origin main` 连接 github.com 时 Connection was reset（约64秒）。按规则未重试，待网络恢复后手动补推。
+
+## 2026-11-29 10:21 (周日) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2026-11-29，updatedAt=2026-11-29T10:21:27+08:00；周末版，行情基准为11-27 A股/港股收盘、美股感恩节后半日市收盘、黄金/外汇11-27收盘，三段窗口为下周一11-30预案。
+- 取数路径：加载 workbuddy-finance-skill 读红线/路由；list_installed_plugins 确认无金融类 MCP；domain_search 4 次（全球周末要闻与美股/黄金/美联储、A股收盘资金与周末机构观点、港股恒指南向、期指ETF外汇黄金机构观点）完成取数，未用旧模板编造。
+- 核心行情：政策底确认+AI超跌反攻+加息终点博弈，但周末增量指向「反弹≠反转、防追高」。现货金3653.5(+2.44%)/COMEX 3681.1(+3.27%)仍近1月-10%；美元104.04、10Y美债4.931%、CME 12月加息25bp约97.4%、美联储静默期。纳指11-27半日市24129.50(+2.31%)周+6.68%、费半+4.69%、VIX约24；恒指22694.77(+2.11%)/恒科3637.88(+6.45%)年内最大单日涨幅、南向净买45.87亿(前一日净卖213.51亿)。A股沪指3606.49(+3.73%)/创业板+11.61%/科创50+15.07%、成交2.02万亿放量6824亿、涨停417-426只、主力Wind+939.8亿(半导体+238.24亿/银行-35.51亿)，但周末涨停家数回落至100下方现退潮；期指IF/IH/IC升水增仓、IM贴水23.91点减仓5067手、前20会员四品种全净空(IM净空29894手)；ETF净申购229.89亿/宽基+413.31亿；人民币中间价6.7075升21bp、10月结售汇顺差550亿美元连续20个月。
+- 信号：黄金=观望，恒指=持有，纳指=持有。四类各5 hot/5 picks、orderflow四维度+dir，sources 21。
+- 校验：node vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / sources 21），signal/dir/rating/probability 枚举全部合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`。
+- 提交：本地 commit `e3c356e` 成功；推送成功——`git push origin main` a4b26de..e3c356e（git-credential-manager 缺失仅警告，不影响上传）。本次网络可用，已上推远端。

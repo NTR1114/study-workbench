@@ -527,5 +527,11 @@ window.ENGLISH_HISTORY = [
     topic: "Bones, Joints and the Biomechanics of the Human Body（骨骼、关节与人体生物力学）",
     articleTitle: "The Living Framework: Bones, Joints and the Science of Movement",
     words: ["biomechanics","skeletal","skull","cranium","spine","vertebra","rib","sternum","clavicle","pelvis","femur","patella","tibia","marrow","cartilage","joint","ligament","tendon","muscle","flexor","extensor","contraction","socket","hinge","pivot","fracture","sprain","dislocation","osteoporosis","brace"]
+  },
+  {
+    date: "2026-11-30",
+    topic: "Rivers, Deltas and the Shaping of the Land（河流、三角洲与大地的塑造）",
+    articleTitle: "Running Water: How Rivers Sculpt the Land",
+    words: ["riverbank","riverbed","meander","delta","confluence","current","stream","brook","creek","channel","floodplain","levee","embankment","dam","lagoon","marsh","riparian","hydrology","alluvial","fluvial","divide","upstream","oxbow","backwater","weir","gully","ravine","waterfall","spring","sandbank"]
   }
 ];
