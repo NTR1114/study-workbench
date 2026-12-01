@@ -185,3 +185,11 @@
 - 信号：黄金=观望，恒指=持有，纳指=持有。四类各5 hot/5 picks、orderflow四维度+dir，sources 21。
 - 校验：node vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / sources 21），signal/dir/rating/probability 枚举全部合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`。
 - 提交：本地 commit `e3c356e` 成功；推送成功——`git push origin main` a4b26de..e3c356e（git-credential-manager 缺失仅警告，不影响上传）。本次网络可用，已上推远端。
+
+## 2026-11-30 09:50 (周一) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2026-11-30，updatedAt=2026-11-30T09:50:47+08:00；A股/港股早盘交易中（09:47-09:50盘中快照），美股基准为11-27感恩节后半日市收盘。
+- 取数路径：加载 workbuddy-finance-skill 读红线/路由与 daily-briefing/market-state/macro-transmission/fund-flow；list_installed_plugins 确认无金融类 MCP；domain_search 6 次（全球早报、A股早盘与PMI、港股南向、期指ETF外汇、期货持仓、外汇波动率）完成取数，未用旧模板编造。
+- 核心行情：政策底落地+加息终点博弈+贵金属空头回补，早盘巨阳后分歧。CME 12月加息25bp 98.9%/1月累计50bp 65.9%，美元104.23、10Y美债4.931%；11月官方制造业PMI 49.4%/非制造业49.7%/综合50.0%，高技术制造业50.9%连续22个月扩张。现货金今晨站上3700报3691.52（11-27收3653.79/+2.41%、COMEX 3681.10/+2.44%），沪金AU2702持仓+10026手至167758手、沉淀1037亿；恒指11-30早盘22706.53/+0.05%、恒科3618.18/-0.54%，南向净买约20亿；纳指11-27收24129.50/+2.31%、周+6.68%。A股沪指3602.65/-0.11%、创业板-1.05%、科创50+0.51%，深市主力-22.39亿、沪深300-77.82亿、中证500+3.08亿；华为算力/半导体设备领涨。期指IF/IC/IH升水增仓、IM贴水23.91点减仓5067手；ETF 11-27净申购228.41亿、宽基+431.42亿；人民币中间价6.7080、离岸6.6547、CFETS 105.26创2022年4月来最高。
+- 信号：黄金=观望、恒指=持有、纳指=持有。四类各5 hot/5 picks、orderflow四维度+dir，sources 28。
+- 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / sources 28），signal/dir/rating/probability 枚举全部合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`。
+- 提交：本地 commit `65e5b02` 成功；推送失败——`git push origin main` 无法连接 github.com:443（超时 21086ms）。按规则未重试，待网络恢复后手动补推。
