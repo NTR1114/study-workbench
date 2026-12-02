@@ -533,5 +533,11 @@ window.ENGLISH_HISTORY = [
     topic: "Rivers, Deltas and the Shaping of the Land（河流、三角洲与大地的塑造）",
     articleTitle: "Running Water: How Rivers Sculpt the Land",
     words: ["riverbank","riverbed","meander","delta","confluence","current","stream","brook","creek","channel","floodplain","levee","embankment","dam","lagoon","marsh","riparian","hydrology","alluvial","fluvial","divide","upstream","oxbow","backwater","weir","gully","ravine","waterfall","spring","sandbank"]
+  },
+  {
+    date: "2026-12-01",
+    topic: "Caves, Karst and the Hidden World Beneath the Ground（洞穴、喀斯特与地面之下的隐秘世界）",
+    articleTitle: "Beneath the Surface: How Caves Form and Why They Matter",
+    words: ["cave","cavern","grotto","karst","sinkhole","speleology","speleothem","stalactite","stalagmite","calcite","flowstone","rimstone","helictite","dripstone","phreatic","vadose","swallet","ponor","tufa","travertine","dolomite","limestone","passage","chamber","column","pillar","guano","bat","troglobite","pothole"]
   }
 ];

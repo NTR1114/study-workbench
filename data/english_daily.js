@@ -1,133 +1,135 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-11-30",
-  topic: "Rivers, Deltas and the Shaping of the Land（河流、三角洲与大地的塑造）",
+  date: "2026-12-01",
+  topic: "Caves, Karst and the Hidden World Beneath the Ground（洞穴、喀斯特与地面之下的隐秘世界）",
   article: {
-    title: "Running Water: How Rivers Sculpt the Land",
-    titleCn: "流动的水：河流如何塑造大地",
+    title: "Beneath the Surface: How Caves Form and Why They Matter",
+    titleCn: "地表之下：洞穴如何形成，又为何重要",
     paras: [
       {
-        en: "A river begins modestly. Rain sinks into soil and emerges from a spring; a brook gathers trickles until a stream forms. Where channels meet, a confluence produces a stronger current. Upstream, water runs over rock, cutting a gully or a ravine and leaping down a waterfall. Hydrology describes the journey from headwater to mouth, yet the river is more than a line on a map: it is a moving system that carries water, warmth and living matter across the land.",
-        cn: "河流起初并不起眼。雨水渗入土壤，从一处泉水涌出；小溪汇聚细流，直到形成一条溪流。水道交汇之处，汇流处带来更强的水流。上游的水掠过岩石，切出冲沟或峡谷，并从瀑布上跌落。水文学描述了从源头到河口的过程，但河流不只是地图上的一条线：它是一个运动的系统，携带着水、热量和生命物质穿越大地。"
+        en: "Rain is slightly acidic, and over centuries it dissolves rock. In limestone country, water widens cracks until a small passage becomes a cavern. Where the rock is dolomite, the process is slower but no less certain. A sinkhole may open when the roof collapses, swallowing a road or a field. On the surface, karst terrain looks dry, yet streams disappear into a swallet and reappear elsewhere. Speleology, the study of caves, reveals a landscape that maps alone cannot show.",
+        cn: "雨水略带酸性，几个世纪以来不断溶解岩石。在石灰岩地区，水把裂缝逐渐拓宽，一条小小的通道最终变成巨大的洞穴。若岩石是白云岩，这一过程较慢，却同样确定无疑。洞顶塌陷时可能突然出现落水洞，吞下道路或农田。地表上的喀斯特地貌看似干燥，溪流却钻入落水洞，在别处重新出现。洞穴学揭示了一种仅靠地图无法呈现的地下景观。"
       },
       {
-        en: "On flatter ground the current slows. Instead of cutting downward, the river may meander from side to side, sweeping mud from one riverbank and building it up on the riverbed. A bend can be abandoned when a flood cuts through its neck, leaving an oxbow lake behind. During high water, the channel spills across the floodplain and drops its heavy load. A natural levee rises along the banks, while an embankment built by engineers holds the water back.",
-        cn: "在地势平缓的地方，水流会慢下来。河流不再向下切割，而是左右蜿蜒，从一岸冲走泥土，再堆积在河床上。洪水切穿弯道颈部后，旧弯道可能被废弃，留下牛轭湖。汛期时，河道漫过泛滥平原，卸下携带的重物。天然堤沿河岸隆起，而工程师修筑的堤防则把水挡住。"
+        en: "Once underground, water hangs from the ceiling. Each drop leaves a ring of calcite, and over thousands of years these rings build a stalactite. Where the drop falls, a stalagmite grows upward; when the two meet, a column joins floor to roof. Flowstone coats the walls like waterfalls, while rimstone dams collect pools. A helictite twists away from gravity, and a curtain of dripstone glows in a lamp's beam. Such a speleothem grows a few millimetres a year.",
+        cn: "进入地下后，水悬挂在洞顶。每一滴水都留下一圈方解石，历经数千年，这些环圈便形成一根钟乳石。水滴落处，一根石笋向上生长；两者相接时，一根石柱便连接了地面与洞顶。流石像瀑布一样覆在岩壁上，边石坝围出一处处水潭。螺旋石违背重力向旁弯曲，一片滴水石帘在灯光下熠熠生辉。这样的洞穴沉积物每年只生长几毫米。"
       },
       {
-        en: "Near the coast, the valley widens and the river divides. Alluvial mud settles at the mouth, forming a delta whose low islands shift after every storm. A sandbank may appear overnight, redirecting boats, while a barrage upstream changes how much water reaches the shore. Behind the dunes, a lagoon or marsh supports riparian birds and fish. These wetlands also filter pollution and absorb storm surges, making fluvial landscapes valuable to people as well as wildlife.",
-        cn: "靠近海岸时，河谷变宽，河流分汊。冲积泥在河口沉积，形成三角洲；这里的低矮岛屿在每次风暴后都会改变形状。沙洲可能一夜之间出现，迫使船只改道，而上游的一座堰坝改变了抵达海岸的水量。沙丘背后，泻湖或沼泽为滨河鸟类和鱼类提供栖息地。这些湿地还能过滤污染物、吸收风暴潮，使河流景观对人类和野生动物同样有价值。"
+        en: "Water in a cave belongs to two zones. Vadose water trickles through cracks and feeds formations above; below the water table, the phreatic zone is saturated. A ponor is the point where a stream sinks, while a pothole opens from the surface. Some formations are sealed by tufa or travertine carried in solution. Life is scarce but specialised: a bat roosts near the entrance, its guano supporting insects, and a troglobite lives in darkness, blind and pale.",
+        cn: "洞穴中的水属于两个带。包气带的水沿裂缝渗下，滋养上方的沉积物；地下水位以下，饱水带处于饱和状态。落水洞是溪流沉入地下的位置，而竖井则从地表向下开口。有些构造被水中携带的钙华或石灰华封住。这里的生命稀少却高度特化：蝙蝠在入口附近栖息，它的粪便供养昆虫；一只穴居生物生活在黑暗中，盲眼而苍白。"
       },
       {
-        en: "People have always depended on rivers for farms, cities and trade, but control brings costs. A dam regulates flow and generates power, yet it blocks fish and traps the silt that once fed fields. Dredging keeps a channel deep enough for ships, though it disturbs the riverbed and can starve beaches downstream. Modern planners therefore work with natural processes: they restore marshes, loosen embankments and allow a floodplain to fill. Such projects accept that a river will change its course.",
-        cn: "人类一直依靠河流来发展农业、城市和贸易，但控制河流也要付出代价。水坝调节水流并发电，却阻挡鱼类，还截住了曾经滋养农田的淤泥。疏浚让河道保持足够深，方便船只通行，但也会扰动河床，并使下游海滩失去泥沙。因此，现代规划者选择与自然过程合作：恢复沼泽、放松堤防，让泛滥平原重新蓄水。这类项目承认，河流总会改变自己的河道。"
+        en: "For people, a grotto is a resource and an archive. Caves store water, shelter species and preserve pollen, bones and ash layers that historians can date. Yet a visitor's touch can stain a pillar, and lighting encourages algae on a stalagmite. Protecting a cave means limiting air flow, cleaning boots and counting footprints. Watching a rimstone pool or a passage, it is easy to forget how long a chamber took to form — and how quickly people can damage it.",
+        cn: "对人们而言，洞窟既是资源，也是档案。洞穴储存水源，庇护物种，还保存花粉、骨骼和灰烬层，历史学家可以据此测定年代。然而，游客的一次触摸就可能弄脏石柱，灯光则会促使藻类在石笋上生长。保护洞穴意味着限制气流、清洁靴底并统计脚印。望着一处边石水潭或一条通道，人们很容易忘记一个洞室用了多久才形成，又很容易忽视人类能多快毁掉它。"
       }
     ],
     glossary: [
-      { w: "headwater", pos: "n.", p: "/ˈhedwɔːtə(r)/", cn: "源头；上游河段" },
-      { w: "spring", pos: "n.", p: "/sprɪŋ/", cn: "泉；泉水" },
-      { w: "brook", pos: "n.", p: "/brʊk/", cn: "小溪" },
-      { w: "stream", pos: "n.", p: "/striːm/", cn: "溪流" },
-      { w: "confluence", pos: "n.", p: "/ˈkɒnfluəns/", cn: "汇流处；合流点" },
-      { w: "current", pos: "n.", p: "/ˈkʌrənt/", cn: "水流；潮流" },
-      { w: "gully", pos: "n.", p: "/ˈɡʌli/", cn: "冲沟；沟壑" },
-      { w: "ravine", pos: "n.", p: "/rəˈviːn/", cn: "峡谷；山沟" },
-      { w: "waterfall", pos: "n.", p: "/ˈwɔːtəfɔːl/", cn: "瀑布" },
-      { w: "hydrology", pos: "n.", p: "/haɪˈdrɒlədʒi/", cn: "水文学" },
-      { w: "meander", pos: "v.", p: "/miˈændə(r)/", cn: "蜿蜒流淌；曲折前行" },
-      { w: "riverbank", pos: "n.", p: "/ˈrɪvəbæŋk/", cn: "河岸" },
-      { w: "riverbed", pos: "n.", p: "/ˈrɪvəbed/", cn: "河床" },
-      { w: "oxbow", pos: "n.", p: "/ˈɒksbəʊ/", cn: "牛轭湖；回环弯道" },
-      { w: "floodplain", pos: "n.", p: "/ˈflʌdpleɪn/", cn: "泛滥平原；洪泛区" },
-      { w: "levee", pos: "n.", p: "/ˈlevi/", cn: "堤；天然堤" },
-      { w: "embankment", pos: "n.", p: "/ɪmˈbæŋkmənt/", cn: "堤防；路堤" },
-      { w: "alluvial", pos: "adj.", p: "/əˈluːviəl/", cn: "冲积的" },
-      { w: "delta", pos: "n.", p: "/ˈdeltə/", cn: "三角洲" },
-      { w: "sandbank", pos: "n.", p: "/ˈsændbæŋk/", cn: "沙洲；浅滩" },
-      { w: "barrage", pos: "n.", p: "/ˈbærɑːʒ/", cn: "堰坝；拦河坝" },
-      { w: "lagoon", pos: "n.", p: "/ləˈɡuːn/", cn: "泻湖；环礁湖" },
-      { w: "marsh", pos: "n.", p: "/mɑːʃ/", cn: "沼泽；湿地" },
-      { w: "riparian", pos: "adj.", p: "/rɪˈpeəriən/", cn: "河岸的；滨河的" },
-      { w: "fluvial", pos: "adj.", p: "/ˈfluːviəl/", cn: "河流的；河流作用形成的" },
-      { w: "dredging", pos: "n.", p: "/ˈdredʒɪŋ/", cn: "疏浚；清淤" }
+      { w: "cave", pos: "n.", p: "/keɪv/", cn: "洞穴；山洞" },
+      { w: "cavern", pos: "n.", p: "/ˈkævən/", cn: "大洞穴；洞窟" },
+      { w: "grotto", pos: "n.", p: "/ˈɡrɒtəʊ/", cn: "小洞穴；岩洞" },
+      { w: "karst", pos: "n.", p: "/kɑːst/", cn: "喀斯特；岩溶地貌" },
+      { w: "sinkhole", pos: "n.", p: "/ˈsɪŋkhəʊl/", cn: "落水洞；塌陷坑" },
+      { w: "speleology", pos: "n.", p: "/ˌspiːliˈɒlədʒi/", cn: "洞穴学" },
+      { w: "speleothem", pos: "n.", p: "/ˈspiːliəθem/", cn: "洞穴沉积物" },
+      { w: "stalactite", pos: "n.", p: "/ˈstæləktaɪt/", cn: "钟乳石" },
+      { w: "stalagmite", pos: "n.", p: "/ˈstæləɡmaɪt/", cn: "石笋" },
+      { w: "calcite", pos: "n.", p: "/ˈkælsaɪt/", cn: "方解石" },
+      { w: "flowstone", pos: "n.", p: "/ˈfləʊstəʊn/", cn: "流石" },
+      { w: "rimstone", pos: "n.", p: "/ˈrɪmstəʊn/", cn: "边石；池边石" },
+      { w: "helictite", pos: "n.", p: "/ˈhelɪkaɪt/", cn: "螺旋石" },
+      { w: "dripstone", pos: "n.", p: "/ˈdrɪpstəʊn/", cn: "滴水石" },
+      { w: "phreatic", pos: "adj.", p: "/friˈætɪk/", cn: "饱水带的；潜水的" },
+      { w: "vadose", pos: "adj.", p: "/ˈveɪdəʊs/", cn: "包气带的；渗流的" },
+      { w: "swallet", pos: "n.", p: "/ˈswɒlɪt/", cn: "落水洞；地下入口" },
+      { w: "ponor", pos: "n.", p: "/ˈpɒnɔː(r)/", cn: "消水点；落水洞" },
+      { w: "tufa", pos: "n.", p: "/ˈtjuːfə/", cn: "钙华；石灰华" },
+      { w: "travertine", pos: "n.", p: "/ˈtrævətiːn/", cn: "石灰华；洞石" },
+      { w: "dolomite", pos: "n.", p: "/ˈdɒləmaɪt/", cn: "白云岩" },
+      { w: "limestone", pos: "n.", p: "/ˈlaɪmstəʊn/", cn: "石灰岩" },
+      { w: "passage", pos: "n.", p: "/ˈpæsɪdʒ/", cn: "通道；走廊" },
+      { w: "chamber", pos: "n.", p: "/ˈtʃeɪmbə(r)/", cn: "洞室；房间" },
+      { w: "column", pos: "n.", p: "/ˈkɒləm/", cn: "石柱；柱子" },
+      { w: "pillar", pos: "n.", p: "/ˈpɪlə(r)/", cn: "柱子；石柱" },
+      { w: "guano", pos: "n.", p: "/ˈɡwɑːnəʊ/", cn: "蝙蝠粪；鸟粪" },
+      { w: "troglobite", pos: "n.", p: "/ˈtrɒɡləbaɪt/", cn: "穴居生物" }
     ]
   },
   words: [
-    { w: "riverbank", pos: "n.", p: "/ˈrɪvəbæŋk/", cn: "河岸", ex: "Children were playing on the grassy riverbank when the rain began.", exCn: "下雨时，孩子们正在长满青草的河岸上玩耍。" },
-    { w: "riverbed", pos: "n.", p: "/ˈrɪvəbed/", cn: "河床", ex: "After the drought, the riverbed was covered with smooth stones.", exCn: "干旱过后，河床上满是光滑的石头。" },
-    { w: "meander", pos: "v.", p: "/miˈændə(r)/", cn: "蜿蜒流淌；漫步", ex: "The river may meander for miles before reaching the sea.", exCn: "这条河可能蜿蜒数英里后才汇入大海。" },
-    { w: "delta", pos: "n.", p: "/ˈdeltə/", cn: "三角洲", ex: "Farmers on the delta depend on rich soil brought down by the river.", exCn: "三角洲上的农民依靠河流带来的肥沃土壤。" },
-    { w: "confluence", pos: "n.", p: "/ˈkɒnfluəns/", cn: "汇流处；合流", ex: "The two rivers meet at a confluence just north of the town.", exCn: "这两条河在镇子北边的汇流处相交。" },
-    { w: "current", pos: "n.", p: "/ˈkʌrənt/", cn: "水流；洋流；趋势", ex: "Swimmers should avoid the strong current near the rocks.", exCn: "游泳者应避开岩石附近湍急的水流。" },
-    { w: "stream", pos: "n.", p: "/striːm/", cn: "溪流；一连串", ex: "A narrow stream runs through the village and feeds the pond.", exCn: "一条小溪穿过村庄，注入池塘。" },
-    { w: "brook", pos: "n.", p: "/brʊk/", cn: "小溪", ex: "The brook was so shallow that we could cross it easily.", exCn: "这条小溪很浅，我们很容易就能趟过去。" },
-    { w: "creek", pos: "n.", p: "/kriːk/", cn: "小湾；小溪", ex: "Boats shelter in the creek when the wind becomes too strong.", exCn: "风太大时，船只会在小湾里避风。" },
-    { w: "channel", pos: "n.", p: "/ˈtʃænl/", cn: "河道；海峡；渠道", ex: "The dredged channel allows large ships to enter the port.", exCn: "疏浚后的航道让大型船只得以进入港口。" },
-    { w: "floodplain", pos: "n.", p: "/ˈflʌdpleɪn/", cn: "泛滥平原；洪泛区", ex: "Every spring the floodplain turns green as the water retreats.", exCn: "每年春天，洪水退去后，泛滥平原都会变绿。" },
-    { w: "levee", pos: "n.", p: "/ˈlevi/", cn: "堤坝；天然堤", ex: "A low levee protected the fields from the rising river.", exCn: "一道低矮的堤坝保护农田免受上涨河水的侵袭。" },
-    { w: "embankment", pos: "n.", p: "/ɪmˈbæŋkmənt/", cn: "堤防；路堤", ex: "The new embankment was built to keep the village dry.", exCn: "修建新堤防是为了让村庄保持干燥。" },
-    { w: "dam", pos: "n.", p: "/dæm/", cn: "水坝；堤坝", ex: "The dam supplies electricity to several nearby towns.", exCn: "这座水坝为附近几个城镇供电。" },
-    { w: "lagoon", pos: "n.", p: "/ləˈɡuːn/", cn: "泻湖；环礁湖", ex: "The shallow lagoon is home to hundreds of water birds.", exCn: "这片浅泻湖是数百种水鸟的家园。" },
-    { w: "marsh", pos: "n.", p: "/mɑːʃ/", cn: "沼泽；湿地", ex: "A marsh can absorb floodwater and filter out pollutants.", exCn: "沼泽可以吸收洪水并过滤污染物。" },
-    { w: "riparian", pos: "adj.", p: "/rɪˈpeəriən/", cn: "河岸的；滨河的", ex: "The riparian trees provide shade and shelter for river wildlife.", exCn: "河岸树木为河流中的野生动物提供阴凉和庇护。" },
-    { w: "hydrology", pos: "n.", p: "/haɪˈdrɒlədʒi/", cn: "水文学", ex: "The course studies hydrology to understand floods and water supply.", exCn: "这门课程研究水文学，以理解洪水与供水。" },
-    { w: "alluvial", pos: "adj.", p: "/əˈluːviəl/", cn: "冲积的", ex: "The alluvial soil near the river is ideal for growing rice.", exCn: "河边的冲积土非常适合种植水稻。" },
-    { w: "fluvial", pos: "adj.", p: "/ˈfluːviəl/", cn: "河流的；河流作用形成的", ex: "The fluvial deposits reveal how the valley formed over centuries.", exCn: "这些河流沉积物揭示了山谷是如何在几个世纪中形成的。" },
-    { w: "divide", pos: "n.", p: "/dɪˈvaɪd/", cn: "分水岭；分界", ex: "The mountain divide separates two major river systems.", exCn: "这条分水岭把两大水系分隔开来。" },
-    { w: "upstream", pos: "adv.", p: "/ˌʌpˈstriːm/", cn: "向上游；在上游", ex: "Factories upstream must treat their waste before releasing it.", exCn: "上游的工厂必须在排放前处理废物。" },
-    { w: "oxbow", pos: "n.", p: "/ˈɒksbəʊ/", cn: "牛轭湖；回环弯道", ex: "An oxbow lake marks where the river once bent sharply.", exCn: "牛轭湖标志着这条河曾经急剧转弯的地方。" },
-    { w: "backwater", pos: "n.", p: "/ˈbækwɔːtə(r)/", cn: "死水区；停滞状态", ex: "Fish breed in the quiet backwater away from the main current.", exCn: "鱼类在远离主水流的平静死水中繁殖。" },
-    { w: "weir", pos: "n.", p: "/wɪə(r)/", cn: "堰；低坝", ex: "A small weir raises the water level for the nearby mill.", exCn: "一座小堰坝为附近的磨坊抬高了水位。" },
-    { w: "gully", pos: "n.", p: "/ˈɡʌli/", cn: "冲沟；沟壑", ex: "Rain carved a deep gully into the bare hillside.", exCn: "雨水在光秃秃的山坡上冲出一道深沟。" },
-    { w: "ravine", pos: "n.", p: "/rəˈviːn/", cn: "峡谷；山沟", ex: "The path crossed a ravine before reaching the village.", exCn: "这条路在到达村庄前穿过一道峡谷。" },
-    { w: "waterfall", pos: "n.", p: "/ˈwɔːtəfɔːl/", cn: "瀑布", ex: "The waterfall drops nearly thirty metres into a rocky pool.", exCn: "这道瀑布跌入岩石水潭，落差近三十米。" },
-    { w: "spring", pos: "n.", p: "/sprɪŋ/", cn: "泉；泉水", ex: "A cold spring rises at the foot of the limestone cliff.", exCn: "一股清泉从石灰岩峭壁脚下涌出。" },
-    { w: "sandbank", pos: "n.", p: "/ˈsændbæŋk/", cn: "沙洲；浅滩", ex: "The boat ran aground on a sandbank after the tide fell.", exCn: "退潮后，船在沙洲上搁浅了。" }
+    { w: "cave", pos: "n.", p: "/keɪv/", cn: "洞穴；山洞", ex: "The cave stays cool even on the hottest summer day.", exCn: "即使在最热的夏日，这个洞穴也保持凉爽。" },
+    { w: "cavern", pos: "n.", p: "/ˈkævən/", cn: "大洞穴；洞窟", ex: "The guide led us into a cavern large enough to hold a cathedral.", exCn: "向导带我们走进一个大到足以容纳一座大教堂的大洞穴。" },
+    { w: "grotto", pos: "n.", p: "/ˈɡrɒtəʊ/", cn: "小洞穴；岩洞", ex: "A small grotto behind the waterfall became a place of quiet worship.", exCn: "瀑布后面的一处小洞窟成了安静的祈祷之所。" },
+    { w: "karst", pos: "n.", p: "/kɑːst/", cn: "喀斯特；岩溶地貌", ex: "Geologists call this landscape karst, with sinkholes and underground rivers.", exCn: "地质学家称这种地貌为喀斯特，那里有落水洞和地下河。" },
+    { w: "sinkhole", pos: "n.", p: "/ˈsɪŋkhəʊl/", cn: "落水洞；塌陷坑", ex: "A sinkhole appeared in the road after days of heavy rain.", exCn: "连日暴雨后，路面上出现了一个塌陷坑。" },
+    { w: "speleology", pos: "n.", p: "/ˌspiːliˈɒlədʒi/", cn: "洞穴学", ex: "His research in speleology explains how underground rivers change course.", exCn: "他在洞穴学方面的研究解释了地下河如何改道。" },
+    { w: "speleothem", pos: "n.", p: "/ˈspiːliəθem/", cn: "洞穴沉积物", ex: "Every speleothem grows slowly as minerals are left behind by water.", exCn: "每一处洞穴沉积物都随着水留下的矿物质缓慢生长。" },
+    { w: "stalactite", pos: "n.", p: "/ˈstæləktaɪt/", cn: "钟乳石", ex: "A thin stalactite hung above the pool, dripping once every minute.", exCn: "一根细小的钟乳石悬在水池上方，每分钟滴落一次。" },
+    { w: "stalagmite", pos: "n.", p: "/ˈstæləɡmaɪt/", cn: "石笋", ex: "The tallest stalagmite in the chamber took thousands of years to form.", exCn: "这个洞室里最高的石笋花了数千年才形成。" },
+    { w: "calcite", pos: "n.", p: "/ˈkælsaɪt/", cn: "方解石", ex: "Rain leaves calcite on the roof, layer upon layer.", exCn: "雨水在洞顶留下一层又一层方解石。" },
+    { w: "flowstone", pos: "n.", p: "/ˈfləʊstəʊn/", cn: "流石", ex: "Smooth flowstone covered the wall like a frozen curtain.", exCn: "光滑的流石像凝固的帘幕一样覆盖着岩壁。" },
+    { w: "rimstone", pos: "n.", p: "/ˈrɪmstəʊn/", cn: "边石；池边石", ex: "A rimstone dam held a shallow pool clear as glass.", exCn: "一道边石坝拦住了一池清澈如镜的浅水。" },
+    { w: "helictite", pos: "n.", p: "/ˈhelɪkaɪt/", cn: "螺旋石", ex: "A rare helictite curved sideways, seeming to ignore gravity.", exCn: "一根罕见的螺旋石向侧面弯曲，仿佛无视重力。" },
+    { w: "dripstone", pos: "n.", p: "/ˈdrɪpstəʊn/", cn: "滴水石", ex: "The lamp made a curtain of dripstone glitter like ice.", exCn: "灯光让一片滴水石帘像冰一样闪闪发光。" },
+    { w: "phreatic", pos: "adj.", p: "/friˈætɪk/", cn: "饱水带的；潜水的", ex: "Below the water table, the phreatic zone is completely saturated.", exCn: "地下水位以下，饱水带完全处于饱和状态。" },
+    { w: "vadose", pos: "adj.", p: "/ˈveɪdəʊs/", cn: "包气带的；渗流的", ex: "The vadose zone carries rainwater down toward the water table.", exCn: "包气带把雨水向下输送到地下水位。" },
+    { w: "swallet", pos: "n.", p: "/ˈswɒlɪt/", cn: "落水洞；地下入口", ex: "The stream vanished into a swallet at the edge of the field.", exCn: "溪流在田边消失于一个落水洞中。" },
+    { w: "ponor", pos: "n.", p: "/ˈpɒnɔː(r)/", cn: "消水点；落水洞", ex: "At the ponor, the river disappears beneath the limestone ridge.", exCn: "在消水点，河流消失在石灰岩山脊之下。" },
+    { w: "tufa", pos: "n.", p: "/ˈtjuːfə/", cn: "钙华；石灰华", ex: "Deposits of tufa sometimes seal the entrance to a cave.", exCn: "钙华沉积物有时会封住洞穴的入口。" },
+    { w: "travertine", pos: "n.", p: "/ˈtrævətiːn/", cn: "石灰华；洞石", ex: "Warm springs built terraces of travertine around the pool.", exCn: "温泉在水池周围形成了层层石灰华台地。" },
+    { w: "dolomite", pos: "n.", p: "/ˈdɒləmaɪt/", cn: "白云岩", ex: "Unlike limestone, dolomite dissolves more slowly in weak acid.", exCn: "与石灰岩不同，白云岩在弱酸中溶解得更慢。" },
+    { w: "limestone", pos: "n.", p: "/ˈlaɪmstəʊn/", cn: "石灰岩", ex: "Most caves form in limestone, which rain can slowly dissolve.", exCn: "大多数洞穴形成于石灰岩中，雨水可以慢慢将其溶解。" },
+    { w: "passage", pos: "n.", p: "/ˈpæsɪdʒ/", cn: "通道；走廊", ex: "A narrow passage led from the entrance into the main chamber.", exCn: "一条狭窄的通道从入口通向主洞室。" },
+    { w: "chamber", pos: "n.", p: "/ˈtʃeɪmbə(r)/", cn: "洞室；房间", ex: "The explorers entered a chamber whose ceiling was lost in darkness.", exCn: "探险者进入了一个洞室，其顶部隐没在黑暗中。" },
+    { w: "column", pos: "n.", p: "/ˈkɒləm/", cn: "石柱；柱子", ex: "A stalactite and a stalagmite had joined to form a column.", exCn: "一根钟乳石和一根石笋相连，形成了一根石柱。" },
+    { w: "pillar", pos: "n.", p: "/ˈpɪlə(r)/", cn: "柱子；石柱", ex: "Visitors were asked not to touch the pillar near the path.", exCn: "游客被要求不要触摸小径旁的石柱。" },
+    { w: "guano", pos: "n.", p: "/ˈɡwɑːnəʊ/", cn: "蝙蝠粪；鸟粪", ex: "Bat guano supports insects that live near the cave entrance.", exCn: "蝙蝠粪养活着洞穴入口附近生活的昆虫。" },
+    { w: "bat", pos: "n.", p: "/bæt/", cn: "蝙蝠", ex: "A bat brushed past our faces as we left the tunnel.", exCn: "我们离开隧道时，一只蝙蝠从脸旁掠过。" },
+    { w: "troglobite", pos: "n.", p: "/ˈtrɒɡləbaɪt/", cn: "穴居生物", ex: "A blind troglobite can survive in a world without light.", exCn: "盲眼的穴居生物能在没有光线的世界里生存。" },
+    { w: "pothole", pos: "n.", p: "/ˈpɒthəʊl/", cn: "竖井；坑洞", ex: "The pothole dropped straight down for nearly twenty metres.", exCn: "这个竖井笔直向下延伸近二十米。" }
   ],
   vocabArticle: {
-    title: "From Spring to Sea（从泉眼到大海）",
-    titleCn: "从泉眼到大海",
+    title: "A World Without Daylight（没有日光的世界）",
+    titleCn: "没有日光的世界",
     paras: [
       {
-        en: "The journey starts at a spring on a hillside. A tiny brook runs downhill, joined by a creek and then a stream; where they meet, the confluence creates a stronger current. Behind the hills lies the divide, sending rain toward different rivers. In steep country, water cuts a gully, deepens a ravine and leaps over a waterfall. Hydrology records these changes, but the pattern is simple: every channel begins small and gathers force. On the riverbank, reeds mark where the water usually stops.",
-        cn: "旅程始于山坡上的一处泉水。一条细小的溪水流下山，汇入一条小湾，再成为溪流；它们相遇的地方，汇流处形成了更强的河水。群山背后是分水岭，把雨水引向不同的河流。在陡峭地带，水切出冲沟、加深峡谷，又从瀑布上跃下。水文学记录这些变化，但规律很简单：每条水道都始于细微，逐渐汇聚力量。河岸上，芦苇标出了河水通常止步的位置。"
+        en: "A cave begins as a crack. In limestone, slightly acidic rain widens a passage until a chamber opens; in dolomite, the same work takes longer. On karst ground, a sinkhole can swallow a field, and a pothole drops like a well. A stream may vanish into a swallet or pour through a ponor, then travel for kilometres unseen. Speleology maps this hidden country, showing that a grotto is not an isolated hole but part of a connected underground drainage system.",
+        cn: "洞穴始于一条裂缝。在石灰岩中，略带酸性的雨水拓宽通道，直到一个洞室打开；在白云岩中，同样的过程要慢得多。在喀斯特地面上，落水洞可能吞没农田，竖井则像一口井那样垂直向下。溪流可能消失在落水洞里，或穿过消水点，随后在数公里外不为人知地流淌。洞穴学描绘这片隐秘的地域，表明洞窟并非孤立的洞口，而是相互连通的地下水系的一部分。"
       },
       {
-        en: "Farther down, the water may meander across a flat valley instead of rushing straight. One bend is cut off, and an oxbow remains when the loop is abandoned. Mud from the riverbed builds a new bank, while a sandbank shifts with each storm. In flood season, water crosses the floodplain and leaves a layer of alluvial soil. A natural levee keeps the main channel deep, but an artificial embankment can protect a town for generations. A weir upstream divides the water between fields and mills.",
-        cn: "再往下游，河水可能不再直冲，而是在平坦的谷地中蜿蜒。一个弯道被切断，环路废弃后便留下牛轭湖。河床里的泥沙堆出新岸，沙洲则随每次风暴移动。汛期，河水漫过泛滥平原，留下一层冲积土。天然堤让主河道保持较深，而人工堤防可以保护城镇数代人。上游的一道堰坝把水分给农田和磨坊。"
+        en: "Water builds as well as dissolves. A drop hanging from the roof leaves calcite behind; slowly it grows a stalactite, while the splash below raises a stalagmite. When both meet, a column joins the floor to the ceiling. Flowstone spreads over a wall, rimstone holds pools in shallow basins, and a helictite bends against gravity. A curtain of dripstone shines in the lamp. Each speleothem is a slow record of climate, added layer by layer over human lifetimes.",
+        cn: "水既会溶解，也会建造。悬在洞顶的一滴水留下方解石；久而久之，它长成一根钟乳石，而下方溅落处则升起一根石笋。两者相遇时，一根石柱把地面与洞顶连接起来。流石铺展在岩壁上，边石围出浅浅的水潭，螺旋石逆着重力弯曲。一片滴水石帘在灯光下闪耀。每处洞穴沉积物都是缓慢的气候记录，在人的一生中一层层累加。"
       },
       {
-        en: "Near the sea, the valley opens into a delta. Fresh water slows, and boats must steer around a sandbank or a shallow creek. Behind the coast, a lagoon warms in the sun while a marsh filters the water. Birds feed along the riparian edge, and fish shelter in the backwater. The fluvial system supports farms and towns, yet it floods when a dam releases too much water. Dredging may deepen a channel, but it also disturbs the riverbed and removes the mud that beaches need.",
-        cn: "临近大海时，河谷展开成三角洲。淡水速度变慢，船只必须绕过沙洲或浅浅的小湾。海岸背后，泻湖在阳光下变暖，沼泽则过滤着水体。鸟类在滨河边缘觅食，鱼类躲进死水中。这套河流系统支撑着农场与城镇，但水坝放水过多时也会引发洪水。疏浚或许能让河道变深，却也会扰动河床，带走海滩所需的泥沙。"
+        en: "Below the water table lies the phreatic zone, saturated and still; above it, vadose water runs down cracks and feeds the deposits. A cave in this zone may hold tufa or travertine, pale minerals that seal an opening. Life here is stubborn. A bat hangs near the entrance, and its guano feeds a whole community of insects. Deeper still, a troglobite manages without light, blind, colourless and patient. A cavern that seems empty is in fact crowded with small adaptations.",
+        cn: "地下水位以下是饱和而静止的饱水带；其上，包气带的水沿裂缝向下流，滋养沉积物。这一带的洞穴可能含有钙华或石灰华，这些浅色矿物会封住开口。这里的生命顽强。蝙蝠在入口附近倒挂，它的蝙蝠粪养活了一整个昆虫群落。更深处，一只穴居生物在没有光线的世界里生存，盲眼、无色而耐心。看似空无一物的巨大洞穴，其实挤满了微小的适应。"
       },
       {
-        en: "Engineers once believed every river could be controlled. They built a dam, raised an embankment and straightened each meander to save farmland. Today, planners study hydrology more carefully. They remove a weir, reconnect a backwater and let the floodplain fill again. A marsh or a lagoon can absorb a surge, and a riparian buffer keeps fertilizer out of the current. Villages upstream still watch the spring and the brook; downstream, the delta and the oxbow remind us that rivers never keep one shape.",
-        cn: "工程师曾相信每条河流都能被控制。他们修坝、筑堤，把每一处弯道拉直，以保护农田。如今，规划者更谨慎地研究水文学。他们拆掉堰坝，重新连通死水区，让泛滥平原再次蓄水。沼泽或泻湖可以吸收风暴潮，滨河缓冲带能阻止肥料进入水流。上游村庄仍观察泉眼与溪水；下游的三角洲和牛轭湖则提醒我们，河流从来不会保持一种形状。"
+        en: "Visitors often imagine that rock cannot change quickly. In fact, a touch can stain a pillar, and a lamp left burning can green the walls with algae. A sinkhole may open after a storm; a passage may flood without warning. If we protect a pothole, a swallet and the cave beyond them, we protect the water that towns drink. A grotto is worth more as a living system than as a photographed backdrop. Speleology teaches that patience: watch a stalagmite for a year and little seems to happen, yet the record is being written.",
+        cn: "游客常常以为岩石不会迅速变化。事实上，一次触摸就可能弄脏石柱，一盏长时间点亮的灯会让藻类爬上岩壁。暴雨后，落水洞可能突然张开；一条通道可能毫无预兆地被淹没。如果我们保护竖井、落水洞以及它们后面的洞穴，我们就保护了城镇饮用的水。洞窟作为活的系统，远比作为拍照背景更有价值。洞穴学教人耐心：盯着一根石笋看上一年似乎毫无变化，但记录仍在书写。"
       }
     ]
   },
   grammar: [
     {
-      q: "I don't suppose anyone has finished the survey, ___?",
+      q: "All ___ we could see from the entrance was a narrow passage leading into the dark.",
       options: [
-        "have they",
-        "haven't they",
-        "do I",
-        "has he"
-      ],
-      answer: 0,
-      explain: "考点：宾语从句中的否定转移与反意疑问句。当主句谓语为 I suppose / think / believe / expect 等第一人称的否定形式时，否定意义通常转移到后面的宾语从句上，本句实际意思是「我认为没有人完成了调查」，宾语从句在语义上是否定的。此时反意疑问句要与该宾语从句保持一致：主语 anyone 在附加问句中用 they 指代，谓语与从句的 has finished 对应，采用助动词 have；由于前面语义否定，附加问句用肯定形式，故选 A（have they）。B（haven't they）造成前否定后也否定的双重否定；C（do I）把问句建立在主句 I don't suppose 上，只适用于不带否定转移的陈述；D（has he）虽与从句时态一致，但肯定/否定方向与语义不符，且 anyone 通常不用 he 回指。"
-    },
-    {
-      q: "Supposing the river ___ its course, the town would lose its water supply.",
-      options: [
-        "changes",
-        "changed",
-        "will change",
-        "would change"
+        "what",
+        "that",
+        "which",
+        "where"
       ],
       answer: 1,
-      explain: "考点：Supposing / Suppose 引导的虚拟条件句。Supposing 相当于 if，表示「假如」，当说话人认为假设与将来事实相反或实现的可能性很小时，从句谓语用一般过去时（此处为 changed），主句用 would / could / might + 动词原形，故选 B，全句意为「倘若河流改道，这个城镇就会失去水源」。A（changes）是真实条件句的现在时，表示有可能发生的普通假设，与主句的 would lose 语气不协调；C（will change）违反条件状语从句「主将从现」的原则，从句不能直接用 will 表将来；D（would change）把主句形式误放进从句，除非 would 表示意愿，否则不合语法。若从句用 were to change 也属正确虚拟形式，但不在选项中。"
+      explain: "考点：先行词为 all 时定语从句关系代词的选择。当先行词是 all、everything、anything、nothing、little、much 等不定代词，或先行词被 all、the only、the very、the last 等词修饰时，关系代词通常用 that，而不用 which；本句 All that we could see 意为「我们所能看到的一切」，故选 B。A（what）本身不是关系代词，不能引导定语从句；它引导名词性从句时前面不能有先行词 all，应说 What we could see was...。C（which）不能用于先行词为 all 的限制性定语从句。D（where）是关系副词，先行词须为地点名词且在从句中作状语，而从句动词 see 缺少宾语。注意对比：All that he said is true 是定语从句；What he said is true 是名词性从句。"
+    },
+    {
+      q: "The survey team ___ the inner chamber when a sudden draught put out their lamps.",
+      options: [
+        "are about to enter",
+        "were about to enter",
+        "have been about to enter",
+        "would enter"
+      ],
+      answer: 1,
+      explain: "考点：be about to do sth when... 结构与过去将来时。该结构表示「正要做某事，就在这时突然发生了另一件事」，其中 when 是并列连词，相当于 and just then，常译为「就在这时」。本句后文 put out 为过去时，说明事情发生在过去，因此主句用过去形式 were about to enter，故选 B，全句意为「考察队正要进入内部洞室，这时一阵突然的气流吹灭了他们的灯」。A（are about to enter）现在时与从句过去时不一致；C（have been about to enter）不合语法，about to 表示「即将」，不与完成进行时连用；D（would enter）只表示过去将来，无法体现「正要……突然……」的临近转折含义。同类结构还有 be on the point of doing sth when...。"
     }
   ]
 };
