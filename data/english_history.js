@@ -539,5 +539,17 @@ window.ENGLISH_HISTORY = [
     topic: "Caves, Karst and the Hidden World Beneath the Ground（洞穴、喀斯特与地面之下的隐秘世界）",
     articleTitle: "Beneath the Surface: How Caves Form and Why They Matter",
     words: ["cave","cavern","grotto","karst","sinkhole","speleology","speleothem","stalactite","stalagmite","calcite","flowstone","rimstone","helictite","dripstone","phreatic","vadose","swallet","ponor","tufa","travertine","dolomite","limestone","passage","chamber","column","pillar","guano","bat","troglobite","pothole"]
+  },
+  {
+    date: "2026-12-02",
+    topic: "Touch, Skin and the Science of Haptic Perception（触觉、皮肤与触觉感知的科学）",
+    articleTitle: "The Sense We Rarely Notice: How Skin Reads the World",
+    words: ["epidermis","dermis","hypodermis","keratin","melanin","pore","follicle","haptic","fingertip","palm","callus","blister","scar","wound","heal","graft","burn","itch","tickle","numb","sensitivity","nerve","friction","grasp","stroke","rub","touch","sweat","proprioception","abrasion"]
+  },
+  {
+    date: "2026-12-03",
+    topic: "Teeth, Enamel and the Science of Dental Health（牙齿、牙釉质与口腔健康科学）",
+    articleTitle: "The Hardest Tissue: How Teeth Record a Life",
+    words: ["tooth","enamel","dentin","gum","molar","incisor","canine","premolar","jaw","saliva","fluoride","plaque","tartar","cavity","filling","dentist","orthodontist","hygienist","extraction","chew","floss","toothpaste","mouthwash","deciduous","abscess","denture","veneer","alveolar","calcium","phosphate"]
   }
 ];

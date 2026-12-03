@@ -1,135 +1,135 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-12-01",
-  topic: "Caves, Karst and the Hidden World Beneath the Ground（洞穴、喀斯特与地面之下的隐秘世界）",
+  date: "2026-12-03",
+  topic: "Teeth, Enamel and the Science of Dental Health（牙齿、牙釉质与口腔健康科学）",
   article: {
-    title: "Beneath the Surface: How Caves Form and Why They Matter",
-    titleCn: "地表之下：洞穴如何形成，又为何重要",
+    title: "The Hardest Tissue: How Teeth Record a Life",
+    titleCn: "最坚硬的组织：牙齿如何记录一生",
     paras: [
       {
-        en: "Rain is slightly acidic, and over centuries it dissolves rock. In limestone country, water widens cracks until a small passage becomes a cavern. Where the rock is dolomite, the process is slower but no less certain. A sinkhole may open when the roof collapses, swallowing a road or a field. On the surface, karst terrain looks dry, yet streams disappear into a swallet and reappear elsewhere. Speleology, the study of caves, reveals a landscape that maps alone cannot show.",
-        cn: "雨水略带酸性，几个世纪以来不断溶解岩石。在石灰岩地区，水把裂缝逐渐拓宽，一条小小的通道最终变成巨大的洞穴。若岩石是白云岩，这一过程较慢，却同样确定无疑。洞顶塌陷时可能突然出现落水洞，吞下道路或农田。地表上的喀斯特地貌看似干燥，溪流却钻入落水洞，在别处重新出现。洞穴学揭示了一种仅靠地图无法呈现的地下景观。"
+        en: "A tooth looks simple, yet it is a layered organ. The crown is covered by enamel, the hardest tissue in the body, which resists chewing but cannot repair itself once damaged. Beneath it lies dentin, a softer, yellowish material that conducts sensation. At the centre sits a soft core containing nerves and blood vessels. The root anchors the tooth in the alveolar bone of the jaw, while the gum seals the junction. Saliva washes the surface and neutralises acid.",
+        cn: "牙齿看上去很简单，其实是一个分层的器官。牙冠外面覆盖着牙釉质，这是人体最坚硬的组织，能承受咀嚼，但一旦受损便无法自我修复。釉质下方是牙本质，一种较软、略呈黄色的物质，能够传导感觉。中心是柔软的牙髓核心，内含神经和血管。牙根把牙齿固定在颌骨的牙槽骨中，牙龈则封闭二者的交界处。唾液不断冲洗牙齿表面并中和酸性物质。"
       },
       {
-        en: "Once underground, water hangs from the ceiling. Each drop leaves a ring of calcite, and over thousands of years these rings build a stalactite. Where the drop falls, a stalagmite grows upward; when the two meet, a column joins floor to roof. Flowstone coats the walls like waterfalls, while rimstone dams collect pools. A helictite twists away from gravity, and a curtain of dripstone glows in a lamp's beam. Such a speleothem grows a few millimetres a year.",
-        cn: "进入地下后，水悬挂在洞顶。每一滴水都留下一圈方解石，历经数千年，这些环圈便形成一根钟乳石。水滴落处，一根石笋向上生长；两者相接时，一根石柱便连接了地面与洞顶。流石像瀑布一样覆在岩壁上，边石坝围出一处处水潭。螺旋石违背重力向旁弯曲，一片滴水石帘在灯光下熠熠生辉。这样的洞穴沉积物每年只生长几毫米。"
+        en: "Humans grow two sets of teeth. The deciduous set appears in infancy and is gradually replaced by permanent teeth during childhood. Incisors cut food, canines tear it, and premolars and molars crush it into small pieces. This division of labour allows a varied diet, but it makes the mouth a busy ecosystem. Each day, saliva carries minerals such as calcium and phosphate back into enamel, repairing tiny losses before they become a cavity. Brushing and flossing support that natural repair.",
+        cn: "人类一生会长出两套牙齿。乳牙在婴儿期萌出，并在儿童期逐渐被恒牙替换。门齿切断食物，犬齿撕裂食物，前磨牙和磨牙则把食物碾碎。这种分工使饮食可以多样化，但也让口腔成为一个忙碌的生态系统。每天，唾液把钙和磷酸盐等矿物质带回釉质，在微小损伤变成龋洞之前将其修复。刷牙和使用牙线则支持这种天然修复。"
       },
       {
-        en: "Water in a cave belongs to two zones. Vadose water trickles through cracks and feeds formations above; below the water table, the phreatic zone is saturated. A ponor is the point where a stream sinks, while a pothole opens from the surface. Some formations are sealed by tufa or travertine carried in solution. Life is scarce but specialised: a bat roosts near the entrance, its guano supporting insects, and a troglobite lives in darkness, blind and pale.",
-        cn: "洞穴中的水属于两个带。包气带的水沿裂缝渗下，滋养上方的沉积物；地下水位以下，饱水带处于饱和状态。落水洞是溪流沉入地下的位置，而竖井则从地表向下开口。有些构造被水中携带的钙华或石灰华封住。这里的生命稀少却高度特化：蝙蝠在入口附近栖息，它的粪便供养昆虫；一只穴居生物生活在黑暗中，盲眼而苍白。"
+        en: "Decay begins when bacteria in plaque turn sugar into acid. The acid dissolves minerals, and a small cavity forms. If it reaches dentin, the tooth may become sensitive; if it reaches the core, an abscess can develop. Tartar, a hardened form of plaque, collects along the gum line and can cause gingivitis. A dentist may remove the damaged tissue and place a filling, or, when the injury is severe, recommend an extraction. Fluoride in toothpaste strengthens enamel against acid.",
+        cn: "当牙菌斑中的细菌把糖转化为酸时，蛀牙就开始了。酸溶解矿物质，于是形成一个小龋洞。如果龋洞深入牙本质，牙齿可能变得敏感；若波及牙髓核心，则可能形成脓肿。牙石是牙菌斑硬化后的产物，聚集在牙龈边缘，可能引发牙龈炎。牙医可以清除受损组织并进行填充，若损伤严重，则建议拔牙。牙膏中的氟化物能增强釉质对酸的抵抗力。"
       },
       {
-        en: "For people, a grotto is a resource and an archive. Caves store water, shelter species and preserve pollen, bones and ash layers that historians can date. Yet a visitor's touch can stain a pillar, and lighting encourages algae on a stalagmite. Protecting a cave means limiting air flow, cleaning boots and counting footprints. Watching a rimstone pool or a passage, it is easy to forget how long a chamber took to form — and how quickly people can damage it.",
-        cn: "对人们而言，洞窟既是资源，也是档案。洞穴储存水源，庇护物种，还保存花粉、骨骼和灰烬层，历史学家可以据此测定年代。然而，游客的一次触摸就可能弄脏石柱，灯光则会促使藻类在石笋上生长。保护洞穴意味着限制气流、清洁靴底并统计脚印。望着一处边石水潭或一条通道，人们很容易忘记一个洞室用了多久才形成，又很容易忽视人类能多快毁掉它。"
+        en: "Teeth also record habits and history. Grinding the jaw at night wears the enamel flat, while a lifelong diet may stain it. An orthodontist can move teeth with gentle pressure, straightening a bite that is hard to clean. A hygienist then teaches patients how to brush and floss without injuring the gum. For archaeologists, worn teeth reveal what people ate and how they worked. Even a single molar can show whether a childhood was stressed or well fed.",
+        cn: "牙齿还记录着习惯与历史。夜间磨牙会把釉质磨平，而长期的饮食习惯可能使其着色。正畸医生可以用温和的压力移动牙齿，把难以清洁的咬合排列整齐。随后，口腔保健员会教患者如何刷牙和使用牙线而不损伤牙龈。对考古学家而言，磨损的牙齿能揭示古人吃什么、怎样劳作。哪怕仅仅一颗磨牙，也能显示一个人的童年是压力重重还是营养充足。"
       }
     ],
     glossary: [
-      { w: "cave", pos: "n.", p: "/keɪv/", cn: "洞穴；山洞" },
-      { w: "cavern", pos: "n.", p: "/ˈkævən/", cn: "大洞穴；洞窟" },
-      { w: "grotto", pos: "n.", p: "/ˈɡrɒtəʊ/", cn: "小洞穴；岩洞" },
-      { w: "karst", pos: "n.", p: "/kɑːst/", cn: "喀斯特；岩溶地貌" },
-      { w: "sinkhole", pos: "n.", p: "/ˈsɪŋkhəʊl/", cn: "落水洞；塌陷坑" },
-      { w: "speleology", pos: "n.", p: "/ˌspiːliˈɒlədʒi/", cn: "洞穴学" },
-      { w: "speleothem", pos: "n.", p: "/ˈspiːliəθem/", cn: "洞穴沉积物" },
-      { w: "stalactite", pos: "n.", p: "/ˈstæləktaɪt/", cn: "钟乳石" },
-      { w: "stalagmite", pos: "n.", p: "/ˈstæləɡmaɪt/", cn: "石笋" },
-      { w: "calcite", pos: "n.", p: "/ˈkælsaɪt/", cn: "方解石" },
-      { w: "flowstone", pos: "n.", p: "/ˈfləʊstəʊn/", cn: "流石" },
-      { w: "rimstone", pos: "n.", p: "/ˈrɪmstəʊn/", cn: "边石；池边石" },
-      { w: "helictite", pos: "n.", p: "/ˈhelɪkaɪt/", cn: "螺旋石" },
-      { w: "dripstone", pos: "n.", p: "/ˈdrɪpstəʊn/", cn: "滴水石" },
-      { w: "phreatic", pos: "adj.", p: "/friˈætɪk/", cn: "饱水带的；潜水的" },
-      { w: "vadose", pos: "adj.", p: "/ˈveɪdəʊs/", cn: "包气带的；渗流的" },
-      { w: "swallet", pos: "n.", p: "/ˈswɒlɪt/", cn: "落水洞；地下入口" },
-      { w: "ponor", pos: "n.", p: "/ˈpɒnɔː(r)/", cn: "消水点；落水洞" },
-      { w: "tufa", pos: "n.", p: "/ˈtjuːfə/", cn: "钙华；石灰华" },
-      { w: "travertine", pos: "n.", p: "/ˈtrævətiːn/", cn: "石灰华；洞石" },
-      { w: "dolomite", pos: "n.", p: "/ˈdɒləmaɪt/", cn: "白云岩" },
-      { w: "limestone", pos: "n.", p: "/ˈlaɪmstəʊn/", cn: "石灰岩" },
-      { w: "passage", pos: "n.", p: "/ˈpæsɪdʒ/", cn: "通道；走廊" },
-      { w: "chamber", pos: "n.", p: "/ˈtʃeɪmbə(r)/", cn: "洞室；房间" },
-      { w: "column", pos: "n.", p: "/ˈkɒləm/", cn: "石柱；柱子" },
-      { w: "pillar", pos: "n.", p: "/ˈpɪlə(r)/", cn: "柱子；石柱" },
-      { w: "guano", pos: "n.", p: "/ˈɡwɑːnəʊ/", cn: "蝙蝠粪；鸟粪" },
-      { w: "troglobite", pos: "n.", p: "/ˈtrɒɡləbaɪt/", cn: "穴居生物" }
+      { w: "crown", pos: "n.", p: "/kraʊn/", cn: "牙冠；王冠" },
+      { w: "enamel", pos: "n.", p: "/ɪˈnæml/", cn: "牙釉质；珐琅" },
+      { w: "dentin", pos: "n.", p: "/ˈdentɪn/", cn: "牙本质" },
+      { w: "alveolar", pos: "adj.", p: "/ælˈviːələ(r)/", cn: "牙槽的；肺泡的" },
+      { w: "jaw", pos: "n.", p: "/dʒɔː/", cn: "颌；下巴" },
+      { w: "gum", pos: "n.", p: "/ɡʌm/", cn: "牙龈" },
+      { w: "saliva", pos: "n.", p: "/səˈlaɪvə/", cn: "唾液" },
+      { w: "neutralises", pos: "v.", p: "/ˈnjuːtrəlaɪzɪz/", cn: "中和；使失效" },
+      { w: "deciduous", pos: "adj.", p: "/dɪˈsɪdjuəs/", cn: "乳牙的；落叶的" },
+      { w: "incisors", pos: "n.", p: "/ɪnˈsaɪzəz/", cn: "门齿；切牙" },
+      { w: "canines", pos: "n.", p: "/ˈkeɪnaɪnz/", cn: "犬齿；尖牙" },
+      { w: "premolars", pos: "n.", p: "/ˌpriːˈməʊləz/", cn: "前磨牙；前臼齿" },
+      { w: "molars", pos: "n.", p: "/ˈməʊləz/", cn: "磨牙；臼齿" },
+      { w: "calcium", pos: "n.", p: "/ˈkælsiəm/", cn: "钙" },
+      { w: "phosphate", pos: "n.", p: "/ˈfɒsfeɪt/", cn: "磷酸盐" },
+      { w: "cavity", pos: "n.", p: "/ˈkævəti/", cn: "龋洞；空腔" },
+      { w: "acid", pos: "n.", p: "/ˈæsɪd/", cn: "酸；酸性物质" },
+      { w: "dissolves", pos: "v.", p: "/dɪˈzɒlvz/", cn: "溶解；消散" },
+      { w: "abscess", pos: "n.", p: "/ˈæbses/", cn: "脓肿" },
+      { w: "tartar", pos: "n.", p: "/ˈtɑːtə(r)/", cn: "牙石；酒石" },
+      { w: "gingivitis", pos: "n.", p: "/ˌdʒɪndʒɪˈvaɪtɪs/", cn: "牙龈炎" },
+      { w: "filling", pos: "n.", p: "/ˈfɪlɪŋ/", cn: "补牙填充物；填充" },
+      { w: "extraction", pos: "n.", p: "/ɪkˈstrækʃn/", cn: "拔牙；提取" },
+      { w: "fluoride", pos: "n.", p: "/ˈflɔːraɪd/", cn: "氟化物" },
+      { w: "toothpaste", pos: "n.", p: "/ˈtuːθpeɪst/", cn: "牙膏" },
+      { w: "orthodontist", pos: "n.", p: "/ˌɔːθəˈdɒntɪst/", cn: "正畸医生" },
+      { w: "hygienist", pos: "n.", p: "/haɪˈdʒiːənɪst/", cn: "口腔保健员；卫生员" },
+      { w: "grinding", pos: "n.", p: "/ˈɡrɪndɪŋ/", cn: "磨牙；研磨" }
     ]
   },
   words: [
-    { w: "cave", pos: "n.", p: "/keɪv/", cn: "洞穴；山洞", ex: "The cave stays cool even on the hottest summer day.", exCn: "即使在最热的夏日，这个洞穴也保持凉爽。" },
-    { w: "cavern", pos: "n.", p: "/ˈkævən/", cn: "大洞穴；洞窟", ex: "The guide led us into a cavern large enough to hold a cathedral.", exCn: "向导带我们走进一个大到足以容纳一座大教堂的大洞穴。" },
-    { w: "grotto", pos: "n.", p: "/ˈɡrɒtəʊ/", cn: "小洞穴；岩洞", ex: "A small grotto behind the waterfall became a place of quiet worship.", exCn: "瀑布后面的一处小洞窟成了安静的祈祷之所。" },
-    { w: "karst", pos: "n.", p: "/kɑːst/", cn: "喀斯特；岩溶地貌", ex: "Geologists call this landscape karst, with sinkholes and underground rivers.", exCn: "地质学家称这种地貌为喀斯特，那里有落水洞和地下河。" },
-    { w: "sinkhole", pos: "n.", p: "/ˈsɪŋkhəʊl/", cn: "落水洞；塌陷坑", ex: "A sinkhole appeared in the road after days of heavy rain.", exCn: "连日暴雨后，路面上出现了一个塌陷坑。" },
-    { w: "speleology", pos: "n.", p: "/ˌspiːliˈɒlədʒi/", cn: "洞穴学", ex: "His research in speleology explains how underground rivers change course.", exCn: "他在洞穴学方面的研究解释了地下河如何改道。" },
-    { w: "speleothem", pos: "n.", p: "/ˈspiːliəθem/", cn: "洞穴沉积物", ex: "Every speleothem grows slowly as minerals are left behind by water.", exCn: "每一处洞穴沉积物都随着水留下的矿物质缓慢生长。" },
-    { w: "stalactite", pos: "n.", p: "/ˈstæləktaɪt/", cn: "钟乳石", ex: "A thin stalactite hung above the pool, dripping once every minute.", exCn: "一根细小的钟乳石悬在水池上方，每分钟滴落一次。" },
-    { w: "stalagmite", pos: "n.", p: "/ˈstæləɡmaɪt/", cn: "石笋", ex: "The tallest stalagmite in the chamber took thousands of years to form.", exCn: "这个洞室里最高的石笋花了数千年才形成。" },
-    { w: "calcite", pos: "n.", p: "/ˈkælsaɪt/", cn: "方解石", ex: "Rain leaves calcite on the roof, layer upon layer.", exCn: "雨水在洞顶留下一层又一层方解石。" },
-    { w: "flowstone", pos: "n.", p: "/ˈfləʊstəʊn/", cn: "流石", ex: "Smooth flowstone covered the wall like a frozen curtain.", exCn: "光滑的流石像凝固的帘幕一样覆盖着岩壁。" },
-    { w: "rimstone", pos: "n.", p: "/ˈrɪmstəʊn/", cn: "边石；池边石", ex: "A rimstone dam held a shallow pool clear as glass.", exCn: "一道边石坝拦住了一池清澈如镜的浅水。" },
-    { w: "helictite", pos: "n.", p: "/ˈhelɪkaɪt/", cn: "螺旋石", ex: "A rare helictite curved sideways, seeming to ignore gravity.", exCn: "一根罕见的螺旋石向侧面弯曲，仿佛无视重力。" },
-    { w: "dripstone", pos: "n.", p: "/ˈdrɪpstəʊn/", cn: "滴水石", ex: "The lamp made a curtain of dripstone glitter like ice.", exCn: "灯光让一片滴水石帘像冰一样闪闪发光。" },
-    { w: "phreatic", pos: "adj.", p: "/friˈætɪk/", cn: "饱水带的；潜水的", ex: "Below the water table, the phreatic zone is completely saturated.", exCn: "地下水位以下，饱水带完全处于饱和状态。" },
-    { w: "vadose", pos: "adj.", p: "/ˈveɪdəʊs/", cn: "包气带的；渗流的", ex: "The vadose zone carries rainwater down toward the water table.", exCn: "包气带把雨水向下输送到地下水位。" },
-    { w: "swallet", pos: "n.", p: "/ˈswɒlɪt/", cn: "落水洞；地下入口", ex: "The stream vanished into a swallet at the edge of the field.", exCn: "溪流在田边消失于一个落水洞中。" },
-    { w: "ponor", pos: "n.", p: "/ˈpɒnɔː(r)/", cn: "消水点；落水洞", ex: "At the ponor, the river disappears beneath the limestone ridge.", exCn: "在消水点，河流消失在石灰岩山脊之下。" },
-    { w: "tufa", pos: "n.", p: "/ˈtjuːfə/", cn: "钙华；石灰华", ex: "Deposits of tufa sometimes seal the entrance to a cave.", exCn: "钙华沉积物有时会封住洞穴的入口。" },
-    { w: "travertine", pos: "n.", p: "/ˈtrævətiːn/", cn: "石灰华；洞石", ex: "Warm springs built terraces of travertine around the pool.", exCn: "温泉在水池周围形成了层层石灰华台地。" },
-    { w: "dolomite", pos: "n.", p: "/ˈdɒləmaɪt/", cn: "白云岩", ex: "Unlike limestone, dolomite dissolves more slowly in weak acid.", exCn: "与石灰岩不同，白云岩在弱酸中溶解得更慢。" },
-    { w: "limestone", pos: "n.", p: "/ˈlaɪmstəʊn/", cn: "石灰岩", ex: "Most caves form in limestone, which rain can slowly dissolve.", exCn: "大多数洞穴形成于石灰岩中，雨水可以慢慢将其溶解。" },
-    { w: "passage", pos: "n.", p: "/ˈpæsɪdʒ/", cn: "通道；走廊", ex: "A narrow passage led from the entrance into the main chamber.", exCn: "一条狭窄的通道从入口通向主洞室。" },
-    { w: "chamber", pos: "n.", p: "/ˈtʃeɪmbə(r)/", cn: "洞室；房间", ex: "The explorers entered a chamber whose ceiling was lost in darkness.", exCn: "探险者进入了一个洞室，其顶部隐没在黑暗中。" },
-    { w: "column", pos: "n.", p: "/ˈkɒləm/", cn: "石柱；柱子", ex: "A stalactite and a stalagmite had joined to form a column.", exCn: "一根钟乳石和一根石笋相连，形成了一根石柱。" },
-    { w: "pillar", pos: "n.", p: "/ˈpɪlə(r)/", cn: "柱子；石柱", ex: "Visitors were asked not to touch the pillar near the path.", exCn: "游客被要求不要触摸小径旁的石柱。" },
-    { w: "guano", pos: "n.", p: "/ˈɡwɑːnəʊ/", cn: "蝙蝠粪；鸟粪", ex: "Bat guano supports insects that live near the cave entrance.", exCn: "蝙蝠粪养活着洞穴入口附近生活的昆虫。" },
-    { w: "bat", pos: "n.", p: "/bæt/", cn: "蝙蝠", ex: "A bat brushed past our faces as we left the tunnel.", exCn: "我们离开隧道时，一只蝙蝠从脸旁掠过。" },
-    { w: "troglobite", pos: "n.", p: "/ˈtrɒɡləbaɪt/", cn: "穴居生物", ex: "A blind troglobite can survive in a world without light.", exCn: "盲眼的穴居生物能在没有光线的世界里生存。" },
-    { w: "pothole", pos: "n.", p: "/ˈpɒthəʊl/", cn: "竖井；坑洞", ex: "The pothole dropped straight down for nearly twenty metres.", exCn: "这个竖井笔直向下延伸近二十米。" }
+    { w: "tooth", pos: "n.", p: "/tuːθ/", cn: "牙齿", ex: "A loose tooth fell out while she was eating an apple.", exCn: "她吃苹果时，一颗松动的牙齿掉了下来。" },
+    { w: "enamel", pos: "n.", p: "/ɪˈnæml/", cn: "牙釉质；珐琅", ex: "Acid gradually wears away the enamel on the back teeth.", exCn: "酸会逐渐磨损后排牙齿的釉质。" },
+    { w: "dentin", pos: "n.", p: "/ˈdentɪn/", cn: "牙本质", ex: "Once decay reaches the dentin, the tooth may start to ache.", exCn: "一旦蛀蚀到达牙本质，牙齿就可能开始疼痛。" },
+    { w: "gum", pos: "n.", p: "/ɡʌm/", cn: "牙龈", ex: "A healthy gum is pink and firm, never swollen or bleeding.", exCn: "健康的牙龈呈粉色且紧实，不会肿胀或出血。" },
+    { w: "molar", pos: "n.", p: "/ˈməʊlə(r)/", cn: "磨牙；臼齿", ex: "A molar has several cusps for crushing tough food.", exCn: "磨牙有几个牙尖，用来碾碎坚韧的食物。" },
+    { w: "incisor", pos: "n.", p: "/ɪnˈsaɪzə(r)/", cn: "门齿；切牙", ex: "An incisor is shaped like a chisel for cutting food.", exCn: "门齿形状像凿子，用来切断食物。" },
+    { w: "canine", pos: "n.", p: "/ˈkeɪnaɪn/", cn: "犬齿；尖牙", ex: "The canine stands at the corner of the dental arch.", exCn: "犬齿位于牙弓的转角处。" },
+    { w: "premolar", pos: "n.", p: "/ˌpriːˈməʊlə(r)/", cn: "前磨牙；前臼齿", ex: "Each premolar helps pass food from the front teeth to the molars.", exCn: "每颗前磨牙都帮助把食物从前牙传递到磨牙。" },
+    { w: "jaw", pos: "n.", p: "/dʒɔː/", cn: "颌；下巴", ex: "He opened his jaw wide so the dentist could see the back teeth.", exCn: "他张大下巴，好让牙医看见后排的牙齿。" },
+    { w: "saliva", pos: "n.", p: "/səˈlaɪvə/", cn: "唾液", ex: "Saliva begins digestion before food reaches the stomach.", exCn: "食物到达胃之前，唾液就已经开始消化。" },
+    { w: "fluoride", pos: "n.", p: "/ˈflɔːraɪd/", cn: "氟化物", ex: "Fluoride makes tooth surfaces more resistant to acid attacks.", exCn: "氟化物使牙齿表面更能抵抗酸的侵蚀。" },
+    { w: "plaque", pos: "n.", p: "/plæk/", cn: "牙菌斑", ex: "Plaque builds up along the gum line overnight.", exCn: "牙菌斑会在夜间沿牙龈边缘堆积。" },
+    { w: "tartar", pos: "n.", p: "/ˈtɑːtə(r)/", cn: "牙石", ex: "Once plaque hardens into tartar, only a dentist can remove it.", exCn: "牙菌斑一旦硬化成牙石，只有牙医才能将其清除。" },
+    { w: "cavity", pos: "n.", p: "/ˈkævəti/", cn: "龋洞；空腔", ex: "A small cavity can be filled in a single short visit.", exCn: "一个小龋洞一次简短的就诊就能补好。" },
+    { w: "filling", pos: "n.", p: "/ˈfɪlɪŋ/", cn: "补牙填充物；填充", ex: "The filling was replaced after fifteen years of wear.", exCn: "那颗补牙填充物在磨损十五年后被更换。" },
+    { w: "dentist", pos: "n.", p: "/ˈdentɪst/", cn: "牙医", ex: "The dentist recommended a check-up every six months.", exCn: "牙医建议每六个月做一次检查。" },
+    { w: "orthodontist", pos: "n.", p: "/ˌɔːθəˈdɒntɪst/", cn: "正畸医生", ex: "An orthodontist can correct crowded teeth with gentle pressure.", exCn: "正畸医生可以用温和的压力矫正拥挤的牙齿。" },
+    { w: "hygienist", pos: "n.", p: "/haɪˈdʒiːənɪst/", cn: "口腔保健员；卫生员", ex: "The hygienist showed her a better way to clean between teeth.", exCn: "口腔保健员向她示范了清洁牙缝的更好方法。" },
+    { w: "extraction", pos: "n.", p: "/ɪkˈstrækʃn/", cn: "拔牙；提取", ex: "An extraction is avoided whenever the tooth can be saved.", exCn: "只要牙齿能够保留，就尽量避免拔牙。" },
+    { w: "chew", pos: "v.", p: "/tʃuː/", cn: "咀嚼", ex: "Chew slowly to give the saliva time to work.", exCn: "慢慢咀嚼，让唾液有时间发挥作用。" },
+    { w: "floss", pos: "v.", p: "/flɒs/", cn: "使用牙线清洁牙缝", ex: "Dentists advise patients to floss once a day.", exCn: "牙医建议患者每天使用一次牙线。" },
+    { w: "toothpaste", pos: "n.", p: "/ˈtuːθpeɪst/", cn: "牙膏", ex: "A pea-sized amount of toothpaste is enough for an adult.", exCn: "对成年人来说，豌豆大小的牙膏就足够了。" },
+    { w: "mouthwash", pos: "n.", p: "/ˈmaʊθwɒʃ/", cn: "漱口水", ex: "Mouthwash can reduce bacteria but cannot replace brushing.", exCn: "漱口水可以减少细菌，但不能替代刷牙。" },
+    { w: "deciduous", pos: "adj.", p: "/dɪˈsɪdjuəs/", cn: "乳牙的；落叶的", ex: "Deciduous teeth begin to fall out around the age of six.", exCn: "乳牙大约在六岁左右开始脱落。" },
+    { w: "abscess", pos: "n.", p: "/ˈæbses/", cn: "脓肿", ex: "A dental abscess can cause swelling in the cheek.", exCn: "牙脓肿可能导致脸颊肿胀。" },
+    { w: "denture", pos: "n.", p: "/ˈdentʃə(r)/", cn: "假牙；义齿", ex: "A poorly fitted denture makes chewing uncomfortable.", exCn: "不合适的假牙会让咀嚼变得不舒服。" },
+    { w: "veneer", pos: "n.", p: "/vəˈnɪə(r)/", cn: "牙贴面；饰面", ex: "A thin veneer can cover a stained front tooth.", exCn: "一层薄薄的贴面可以覆盖变色的前牙。" },
+    { w: "alveolar", pos: "adj.", p: "/ælˈviːələ(r)/", cn: "牙槽的；肺泡的", ex: "The alveolar bone holds each root firmly in place.", exCn: "牙槽骨把每个牙根牢牢固定在原位。" },
+    { w: "calcium", pos: "n.", p: "/ˈkælsiəm/", cn: "钙", ex: "Milk and leafy greens are useful sources of calcium.", exCn: "牛奶和绿叶蔬菜是钙的有益来源。" },
+    { w: "phosphate", pos: "n.", p: "/ˈfɒsfeɪt/", cn: "磷酸盐", ex: "Phosphate works with calcium to rebuild weakened enamel.", exCn: "磷酸盐与钙共同作用，重建变弱的釉质。" }
   ],
   vocabArticle: {
-    title: "A World Without Daylight（没有日光的世界）",
-    titleCn: "没有日光的世界",
+    title: "A Life in the Mouth（口腔里的一生）",
+    titleCn: "口腔里的一生",
     paras: [
       {
-        en: "A cave begins as a crack. In limestone, slightly acidic rain widens a passage until a chamber opens; in dolomite, the same work takes longer. On karst ground, a sinkhole can swallow a field, and a pothole drops like a well. A stream may vanish into a swallet or pour through a ponor, then travel for kilometres unseen. Speleology maps this hidden country, showing that a grotto is not an isolated hole but part of a connected underground drainage system.",
-        cn: "洞穴始于一条裂缝。在石灰岩中，略带酸性的雨水拓宽通道，直到一个洞室打开；在白云岩中，同样的过程要慢得多。在喀斯特地面上，落水洞可能吞没农田，竖井则像一口井那样垂直向下。溪流可能消失在落水洞里，或穿过消水点，随后在数公里外不为人知地流淌。洞穴学描绘这片隐秘的地域，表明洞窟并非孤立的洞口，而是相互连通的地下水系的一部分。"
+        en: "Think of the mouth as a small workshop. A single tooth has a crown above the gum and a root below it. The crown is wrapped in enamel, while dentin underneath gives it strength and a faint yellow tone. The root sits in alveolar bone inside the jaw. Saliva flows continually, carrying calcium and phosphate back into the surface and washing away waste. Even a molar, built for grinding, depends on this daily repair to survive decades of use.",
+        cn: "不妨把口腔想象成一个小作坊。一颗牙齿在牙龈上方有牙冠，下方有牙根。牙冠外包裹着釉质，其下的牙本质赋予它强度和淡淡的黄色调。牙根坐落在颌骨内的牙槽骨中。唾液持续流动，把钙和磷酸盐带回牙齿表面，并冲走废物。即使是天生用于研磨的磨牙，也要依靠这种每日修复，才能承受数十年的使用。"
       },
       {
-        en: "Water builds as well as dissolves. A drop hanging from the roof leaves calcite behind; slowly it grows a stalactite, while the splash below raises a stalagmite. When both meet, a column joins the floor to the ceiling. Flowstone spreads over a wall, rimstone holds pools in shallow basins, and a helictite bends against gravity. A curtain of dripstone shines in the lamp. Each speleothem is a slow record of climate, added layer by layer over human lifetimes.",
-        cn: "水既会溶解，也会建造。悬在洞顶的一滴水留下方解石；久而久之，它长成一根钟乳石，而下方溅落处则升起一根石笋。两者相遇时，一根石柱把地面与洞顶连接起来。流石铺展在岩壁上，边石围出浅浅的水潭，螺旋石逆着重力弯曲。一片滴水石帘在灯光下闪耀。每处洞穴沉积物都是缓慢的气候记录，在人的一生中一层层累加。"
+        en: "Children begin with a deciduous set. An incisor cuts, a canine tears, and a premolar or molar crushes, so each shape has a job. As the jaw grows, these small teeth loosen and make room for stronger ones. An orthodontist may later use steady pressure to align them, and a dentist checks that the bite is even. A hygienist shows how to brush and floss without scraping the gum, because a clean edge of tissue resists disease.",
+        cn: "儿童最初拥有的是一套乳牙。门齿负责切断，犬齿负责撕裂，前磨牙或磨牙负责碾碎，因此每种形状各有分工。随着颌骨生长，这些小牙齿逐渐松动，为更强壮的恒牙腾出位置。之后，正畸医生可能用持续的压力把它们排列整齐，牙医则检查咬合是否均匀。口腔保健员会示范如何刷牙和使用牙线而不刮伤牙龈，因为清洁的边缘组织更能抵抗疾病。"
       },
       {
-        en: "Below the water table lies the phreatic zone, saturated and still; above it, vadose water runs down cracks and feeds the deposits. A cave in this zone may hold tufa or travertine, pale minerals that seal an opening. Life here is stubborn. A bat hangs near the entrance, and its guano feeds a whole community of insects. Deeper still, a troglobite manages without light, blind, colourless and patient. A cavern that seems empty is in fact crowded with small adaptations.",
-        cn: "地下水位以下是饱和而静止的饱水带；其上，包气带的水沿裂缝向下流，滋养沉积物。这一带的洞穴可能含有钙华或石灰华，这些浅色矿物会封住开口。这里的生命顽强。蝙蝠在入口附近倒挂，它的蝙蝠粪养活了一整个昆虫群落。更深处，一只穴居生物在没有光线的世界里生存，盲眼、无色而耐心。看似空无一物的巨大洞穴，其实挤满了微小的适应。"
+        en: "Trouble starts when plaque sticks to the surface. Bacteria feed on sugar and release acid that opens a cavity. If the damage stays shallow, a filling can close it; if it reaches the nerve, an abscess may form and an extraction becomes necessary. Tartar is plaque that has hardened and is harder to remove. Fluoride in toothpaste strengthens the outer layer, and mouthwash can reach places a brush misses. Chew carefully, and the surface lasts longer.",
+        cn: "麻烦始于牙菌斑附着在牙齿表面。细菌以糖为食，释放酸，形成一个龋洞。如果损伤较浅，可以用填充物封闭；若伤及神经，则可能形成脓肿，此时拔牙就成为必要的选择。牙石是已经硬化的牙菌斑，更难清除。牙膏中的氟化物强化外层结构，漱口水则能触及牙刷遗漏的地方。仔细咀嚼，牙面就能维持得更久。"
       },
       {
-        en: "Visitors often imagine that rock cannot change quickly. In fact, a touch can stain a pillar, and a lamp left burning can green the walls with algae. A sinkhole may open after a storm; a passage may flood without warning. If we protect a pothole, a swallet and the cave beyond them, we protect the water that towns drink. A grotto is worth more as a living system than as a photographed backdrop. Speleology teaches that patience: watch a stalagmite for a year and little seems to happen, yet the record is being written.",
-        cn: "游客常常以为岩石不会迅速变化。事实上，一次触摸就可能弄脏石柱，一盏长时间点亮的灯会让藻类爬上岩壁。暴雨后，落水洞可能突然张开；一条通道可能毫无预兆地被淹没。如果我们保护竖井、落水洞以及它们后面的洞穴，我们就保护了城镇饮用的水。洞窟作为活的系统，远比作为拍照背景更有价值。洞穴学教人耐心：盯着一根石笋看上一年似乎毫无变化，但记录仍在书写。"
+        en: "Not every problem is disease. A worn veneer or a loose denture can change how a person eats, and grinding the jaw at night may flatten the enamel. A skilled dentist asks about habits before proposing treatment, since a crown is not the only answer. The interesting fact is that teeth outlast most other tissues: a molar can reveal age, diet and even the stress of a childhood long after the person is gone.",
+        cn: "并非所有问题都是疾病造成的。磨损的贴面或松动的假牙会改变一个人的进食方式，夜间磨动颌骨也可能把釉质磨平。经验丰富的牙医在提出治疗方案前会先询问生活习惯，因为牙冠并不是唯一的答案。有趣的是，牙齿比大多数其他组织都更持久：即使在人去世很久之后，一颗磨牙仍能揭示其年龄、饮食，甚至童年承受过的压力。"
       }
     ]
   },
   grammar: [
     {
-      q: "All ___ we could see from the entrance was a narrow passage leading into the dark.",
+      q: "Fluoride may be ___ effective a weapon against decay as a balanced diet.",
       options: [
-        "what",
-        "that",
-        "which",
-        "where"
+        "so",
+        "as",
+        "too",
+        "very"
       ],
       answer: 1,
-      explain: "考点：先行词为 all 时定语从句关系代词的选择。当先行词是 all、everything、anything、nothing、little、much 等不定代词，或先行词被 all、the only、the very、the last 等词修饰时，关系代词通常用 that，而不用 which；本句 All that we could see 意为「我们所能看到的一切」，故选 B。A（what）本身不是关系代词，不能引导定语从句；它引导名词性从句时前面不能有先行词 all，应说 What we could see was...。C（which）不能用于先行词为 all 的限制性定语从句。D（where）是关系副词，先行词须为地点名词且在从句中作状语，而从句动词 see 缺少宾语。注意对比：All that he said is true 是定语从句；What he said is true 是名词性从句。"
+      explain: "考点：as + 形容词 + a/an + 单数可数名词 + as 的同级比较结构。当形容词修饰单数可数名词且该名词带有不定冠词时，冠词必须放在形容词之后、名词之前，即 as effective a weapon as，意为「和……一样有效的武器」，故选 B（as）。A（so）常用于 so + 形容词 + a/an + 名词 + that 结构，表示「如此……以至于」，句末没有 that 从句与之呼应；C（too）构成 too + 形容词 + a/an + 名词 + to do，表示「太……而不能」，语意和搭配均不符；D（very）是程度副词，不能与后面的 as 构成比较结构。类似例句：She is as careful a researcher as her mentor；This is as difficult a decision as we have ever faced。注意语序不可写成 as an effective weapon as。"
     },
     {
-      q: "The survey team ___ the inner chamber when a sudden draught put out their lamps.",
+      q: "It was not until the X-ray was examined ___ the dentist spotted the tiny cavity.",
       options: [
-        "are about to enter",
-        "were about to enter",
-        "have been about to enter",
-        "would enter"
+        "when",
+        "that",
+        "which",
+        "did"
       ],
       answer: 1,
-      explain: "考点：be about to do sth when... 结构与过去将来时。该结构表示「正要做某事，就在这时突然发生了另一件事」，其中 when 是并列连词，相当于 and just then，常译为「就在这时」。本句后文 put out 为过去时，说明事情发生在过去，因此主句用过去形式 were about to enter，故选 B，全句意为「考察队正要进入内部洞室，这时一阵突然的气流吹灭了他们的灯」。A（are about to enter）现在时与从句过去时不一致；C（have been about to enter）不合语法，about to 表示「即将」，不与完成进行时连用；D（would enter）只表示过去将来，无法体现「正要……突然……」的临近转折含义。同类结构还有 be on the point of doing sth when...。"
+      explain: "考点：It was not until... that... 强调句型。强调句型的基本框架是 It is/was + 被强调部分 + that + 句子其余部分；当被强调部分是 not until 引导的时间状语时，固定形式为 It was not until + 时间点 + that + 主句，且 that 从句必须用正常陈述语序，故选 B（that）。本句强调的是「直到X光片被检查之后」这一时间点，that 后 the dentist spotted the tiny cavity 语序正常。A（when）不能用于强调句型；C（which）引导定语从句或名词性从句，此处没有先行词或从句成分可充当；D（did）会构成倒装语序 did the dentist spot，但强调句的 that 从句不可倒装。注意区分：若去掉强调框架，可写成 Not until the X-ray was examined did the dentist spot the tiny cavity（否定短语置于句首，主句部分倒装），两种表达意思相同而结构不同。"
     }
   ]
 };
