@@ -551,5 +551,17 @@ window.ENGLISH_HISTORY = [
     topic: "Teeth, Enamel and the Science of Dental Health（牙齿、牙釉质与口腔健康科学）",
     articleTitle: "The Hardest Tissue: How Teeth Record a Life",
     words: ["tooth","enamel","dentin","gum","molar","incisor","canine","premolar","jaw","saliva","fluoride","plaque","tartar","cavity","filling","dentist","orthodontist","hygienist","extraction","chew","floss","toothpaste","mouthwash","deciduous","abscess","denture","veneer","alveolar","calcium","phosphate"]
+  },
+  {
+    date: "2026-12-04",
+    topic: "Heart, Blood and the Science of Circulation（心脏、血液与循环系统科学）",
+    articleTitle: "The Rhythm of Life: How the Heart Keeps the Body Going",
+    words: ["heart","artery","vein","capillary","aorta","ventricle","atrium","valve","pulse","blood","plasma","platelet","haemoglobin","cholesterol","clot","cardiac","perfusion","diastole","systole","stent","bypass","pacemaker","lumen","endothelium","erythrocyte","coagulation","arrhythmia","murmur","septum","vascular"]
+  },
+  {
+    date: "2026-12-05",
+    topic: "The Human Eye and the Science of Vision（眼睛与视觉的科学）",
+    articleTitle: "A Camera Made of Flesh: How the Eye Turns Light into Sight",
+    words: ["eye","cornea","sclera","aqueous","rod","cone","macula","fovea","vitreous","optic","eyelid","lacrimal","blink","tear","vision","sight","gaze","focus","blurred","dazzle","peripheral","binocular","monocular","accommodation","myopia","hyperopia","astigmatism","presbyopia","cataract","glaucoma"]
   }
 ];
