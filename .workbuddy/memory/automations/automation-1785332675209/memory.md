@@ -233,3 +233,11 @@
 - 信号：黄金=持有，恒指=观望，纳指=卖出。四类各5 hot/5 picks、orderflow四维度+dir，sources 30。
 - 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / sources 30），signal/dir/rating/probability 枚举全部合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`。
 - 提交：本地 commit `7c2d38f` 成功；推送失败——`git push origin main` 报 Could not resolve host: github.com（DNS 解析失败）。按规则未重试，文件已落盘、本地已提交，待网络恢复后手动 `git push origin main`。
+
+## 2026-12-06 10:53 (周日) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2026-12-06，updatedAt=2026-12-06T10:53:13+08:00；周末版，行情基准为12-04 A股/港股/美股收盘、黄金与外汇至12-05早间/周末报价，三段窗口为下周一12-07预案。
+- 取数路径：加载 workbuddy-finance-skill 读红线/路由与 daily-briefing/market-state/macro-transmission/fund-flow；list_installed_plugins 确认无金融类 MCP；domain_search 6 次（全球周末要闻与美股黄金FOMC、A股收盘资金与券商策略、港股恒指南向、期指ETF汇率、黄金持仓机构观点、结售汇与外汇期权波动率）完成取数，未用旧模板编造。
+- 核心行情：非农爆冷+AI硬件二次杀估值+加息终点博弈。美11月非农-0.6万（预期+9万）、前两月下修7.8万、失业率4.0%/参与率61.8%、时薪+0.2%/+3.0%；CME 12月加息25bp约91.5%-96%，2027年由三次降至两次；DXY 104.90结束六连涨但周线六连阳、10Y 5.010%/2Y 4.794%；BTC跌破4.8万美元约23.6万人爆仓。现货金3795(+1.65%)周涨3.85%、COMEX金3820.10(+1.30%)持仓260738增2512手，CFTC净多减7961至92562、SPDR减9.98吨至1034.43吨。纳指24186.78(-2.37%)/费半-6.4%/NVDA-7.8%(10-Q延期+内控重大缺陷)/ORCL-9.44%，ANT+4.10%七连涨。恒指22272.52(-1.17%)四连阴/恒科3469.14周跌4.64%，南向+37.81亿(盈富+43.74亿/卖中芯-12.79亿)，12-07恒科扩容30→50。A股沪指3618.69(-1.24%)/创业板-4.48%、成交2.04万亿放量3959亿、主力-646.49亿(另一口径-779.70亿)，仅家电/食品饮料/银行收红，宽基ETF+263.82亿(510300+90.24亿)。期指前20净空98059手减5769手、总持仓51.6万手减2.17万手、年化贴水9%-12%；人民币中间价6.7050创2022年7月来新高、在岸6.6640/离岸6.6658；10月结售汇顺差549.9亿美元、ATM 1M隐含波动率1.9250%→2.1750%。
+- 信号：黄金=持有，恒指=观望，纳指=卖出。四类各5 hot/5 picks、orderflow四维度+dir，sources 27。
+- 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / sources 27），signal/dir/rating/probability 枚举全部合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`；修正一处 evening buy 缺少括号代码及一处中英混排笔误。
+- 提交：本地 commit `0ec8bff` 成功；推送失败——`git push origin main` 无法连接 github.com:443（21128ms 超时）。按规则未重试，文件已落盘、本地已提交，待网络恢复后手动 `git push origin main`。

@@ -563,5 +563,11 @@ window.ENGLISH_HISTORY = [
     topic: "The Human Eye and the Science of Vision（眼睛与视觉的科学）",
     articleTitle: "A Camera Made of Flesh: How the Eye Turns Light into Sight",
     words: ["eye","cornea","sclera","aqueous","rod","cone","macula","fovea","vitreous","optic","eyelid","lacrimal","blink","tear","vision","sight","gaze","focus","blurred","dazzle","peripheral","binocular","monocular","accommodation","myopia","hyperopia","astigmatism","presbyopia","cataract","glaucoma"]
+  },
+  {
+    date: "2026-12-06",
+    topic: "Ports, Harbours and the Science of Maritime Trade（港口、海港与海上贸易的科学）",
+    articleTitle: "Where the Sea Meets the City: How Ports Keep the World Trading",
+    words: ["harbour","port","quay","berth","dock","wharf","jetty","mooring","anchor","vessel","hull","bow","stern","deck","mast","sail","rudder","crane","customs","stevedore","lighthouse","buoy","dredge","shipyard","maritime","seafarer","tonnage","fleet","ferry","barge"]
   }
 ];

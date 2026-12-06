@@ -1,137 +1,137 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-12-05",
-  topic: "The Human Eye and the Science of Vision（眼睛与视觉的科学）",
+  date: "2026-12-06",
+  topic: "Ports, Harbours and the Science of Maritime Trade（港口、海港与海上贸易的科学）",
   article: {
-    title: "A Camera Made of Flesh: How the Eye Turns Light into Sight",
-    titleCn: "血肉做成的相机：眼睛如何把光变成视觉",
+    title: "Where the Sea Meets the City: How Ports Keep the World Trading",
+    titleCn: "海与城交汇之处：港口如何让世界贸易运转",
     paras: [
       {
-        en: "The eye is often compared to a camera, but living tissue makes a far more intricate instrument. Light first crosses the cornea, a transparent dome that bends incoming rays towards the back of the eyeball. Around it lies the tough white sclera, which protects the globe and anchors the muscles that turn it. Behind the dome sits the aqueous, a clear fluid that nourishes the front chamber. An eyelid sweeps the surface every few seconds, spreading tears and clearing dust.",
-        cn: "眼睛常被比作相机，但活体组织构成的仪器要复杂得多。光首先穿过角膜——一个透明的穹隆，把入射光线折向眼球后部。角膜周围是坚韧的白色巩膜，它保护眼球并固定转动眼球的肌肉。穹隆后面是房水，一种清澈的液体，为前房提供营养。眼睑每隔几秒扫过表面，铺开泪液并清除灰尘。"
+        en: "A harbour is a sheltered stretch of water where a vessel can lie while goods pass between ship and shore. Natural bays once offered enough protection, but ports handle bigger flows. Along the quay, a wharf or jetty gives crews a place to load and unload, while a mooring and an anchor hold the ship steady. A buoy marks the route, a lighthouse guides entry at night, and dock planners must allow for the tide before assigning a berth.",
+        cn: "港口是一片可供避风的水域，货物在船岸之间转运时，船只可以在此停泊。天然海湾曾经提供足够的保护，但如今的港口要应付更大的货流。沿着码头岸线，码头或栈桥为船员提供装卸场所，系泊缆和锚使船保持稳定。浮标标出航道，灯塔在夜间引导船只进港，港口规划人员必须考虑潮汐，才能分配泊位。"
       },
       {
-        en: "At the rear, a lens changes its curve by accommodation, sharpening images onto the retina. A rod responds to faint light at dusk, whereas a cone supports colour and fine detail. Both cluster in the macula, and vision is keenest at its centre, the fovea. The vitreous, a gel filling the chamber, holds the wall steady. Signals travel along the optic nerve to the brain, which assembles them into a stable scene.",
-        cn: "在眼球后部，晶状体通过调节改变曲率，把影像清晰地聚焦到视网膜上。视杆细胞在昏暗光线下起作用，视锥细胞则支持色彩和精细细节。两者密集分布于黄斑，而视觉最敏锐之处是它中心的小凹——中央凹。玻璃体是充满大腔的凝胶，使眼球壁保持稳定。信号沿视神经传到大脑，由大脑把它们组合成稳定的场景。"
+        en: "Behind the bow, a long hull displaces water and carries the weight of thousands of containers. A mast and rigging carry navigation lights, while a rudder at the stern turns the ship and a keel keeps it upright in rough water. On deck, winches and a crane lift cargo into the hold; a stevedore directs the sequence so that heavy items never shift during the voyage. Even a small mistake in ballast can list the vessel dangerously.",
+        cn: "船首之后，长长的船体排开水，承载着数千个集装箱的重量。桅杆和索具承载航行灯，船尾的舵使船转向，龙骨则使它在恶劣海况下保持直立。在甲板上，绞车和起重机把货物吊进货舱；装卸工长指挥作业顺序，使重物在航行中不会移位。即使压舱方面出现一点小差错，也可能让船身危险地倾斜。"
       },
       {
-        en: "Healthy sight depends on precise timing and geometry. A quick blink clears blurred images and restores a smooth film of moisture; without it, the surface dries and the gaze becomes uncomfortable. When rays enter unevenly, astigmatism makes edges appear smeared. Myopia blurs distant objects, while hyperopia makes nearby print hard to read. Presbyopia arrives with age as the lens stiffens. Even a brief dazzle from headlights can disturb night driving, and reflections on wet roads may hide a pedestrian.",
-        cn: "健康的视力取决于精确的时机和几何结构。快速眨眼能清除模糊的影像，恢复一层平滑的湿润膜；否则表面会干燥，注视也会变得不适。当光线进入不均衡时，散光会让边缘显得模糊不清。近视使远处物体模糊，而远视让近处的文字难以阅读。老花眼随年龄增长出现，因为晶状体变硬。即使是车灯造成的一瞬眩光也会干扰夜间驾驶，湿路上的反光可能遮住行人。"
+        en: "A port is more than a strip of concrete. It is a gateway where customs officers check paperwork, inspectors weigh bulk deliveries, and trains wait to carry goods inland. Nearby, a shipyard repairs damaged vessels in a drydock, and engineers dredge the seabed so deep ships can enter. Every hour of delay adds cost, so authorities invest in bigger cranes, better roads and digital scheduling. Efficient ports can turn a quiet coastal town into a flourishing commercial centre.",
+        cn: "港口不只是一片混凝土场地。它是海关官员查验单据、检验员称量散装货物、火车等待把货物运往内陆的门户。附近，造船厂在干船坞里修理受损船只，工程师疏浚海床，让吃水较深的船能够驶入。每一小时的延误都会增加成本，因此当局投资于更大的起重机、更好的道路和数字化调度。高效的港口能让宁静的沿海小镇成为繁荣的商业中心。"
       },
       {
-        en: "Some defects threaten more than comfort. A cataract clouds the normally transparent lens, and glaucoma damages the optic nerve, sometimes stealing peripheral vision before the sufferer notices. An ophthalmologist may prescribe spectacles, while an optician fits them; severe cases require surgery. Because both binocular and monocular cues give depth, losing sight in one eye affects judgements of distance. Researchers also study how the brain suppresses double images, hoping to improve eyesight for millions.",
-        cn: "有些缺陷威胁的不只是舒适感。白内障使原本透明的晶状体变得浑浊，青光眼则损伤视神经，有时在患者察觉之前就夺走周边视觉。眼科医生可能开配镜处方，由验光师配镜；严重病例需要手术。由于双眼和单眼线索都提供深度感，失去一只眼睛的视力会影响距离判断。研究人员还研究大脑如何抑制重影，希望改善数百万人的视力。"
+        en: "Maritime trade depends on people. A seafarer may spend months away from family, while dockworkers and tug pilots guide vessels into narrow basins. Larger fleets now carry more tonnage than ever, yet a small ferry or barge still serves local communities and keeps roads free of traffic. The challenge is to expand this trade without harming coastal water or wildlife. Cleaner fuel, shore power and quieter engines suggest that the harbour of the future may be both busier and greener.",
+        cn: "海上贸易离不开人。海员可能数月远离家人，码头工人和拖船引航员则引导船只驶入狭窄的港池。如今更大的船队承载的吨位超过以往任何时候，然而小型渡船或驳船仍在服务当地社区，并让道路少一些交通压力。挑战在于扩大这种贸易而不损害沿海水域或野生动物。更清洁的燃料、岸电和更安静的发动机表明，未来的港口或许既更繁忙，也更环保。"
       }
     ],
     glossary: [
-      { w: "cornea", pos: "n.", p: "/ˈkɔːniə/", cn: "角膜" },
-      { w: "sclera", pos: "n.", p: "/ˈsklɪərə/", cn: "巩膜" },
-      { w: "aqueous", pos: "adj.", p: "/ˈeɪkwiəs/", cn: "水的；房水的（房水）" },
-      { w: "eyelid", pos: "n.", p: "/ˈaɪlɪd/", cn: "眼睑" },
-      { w: "tears", pos: "n.", p: "/tɪəz/", cn: "眼泪；泪液" },
-      { w: "accommodation", pos: "n.", p: "/əˌkɒməˈdeɪʃn/", cn: "（眼睛的）调节作用；住宿" },
-      { w: "rod", pos: "n.", p: "/rɒd/", cn: "视杆细胞；杆" },
-      { w: "cone", pos: "n.", p: "/kəʊn/", cn: "视锥细胞；圆锥体" },
-      { w: "macula", pos: "n.", p: "/ˈmækjələ/", cn: "黄斑" },
-      { w: "fovea", pos: "n.", p: "/ˈfəʊviə/", cn: "中央凹" },
-      { w: "vitreous", pos: "adj.", p: "/ˈvɪtriəs/", cn: "玻璃状的；玻璃体的" },
-      { w: "optic", pos: "adj.", p: "/ˈɒptɪk/", cn: "视觉的；眼睛的" },
-      { w: "blink", pos: "v.", p: "/blɪŋk/", cn: "眨眼" },
-      { w: "blurred", pos: "adj.", p: "/blɜːd/", cn: "模糊的" },
-      { w: "gaze", pos: "n.", p: "/ɡeɪz/", cn: "注视；凝视" },
-      { w: "astigmatism", pos: "n.", p: "/əˈstɪɡmətɪzəm/", cn: "散光" },
-      { w: "myopia", pos: "n.", p: "/maɪˈəʊpiə/", cn: "近视" },
-      { w: "hyperopia", pos: "n.", p: "/ˌhaɪpəˈrəʊpiə/", cn: "远视" },
-      { w: "presbyopia", pos: "n.", p: "/ˌprezbiˈəʊpiə/", cn: "老花眼" },
-      { w: "dazzle", pos: "n.", p: "/ˈdæzl/", cn: "眩光；耀眼的光" },
-      { w: "cataract", pos: "n.", p: "/ˈkætərækt/", cn: "白内障" },
-      { w: "glaucoma", pos: "n.", p: "/ɡlɔːˈkəʊmə/", cn: "青光眼" },
-      { w: "ophthalmologist", pos: "n.", p: "/ˌɒfθælˈmɒlədʒɪst/", cn: "眼科医生" },
-      { w: "optician", pos: "n.", p: "/ɒpˈtɪʃn/", cn: "验光师；眼镜商" },
-      { w: "peripheral", pos: "adj.", p: "/pəˈrɪfərəl/", cn: "周边的；外围的" },
-      { w: "binocular", pos: "adj.", p: "/bɪˈnɒkjələ(r)/", cn: "双眼的；双目的" },
-      { w: "monocular", pos: "adj.", p: "/mɒˈnɒkjələ(r)/", cn: "单眼的；单目的" },
-      { w: "eyesight", pos: "n.", p: "/ˈaɪsaɪt/", cn: "视力；目力" },
-      { w: "smeared", pos: "adj.", p: "/smɪəd/", cn: "模糊的；弄脏的" },
-      { w: "suppresses", pos: "v.", p: "/səˈpresɪz/", cn: "抑制；压制" }
+      { w: "harbour", pos: "n.", p: "/ˈhɑːbə(r)/", cn: "港口；避难所" },
+      { w: "vessel", pos: "n.", p: "/ˈvesl/", cn: "船；容器" },
+      { w: "quay", pos: "n.", p: "/kiː/", cn: "码头；岸边装卸区" },
+      { w: "wharf", pos: "n.", p: "/wɔːf/", cn: "码头；停泊处" },
+      { w: "jetty", pos: "n.", p: "/ˈdʒeti/", cn: "栈桥；突堤" },
+      { w: "mooring", pos: "n.", p: "/ˈmʊərɪŋ/", cn: "系泊；系泊处" },
+      { w: "anchor", pos: "n.", p: "/ˈæŋkə(r)/", cn: "锚" },
+      { w: "buoy", pos: "n.", p: "/bɔɪ/", cn: "浮标" },
+      { w: "lighthouse", pos: "n.", p: "/ˈlaɪthaʊs/", cn: "灯塔" },
+      { w: "dock", pos: "n.", p: "/dɒk/", cn: "码头；船坞" },
+      { w: "tide", pos: "n.", p: "/taɪd/", cn: "潮汐；潮水" },
+      { w: "berth", pos: "n.", p: "/bɜːθ/", cn: "泊位；铺位" },
+      { w: "bow", pos: "n.", p: "/baʊ/", cn: "船首；弓" },
+      { w: "hull", pos: "n.", p: "/hʌl/", cn: "船体；外壳" },
+      { w: "mast", pos: "n.", p: "/mɑːst/", cn: "桅杆" },
+      { w: "rigging", pos: "n.", p: "/ˈrɪɡɪŋ/", cn: "索具；帆缆" },
+      { w: "rudder", pos: "n.", p: "/ˈrʌdə(r)/", cn: "舵" },
+      { w: "stern", pos: "n.", p: "/stɜːn/", cn: "船尾" },
+      { w: "keel", pos: "n.", p: "/kiːl/", cn: "龙骨" },
+      { w: "deck", pos: "n.", p: "/dek/", cn: "甲板" },
+      { w: "crane", pos: "n.", p: "/kreɪn/", cn: "起重机；鹤" },
+      { w: "stevedore", pos: "n.", p: "/ˈstiːvədɔː(r)/", cn: "装卸工；码头工人" },
+      { w: "voyage", pos: "n.", p: "/ˈvɔɪɪdʒ/", cn: "航行；旅程" },
+      { w: "ballast", pos: "n.", p: "/ˈbæləst/", cn: "压舱物；镇流器" },
+      { w: "port", pos: "n.", p: "/pɔːt/", cn: "港口；口岸" },
+      { w: "customs", pos: "n.", p: "/ˈkʌstəmz/", cn: "海关；关税" },
+      { w: "bulk", pos: "n.", p: "/bʌlk/", cn: "大量；散装货物" },
+      { w: "shipyard", pos: "n.", p: "/ˈʃɪpjɑːd/", cn: "造船厂" },
+      { w: "drydock", pos: "n.", p: "/ˈdraɪdɒk/", cn: "干船坞" },
+      { w: "dredge", pos: "v.", p: "/dredʒ/", cn: "疏浚；挖掘" }
     ]
   },
   words: [
-    { w: "eye", pos: "n.", p: "/aɪ/", cn: "眼睛", ex: "The eye adjusts quickly when you step from bright sun into a dim room.", exCn: "当你从明亮阳光走进昏暗房间时，眼睛会迅速适应。" },
-    { w: "cornea", pos: "n.", p: "/ˈkɔːniə/", cn: "角膜", ex: "A scratch on the cornea can make even blinking painful.", exCn: "角膜上的划痕甚至会让眨眼都感到疼痛。" },
-    { w: "sclera", pos: "n.", p: "/ˈsklɪərə/", cn: "巩膜", ex: "The sclera is the tough white coat that protects the eyeball.", exCn: "巩膜是保护眼球的坚韧白色外膜。" },
-    { w: "aqueous", pos: "adj.", p: "/ˈeɪkwiəs/", cn: "水的；房水的", ex: "The aqueous fluid circulates slowly through the front of the eye.", exCn: "房水在眼睛前部缓慢循环。" },
-    { w: "rod", pos: "n.", p: "/rɒd/", cn: "视杆细胞；杆", ex: "A rod works well in dim light but cannot distinguish colours.", exCn: "视杆细胞在昏暗光线下工作良好，但无法分辨颜色。" },
-    { w: "cone", pos: "n.", p: "/kəʊn/", cn: "视锥细胞；圆锥体", ex: "A cone helps the eye perceive fine detail and bright colours.", exCn: "视锥细胞帮助眼睛感知精细细节和鲜艳色彩。" },
-    { w: "macula", pos: "n.", p: "/ˈmækjələ/", cn: "黄斑", ex: "Damage to the macula may leave central detail permanently blurred.", exCn: "黄斑受损可能使中心细节永久模糊。" },
-    { w: "fovea", pos: "n.", p: "/ˈfəʊviə/", cn: "中央凹", ex: "The fovea gives the sharpest vision when you look directly at an object.", exCn: "当你直视一个物体时，中央凹提供最敏锐的视觉。" },
-    { w: "vitreous", pos: "adj.", p: "/ˈvɪtriəs/", cn: "玻璃体的；玻璃状的", ex: "The vitreous gel fills the large chamber behind the lens.", exCn: "玻璃体凝胶充满晶状体后方的大腔。" },
-    { w: "optic", pos: "adj.", p: "/ˈɒptɪk/", cn: "视觉的；眼睛的", ex: "The optic nerve carries signals from the eye to the brain.", exCn: "视神经把信号从眼睛传送到大脑。" },
-    { w: "eyelid", pos: "n.", p: "/ˈaɪlɪd/", cn: "眼睑", ex: "An eyelid protects the front surface of the eye during sleep.", exCn: "睡眠时眼睑保护眼睛的前表面。" },
-    { w: "lacrimal", pos: "adj.", p: "/ˈlækrɪml/", cn: "泪的；泪腺的", ex: "The lacrimal gland produces fluid that keeps the surface moist.", exCn: "泪腺分泌液体，使眼睛表面保持湿润。" },
-    { w: "blink", pos: "v.", p: "/blɪŋk/", cn: "眨眼", ex: "People tend to blink more often when they feel stressed.", exCn: "人在感到压力时往往会更频繁地眨眼。" },
-    { w: "tear", pos: "n.", p: "/tɪə(r)/", cn: "眼泪；泪液", ex: "A single tear can wash a speck of dust from the surface.", exCn: "一滴泪液就能把灰尘颗粒从表面冲走。" },
-    { w: "vision", pos: "n.", p: "/ˈvɪʒn/", cn: "视觉；视力", ex: "Good vision depends on both the eye and the brain.", exCn: "良好的视觉既依赖眼睛，也依赖大脑。" },
-    { w: "sight", pos: "n.", p: "/saɪt/", cn: "视力；景象", ex: "Her sight improved after the simple operation.", exCn: "那台简单的手术后，她的视力改善了。" },
-    { w: "gaze", pos: "v.", p: "/ɡeɪz/", cn: "注视；凝视", ex: "Children often gaze at moving lights for long periods.", exCn: "孩子们常常会长时间注视移动的光。" },
-    { w: "focus", pos: "v.", p: "/ˈfəʊkəs/", cn: "聚焦；集中", ex: "The eye must focus twice when distance changes quickly.", exCn: "距离快速变化时，眼睛必须重新聚焦两次。" },
-    { w: "blurred", pos: "adj.", p: "/blɜːd/", cn: "模糊的", ex: "Everything looked blurred until she put her glasses on.", exCn: "在她戴上眼镜之前，一切看起来都很模糊。" },
-    { w: "dazzle", pos: "n.", p: "/ˈdæzl/", cn: "眩光；耀眼的光", ex: "A sudden dazzle of headlights made the cyclist slow down.", exCn: "车灯突然造成的眩光让骑车人放慢了速度。" },
-    { w: "peripheral", pos: "adj.", p: "/pəˈrɪfərəl/", cn: "周边的；外围的", ex: "Peripheral vision helps drivers notice movement at the roadside.", exCn: "周边视觉帮助司机注意到路边的动静。" },
-    { w: "binocular", pos: "adj.", p: "/bɪˈnɒkjələ(r)/", cn: "双眼的；双目的", ex: "Binocular vision allows us to judge how far away an object is.", exCn: "双眼视觉使我们能够判断物体离我们有多远。" },
-    { w: "monocular", pos: "adj.", p: "/mɒˈnɒkjələ(r)/", cn: "单眼的；单目的", ex: "Monocular clues such as size still help when one eye is covered.", exCn: "当一只眼睛被遮住时，大小等单眼线索仍然有帮助。" },
-    { w: "accommodation", pos: "n.", p: "/əˌkɒməˈdeɪʃn/", cn: "（眼睛的）调节；住宿", ex: "Accommodation becomes slower and less flexible with age.", exCn: "随着年龄增长，眼睛的调节会变慢、变得不那么灵活。" },
-    { w: "myopia", pos: "n.", p: "/maɪˈəʊpiə/", cn: "近视", ex: "Myopia makes the blackboard difficult to read from the back row.", exCn: "近视使坐在后排时难以看清黑板。" },
-    { w: "hyperopia", pos: "n.", p: "/ˌhaɪpəˈrəʊpiə/", cn: "远视", ex: "Hyperopia often runs in families and is corrected with lenses.", exCn: "远视常有家族倾向，可以用镜片矫正。" },
-    { w: "astigmatism", pos: "n.", p: "/əˈstɪɡmətɪzəm/", cn: "散光", ex: "Astigmatism distorts straight lines into slightly wavy ones.", exCn: "散光会把直线扭曲成略带波纹的线。" },
-    { w: "presbyopia", pos: "n.", p: "/ˌprezbiˈəʊpiə/", cn: "老花眼", ex: "Presbyopia usually becomes noticeable around middle age.", exCn: "老花眼通常在中年左右的年龄变得明显。" },
-    { w: "cataract", pos: "n.", p: "/ˈkætərækt/", cn: "白内障", ex: "A cataract slowly clouds the lens and reduces clear vision.", exCn: "白内障会使晶状体逐渐浑浊，降低视觉清晰度。" },
-    { w: "glaucoma", pos: "n.", p: "/ɡlɔːˈkəʊmə/", cn: "青光眼", ex: "Glaucoma can develop silently until side vision is lost.", exCn: "青光眼可能悄然发展，直到周边视力丧失才被发现。" }
+    { w: "harbour", pos: "n.", p: "/ˈhɑːbə(r)/", cn: "港口；避难所", ex: "Small boats shelter in the harbour when the wind turns fierce.", exCn: "风势变猛时，小船会躲进港口避风。" },
+    { w: "port", pos: "n.", p: "/pɔːt/", cn: "港口；口岸", ex: "Every crate is checked before it leaves the port at dawn.", exCn: "每只箱子都要在黎明离港前接受检查。" },
+    { w: "quay", pos: "n.", p: "/kiː/", cn: "码头；岸边装卸区", ex: "Fishermen unload their catch along the quay before sunrise.", exCn: "渔民在日出前沿码头卸下渔获。" },
+    { w: "berth", pos: "n.", p: "/bɜːθ/", cn: "泊位；铺位", ex: "The liner was assigned a berth close to the railway station.", exCn: "这艘客轮被分配到靠近火车站的泊位。" },
+    { w: "dock", pos: "n.", p: "/dɒk/", cn: "码头；船坞", ex: "Repair crews work in the dock while the tide is low.", exCn: "退潮时，维修队在船坞里工作。" },
+    { w: "wharf", pos: "n.", p: "/wɔːf/", cn: "码头；停泊处", ex: "Wooden wharf planks creak under the weight of the trolley.", exCn: "木码头的板条在手推车的重压下吱呀作响。" },
+    { w: "jetty", pos: "n.", p: "/ˈdʒeti/", cn: "栈桥；突堤", ex: "A narrow jetty extends beyond the breakwater into deep water.", exCn: "一条狭窄的栈桥越过防波堤，伸入深水区。" },
+    { w: "mooring", pos: "n.", p: "/ˈmʊərɪŋ/", cn: "系泊；系泊处", ex: "The mooring held firm despite the sudden storm.", exCn: "尽管风暴突至，系泊装置依然牢固。" },
+    { w: "anchor", pos: "n.", p: "/ˈæŋkə(r)/", cn: "锚", ex: "The captain dropped the anchor to stop the vessel drifting.", exCn: "船长抛锚，防止船只漂流。" },
+    { w: "vessel", pos: "n.", p: "/ˈvesl/", cn: "船；容器", ex: "A fishing vessel passed the lighthouse just before dark.", exCn: "天黑前，一艘渔船驶过灯塔。" },
+    { w: "hull", pos: "n.", p: "/hʌl/", cn: "船体；外壳", ex: "Salt water slowly corrodes the hull if it is not painted.", exCn: "如果不涂漆，海水会慢慢腐蚀船体。" },
+    { w: "bow", pos: "n.", p: "/baʊ/", cn: "船首；弓", ex: "The bow cut through the waves with surprising ease.", exCn: "船首出人意料轻松地劈开波浪。" },
+    { w: "stern", pos: "n.", p: "/stɜːn/", cn: "船尾", ex: "Passengers gathered at the stern to watch the wake.", exCn: "乘客聚集在船尾观看尾流。" },
+    { w: "deck", pos: "n.", p: "/dek/", cn: "甲板", ex: "Rain made the deck slippery, so the crew moved carefully.", exCn: "雨水使甲板湿滑，因此船员行动小心。" },
+    { w: "mast", pos: "n.", p: "/mɑːst/", cn: "桅杆", ex: "A broken mast left the little sailboat without power.", exCn: "折断的桅杆让这艘小帆船失去了动力。" },
+    { w: "sail", pos: "n.", p: "/seɪl/", cn: "帆；航行", ex: "They raised the sail as soon as the wind refreshed.", exCn: "风力一增强，他们就升起了帆。" },
+    { w: "rudder", pos: "n.", p: "/ˈrʌdə(r)/", cn: "舵", ex: "A jammed rudder made steering nearly impossible.", exCn: "卡住的舵使转向几乎不可能。" },
+    { w: "crane", pos: "n.", p: "/kreɪn/", cn: "起重机；鹤", ex: "A giant crane lifted the container onto the truck.", exCn: "一台巨大的起重机把集装箱吊到卡车上。" },
+    { w: "customs", pos: "n.", p: "/ˈkʌstəmz/", cn: "海关；关税", ex: "A shipment was held by customs until the paperwork was checked.", exCn: "一批货物被海关扣留，直到单据核对完毕。" },
+    { w: "stevedore", pos: "n.", p: "/ˈstiːvədɔː(r)/", cn: "装卸工；码头工人", ex: "An experienced stevedore knows how to stack heavy boxes safely.", exCn: "经验丰富的装卸工懂得如何安全地堆放重箱。" },
+    { w: "lighthouse", pos: "n.", p: "/ˈlaɪthaʊs/", cn: "灯塔", ex: "The beam of the lighthouse swept across the dark water.", exCn: "灯塔的光束扫过黑暗的水面。" },
+    { w: "buoy", pos: "n.", p: "/bɔɪ/", cn: "浮标", ex: "A yellow buoy marks the edge of the safe channel.", exCn: "一个黄色浮标标出安全航道的边缘。" },
+    { w: "dredge", pos: "v.", p: "/dredʒ/", cn: "疏浚；挖掘", ex: "Workers must dredge the harbour every few years.", exCn: "工人必须每隔几年疏浚一次港口。" },
+    { w: "shipyard", pos: "n.", p: "/ˈʃɪpjɑːd/", cn: "造船厂", ex: "The old shipyard now builds ferries for local routes.", exCn: "这家老造船厂如今为本地航线建造渡船。" },
+    { w: "maritime", pos: "adj.", p: "/ˈmærɪtaɪm/", cn: "海运的；海的", ex: "The course covers maritime law and the rules of the sea.", exCn: "这门课程涵盖海商法与海上规则。" },
+    { w: "seafarer", pos: "n.", p: "/ˈsiːfeərə(r)/", cn: "海员；航海者", ex: "A seasoned seafarer can read the weather by instinct.", exCn: "经验丰富的海员能凭直觉判断天气。" },
+    { w: "tonnage", pos: "n.", p: "/ˈtʌnɪdʒ/", cn: "吨位；货运总量", ex: "The port's annual tonnage has doubled in twenty years.", exCn: "这个港口的年吞吐量在二十年间翻了一番。" },
+    { w: "fleet", pos: "n.", p: "/fliːt/", cn: "船队；舰队", ex: "A fleet of barges carries grain to the inland mills.", exCn: "一支驳船队把谷物运往内陆磨坊。" },
+    { w: "ferry", pos: "n.", p: "/ˈferi/", cn: "渡船；渡轮", ex: "The morning ferry was cancelled because of thick fog.", exCn: "早班渡轮因浓雾被取消。" },
+    { w: "barge", pos: "n.", p: "/bɑːdʒ/", cn: "驳船", ex: "A slow barge blocked the narrow entrance to the canal.", exCn: "一艘缓慢的驳船堵住了运河的狭窄入口。" }
   ],
   vocabArticle: {
-    title: "Through a Single Eye（透过一只眼睛）",
-    titleCn: "透过一只眼睛",
+    title: "A Day Among Ships（船间一日）",
+    titleCn: "船间一日",
     paras: [
       {
-        en: "Consider the eye as a small living instrument. Light enters through the cornea and is held in place by the white sclera, while the aqueous keeps the front chamber clear. At the back, a rod catches faint light and a cone handles colour and fine detail; both cluster near the macula, with the fovea as the sharpest point. Behind them the vitreous gel steadies the globe, and the optic nerve carries messages away.",
-        cn: "不妨把眼睛想象成一台小小的活体仪器。光通过角膜进入，由白色巩膜固定住眼球，房水则让前房保持清澈。在后方，视杆细胞捕捉微弱光线，视锥细胞负责色彩与精细细节；两者聚集在黄斑附近，最敏锐的一点称为中央凹。它们后面，玻璃体凝胶稳定眼球，视神经把信息传送出去。"
+        en: "A harbour is more than a port: it is a system. A vessel entering at dawn passes a buoy and a lighthouse, then takes a berth along the quay. There, a wharf or a jetty offers space for the crane, and a mooring with a heavy anchor keeps the ship still. On deck, a sail is folded, the mast stands bare, and the bow points towards the open sea while the stern faces the town.",
+        cn: "港口不只是一个口岸，而是一套系统。黎明时驶入的船只经过浮标和灯塔，然后在码头岸线旁的泊位停靠。那里，码头或栈桥为起重机提供作业空间，系泊缆和重锚让船保持静止。甲板上，帆被折叠起来，桅杆光秃秃地立着，船首朝着外海，船尾则面向城镇。"
       },
       {
-        en: "Protection never stops. An eyelid closes in a reflex blink, and the lacrimal gland supplies a tear that spreads over the surface. When the film dries, vision turns blurred and the gaze feels strained; bright light can also dazzle a driver at night. Gradually, accommodation adjusts the focus, so a distant sign and a near page both become legible.",
-        cn: "保护从未停止。眼睑以反射性眨眼合上，泪腺提供一滴泪液，铺展在眼球表面。当泪膜变干时，视觉转为模糊，注视也会吃力；强光还可能在夜间让司机目眩。调节功能会逐渐改变焦点，使远处的路牌和近处的书页都变得清晰可读。"
+        en: "Life on board is disciplined. A seafarer inspects the hull and the rudder before the voyage begins, and a stevedore decides which boxes leave the dock first. When the tide falls, engineers dredge the approach channel so that a fully loaded barge can pass. Nothing is casual in maritime work: even a short delay can reduce the tonnage a port handles in a year.",
+        cn: "船上生活纪律严明。航行开始前，海员检查船体和船舵，装卸工长决定哪些箱子先离开码头。退潮时，工程师疏浚进港航道，让满载的驳船能够通过。在海运工作中，任何事情都不能马虎：哪怕短暂的延误，也会降低港口一年的吞吐吨位。"
       },
       {
-        en: "Not every eye sees equally well. Myopia makes remote objects hard to read, whereas hyperopia blurs nearby words. Astigmatism distorts edges, and presbyopia arrives with age. A cataract clouds the interior, while glaucoma quietly threatens the sight of older adults. Because peripheral information matters, losing it narrows the world; binocular input restores depth, though monocular viewing can also be trained.",
-        cn: "并非每只眼睛都看得同样清楚。近视让远处物体难以辨认，远视则使近处的字模糊。散光扭曲边缘，老花眼随年龄到来。白内障让眼内变得浑浊，青光眼则悄悄威胁老年人的视力。周边信息很重要，失去它会让世界变窄；双眼视觉恢复深度感，但单眼观看也能通过训练改善。"
+        en: "A fleet is never just a row of ships. It may include a small ferry for local commuters, a swift vessel for urgent parcels and a barge carrying sand. At the gate, customs officers compare paperwork with the cargo list, while a shipyard further along the coast repairs engines. A crane lifts spare parts ashore, and the harbour master checks that every berth is free before the next arrival.",
+        cn: "船队从来不只是一排船。它可能包括为本地通勤者服务的小渡船、运送紧急包裹的快船，以及装载沙子的驳船。在门口，海关官员把单据与货物清单核对，海岸边的造船厂修理发动机。起重机把备件吊到岸上，港务主管在下一艘船到来前确认每个泊位都已空出。"
       },
       {
-        en: "Modern care brings these ideas together. Routine screening catches trouble early, and simple habits — regular blinks, sensible screen breaks and protective glasses — preserve sight across a lifetime. Understanding how a single eye gathers light turns dry anatomy into practical wisdom for students, drivers and anyone who values a clear view of the world.",
-        cn: "现代医疗把这些认识汇聚起来。常规筛查能及早发现问题，而简单的习惯——经常眨眼、合理休息眼睛、佩戴防护眼镜——可以在一生中保护视力。理解一只眼睛如何收集光线，能把枯燥的解剖知识变成学生、司机以及所有珍视清晰视野者的实用智慧。"
+        en: "Students of English often meet these words in reports about trade. A harbour story may mention the mast and the sail, but the real subject is people: the seafarer on watch, the stevedore on the quay, the officer at customs. Learn the vocabulary together, and a port becomes more than a place on a map — it becomes a living system of anchors, cranes, ferries and shared effort.",
+        cn: "学习英语的学生常在贸易报道中遇到这些词。港口故事也许会提到桅杆和帆，但真正的主角是人：值班的海员、码头上的装卸工长、海关的官员。把这些词汇一起学习，港口就不再只是地图上的一个点，而成为由锚、起重机、渡船与共同努力构成的鲜活系统。"
       }
     ]
   },
   grammar: [
     {
-      q: "The ophthalmologist with ___ the patient consulted recommended a simple screening test.",
+      q: "It is no use ___ the harbour authority for permission at this hour; the office is already closed.",
       options: [
-        "who",
-        "whom",
-        "which",
-        "what"
+        "to ask",
+        "asking",
+        "ask",
+        "asked"
       ],
       answer: 1,
-      explain: "考点：介词 + 关系代词引导的定语从句。当关系代词指人、并且在从句中作介词的宾语时，介词提前后只能用宾格 whom，故选 B（whom）。先行词 ophthalmologist 指人，还原从句为 the patient consulted with the ophthalmologist，可见空缺处是 with 的宾语。A（who）是主格，不能直接放在介词之后；C（which）只能指物，不能指眼科医生；D（what）不能引导定语从句，因为它本身没有先行词。若介词留在从句末尾，则可以写成 the ophthalmologist who/that the patient consulted with，但仍不能用 what。类似例句：The researcher with whom we spoke published the study；The colleague to whom I sent the data has replied。注意介词 + whom 在正式书面语和雅思阅读中十分常见。"
+      explain: "考点：it 作形式主语，动名词短语作真正主语的固定句型。It is no use / no good / a waste of time doing sth 意为「做某事没有用／没有好处／浪费时间」，因此空缺处用动名词 asking，选 B。本句意为「这个时候向港务局申请许可没有用，办公室已经关门了」。A（to ask）看似合理，但 no use 后面固定搭配动名词，不能换成不定式；如果说 It is useful to ask，则可以接不定式，因为 useful 与 no use 结构不同。C（ask）是动词原形，不能直接充当主语；D（asked）是过去分词，更不能表示主动的请求行为。同类例句：It is no good arguing with a stubborn captain；It is a waste of time repairing that old barge。写作中把这个句型放在段首，可以自然地引出观点并避免主语过长。"
     },
     {
-      q: "It has been more than a decade since laser vision correction ___ routine in this country.",
+      q: "He is the only one of the seafarers who ___ familiar with the new berth rules.",
       options: [
-        "becomes",
-        "became",
-        "has become",
-        "had become"
+        "is",
+        "are",
+        "have been",
+        "were"
       ],
-      answer: 1,
-      explain: "考点：It is / has been + 时间段 + since 从句中，从句必须用一般过去时来表示「自从某事发生以来」。主句可用一般现在时或现在完成时，故选 B（became）。本句意为「激光视力矫正在这个国家成为常规做法已有十多年了」。A（becomes）用一般现在时，无法表示过去某个起点；C（has become）与主句的现在完成时重复，since 从句不这样搭配；D（had become）是过去完成时，必须有另一个过去时间点作参照，本句并不存在。同类例句：It is three years since she moved to this city；It has been ages since we last met。补充：since 后接延续性动词过去式时，表示状态结束的起点，如 since he worked here 意为「他不在这里工作已有……」。"
+      answer: 0,
+      explain: "考点：定语从句中的主谓一致——先行词被 the only 修饰时用单数。句中先行词不是复数名词 seafarers，而是 the only one（唯一的一个人），中心词 one 是单数，所以从句谓语用 is，选 A。本句意为「他是这些海员中唯一熟悉新泊位规定的人」。B（are）、C（have been）、D（were）都是复数形式，均与单数先行词不一致。特别注意对比：若去掉 only，写成 He is one of the seafarers who are familiar with the rules，此时先行词是复数 seafarers，从句谓语才用复数 are。同类例句：She is the only one of the students who has passed the test；She is one of the students who have passed the test。判断技巧是先把定语从句还原成独立句子：the only one is familiar with the rules，单复数便一目了然。"
     }
   ]
 };
