@@ -569,5 +569,17 @@ window.ENGLISH_HISTORY = [
     topic: "Ports, Harbours and the Science of Maritime Trade（港口、海港与海上贸易的科学）",
     articleTitle: "Where the Sea Meets the City: How Ports Keep the World Trading",
     words: ["harbour","port","quay","berth","dock","wharf","jetty","mooring","anchor","vessel","hull","bow","stern","deck","mast","sail","rudder","crane","customs","stevedore","lighthouse","buoy","dredge","shipyard","maritime","seafarer","tonnage","fleet","ferry","barge"]
+  },
+  {
+    date: "2026-12-07",
+    topic: "The Science of Fire: Combustion, Heat and the Control of Flames（火的科学：燃烧、热量与火焰控制）",
+    articleTitle: "The Science of Fire: Combustion, Heat and the Control of Flames",
+    words: ["flame","ember","ignition","kindling","tinder","fuel","combust","spark","soot","scorch","blaze","smoulder","extinguish","wildfire","furnace","chimney","hearth","kiln","boiler","radiator","thermal","bonfire","arson","firefighter","sprinkler","wick","lantern","torch","flammable","inferno"]
+  },
+  {
+    date: "2026-12-08",
+    topic: "Fibres, Looms and the Woven History of Humanity（纤维、织机与人类编织史）",
+    articleTitle: "Threads That Built Civilisations: Fibres, Looms and the Woven World",
+    words: ["yarn","thread","spin","weaving","warp","weft","shuttle","selvedge","twill","satin","velvet","cotton","wool","flax","silk","hemp","indigo","madder","bleach","dyeing","felt","fleece","carding","embroidery","quilting","drape","seamstress","bobbin","spindle","loom"]
   }
 ];

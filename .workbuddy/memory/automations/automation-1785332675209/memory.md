@@ -241,3 +241,19 @@
 - 信号：黄金=持有，恒指=观望，纳指=卖出。四类各5 hot/5 picks、orderflow四维度+dir，sources 27。
 - 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / sources 27），signal/dir/rating/probability 枚举全部合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`；修正一处 evening buy 缺少括号代码及一处中英混排笔误。
 - 提交：本地 commit `0ec8bff` 成功；推送失败——`git push origin main` 无法连接 github.com:443（21128ms 超时）。按规则未重试，文件已落盘、本地已提交，待网络恢复后手动 `git push origin main`。
+
+## 2026-12-07 10:16 (周一) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2026-12-07，updatedAt=2026-12-07T10:16:46+08:00；A股/港股早盘交易中（10:13-10:16盘中快照），美股基准为12-04收盘。
+- 取数路径：加载 workbuddy-finance-skill 读红线/路由与 daily-briefing/market-state/macro-transmission/fund-flow；list_installed_plugins 确认无金融类 MCP；domain_search 7 次（全球早报与FOMC定价、A股早盘资金热门、港股恒指南向、期指ETF汇率、黄金持仓机构观点、结售汇掉期隐波、ETF与龙虎榜）完成取数，未用旧模板编造。
+- 核心行情：非农转负但12月加息96.6%定价未变+FOMC前观望。现货金12-04深V收3794.89、12-07亚盘冲3800后跌至3757；CFTC投机净多92562手（2024年中来最低）、SPDR回补至1034.43吨。纳指12-04收24186.78/-2.37%、费半-6.4%、英伟达-7.81%（10-Q延期+内控缺陷）、OpenAI营收低目标20%。恒指12-07早盘22318.93/+0.21%、恒科3505.33/+1.04%，恒科扩容30→50只生效、南向上周+190.91亿港元。A股早盘沪指3617.00/-0.05%、中证500+0.70%/科创50+0.76%、成交6224亿缩587亿、主力约-106亿、CPO主力-65.59亿但小票涨停潮。期指四品种全增仓贴水（IM+23539手）；12-04股票ETF净申购211.97亿（510300+89.92亿）；人民币中间价6.7073贬23bp、在岸6.6668强于中间价约400点、1Y掉期-2064点、1M隐波2.05%。
+- 信号：黄金=观望，恒指=持有，纳指=卖出。四类各5 hot/5 picks、orderflow四维度+dir，sources 27。
+- 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / sources 27），signal/dir/rating/probability 枚举全部合法，无 Markdown 围栏/无 `</script>`；修正两处中英混排/笔误。
+- 提交：本地 commit `499d6de` 成功；推送成功——`git push origin main` ceba98d..499d6de（git-credential-manager 缺失仅警告）。
+
+## 2026-12-08 09:49 (周二) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2026-12-08，updatedAt=2026-12-08T09:48:45+08:00；A股/港股早盘交易中（09:46盘中快照），美股基准为12-07收盘，黄金/外汇为12-08亚盘。
+- 取数路径：加载 workbuddy-finance-skill 读红线/路由与 daily-briefing/market-state/macro-transmission/fund-flow；list_installed_plugins 确认无金融类 MCP；domain_search 5 次（全球隔夜与FOMC黄金美元、A股早盘资金热门、港股恒指南向、期指ETF汇率、CFTC持仓与机构观点）完成取数，未用旧模板编造。
+- 核心行情：FOMC前夜+AI硬件续跌+消费防御切换。CME 12月加息25bp约94.6%-96.6%、1月累计50bp约64.8%-65.5%，DXY 104.65自21个月高位105.05回落、10Y美债5.012%；现货金12-07冲3823.05后收3780.90(-0.37%)、12-08 09:43报3777.66，CFTC非商业净多151238手（三年3%分位）、管理基金92294手、SPDR 1034.43吨、央行连增25个月；纳指12-07收23826.04(-1.49%)、费半-3.96%、特斯拉-10.36%、英伟达-5.7%、VIX 23.96、中概金龙涨超1%；恒指12-08早盘22362.40(+0.05%)、恒科3482.35(-0.57%)，南向12-07净卖96.34亿（卖盈富48.07亿）；A股早盘沪指3590.82(-0.27%)、创业板-0.78%、科创50-1.51%、中证1000+0.12%，上证/深成样本主力-16.59亿/-27.07亿，12-07成交1.57万亿缩4500亿、主力约-380亿；期指12-07四品种合计减仓约6.93万手、沉淀流出244亿；ETF 12-07净申购159.25亿、宽基114.82亿（510300 +70.69亿）；人民币中间价6.7062升11bp、10月结售汇顺差550亿美元。
+- 信号：黄金=观望，恒指=持有，纳指=卖出。四类各5 hot/5 picks、orderflow四维度+dir，sources 25。
+- 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / sources 25），signal/dir/rating/probability 枚举合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`；修正一处多余右括号与两处中英混排笔误。
+- 提交：本地 commit `300b9b8` 成功；推送失败——`git push origin main` 报 Recv failure: Connection was reset。按规则未重试，文件已落盘、本地已提交，待网络恢复后手动 `git push origin main`。
