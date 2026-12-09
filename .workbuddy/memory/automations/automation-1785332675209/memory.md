@@ -257,3 +257,11 @@
 - 信号：黄金=观望，恒指=持有，纳指=卖出。四类各5 hot/5 picks、orderflow四维度+dir，sources 25。
 - 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / sources 25），signal/dir/rating/probability 枚举合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`；修正一处多余右括号与两处中英混排笔误。
 - 提交：本地 commit `300b9b8` 成功；推送失败——`git push origin main` 报 Recv failure: Connection was reset。按规则未重试，文件已落盘、本地已提交，待网络恢复后手动 `git push origin main`。
+
+## 2026-12-09 09:41 (周三) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2026-12-09，updatedAt=2026-12-09T09:41:12+08:00；A股/港股早盘交易中（09:36盘中快照），美股基准为12-08收盘，黄金/外汇为12-09亚盘。
+- 取数路径：加载 workbuddy-finance-skill 读红线/路由与 daily-briefing/market-state/macro-transmission/fund-flow；list_installed_plugins 确认无金融类 MCP；domain_search 8 次（全球隔夜与FOMC、A股早盘资金热门、港股南向、11月CPI/PPI、期指持仓基差、ETF资金流、外汇掉期隐波、黄金持仓机构观点）完成取数，未用旧模板编造。
+- 核心行情：FOMC前夜+11月CPI/PPI落地+存储链杀估值。CME 12月加息25bp约95%/50bp约5%，DXY 104.76、10Y美债5.024%；纳指12-08 +0.84%报24026.10（微软+4%/网安大涨，费半-0.7%、英伟达五连跌），恒指12-08 +0.90%报22552.78、12-09早盘22366.78/-0.82%、南向12-08净买98.31亿港元。现货金12-08收3758.66(-0.59%)、12-09亚盘3755-3770，SPDR 1033.01吨减1.42吨、WGC 11月ETF净流出16亿美元但CTA空头近两年极值。A股12-09早盘沪指3626.46/-0.36%、创业板-1.29%、科创50+0.18%，上证/深成主力-21.57亿/-27.34亿，资金切向渔业/旅游/计算机设备；11月CPI+0.6%/核心0.8%/PPI+5.3%环比-0.3%。期指四品种全贴水（IH年化-18.61%/IF-17.13%/IC-11.52%/IM-1.81%，前20席位多空比未披露故不编造）；12-08 ETF净申购213.38亿（588170+27.99亿、512100+22.66亿）；人民币中间价6.7081调贬19点、10月结售汇顺差550亿美元。
+- 信号：黄金=观望，恒指=持有，纳指=观望。四类各5 hot/5 picks、orderflow四维度+dir，sources 32。
+- 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / sources 32），signal/dir/rating/probability 枚举合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`；修正一处中英混排笔误。
+- 提交：本地 commit `4d229e2` 成功；推送失败——`git push origin main` 报 Recv failure: Connection was reset。按规则未重试，待网络恢复后手动 `git push origin main`。
