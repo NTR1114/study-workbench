@@ -587,5 +587,11 @@ window.ENGLISH_HISTORY = [
     topic: "The Ear, Hearing and the Physics of Sound（耳朵、听觉与声音的物理原理）",
     articleTitle: "Listening to the World: The Ear, Sound Waves and the Sense of Hearing",
     words: ["ear","pinna","auricle","concha","eardrum","tympanum","malleus","incus","stapes","ossicle","cochlea","vestibule","utricle","saccule","stereocilia","tinnitus","vertigo","deafness","audiologist","audiology","hearing","loudness","timbre","sonic","ultrasound","infrasound","sonar","echo","whisper","rustle"]
+  },
+  {
+    date: "2026-12-10",
+    topic: "Lungs, Breathing and the Science of Respiration（肺、呼吸与呼吸科学）",
+    articleTitle: "Breath by Breath: The Lungs and the Science of Respiration",
+    words: ["lung","airway","trachea","bronchus","bronchiole","alveolus","diaphragm","pleura","surfactant","respiration","exhale","inhalation","expiration","intercostal","larynx","pharynx","epiglottis","mucus","cilia","spirometer","tidal","residual","bronchitis","pneumonia","tuberculosis","emphysema","suffocation","asphyxia","wheeze","cough"]
   }
 ];

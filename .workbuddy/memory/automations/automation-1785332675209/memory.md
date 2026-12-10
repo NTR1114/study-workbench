@@ -265,3 +265,11 @@
 - 信号：黄金=观望，恒指=持有，纳指=观望。四类各5 hot/5 picks、orderflow四维度+dir，sources 32。
 - 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / sources 32），signal/dir/rating/probability 枚举合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`；修正一处中英混排笔误。
 - 提交：本地 commit `4d229e2` 成功；推送失败——`git push origin main` 报 Recv failure: Connection was reset。按规则未重试，待网络恢复后手动 `git push origin main`。
+
+## 2026-12-10 09:23 (周四) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2026-12-10，updatedAt=2026-12-10T09:22:44+08:00；A股/港股9:30开盘前竞价阶段（09:22快照），美股基准12-09收盘、黄金外汇为12-10亚盘。
+- 取数路径：加载 workbuddy-finance-skill 读红线/路由与 daily-briefing/market-state/macro-transmission/fund-flow；list_installed_plugins 确认无金融类 MCP；domain_search 10 次（FOMC与全球早报、A股早盘资金热门、港股南向、期指ETF汇率、黄金持仓机构观点、期货订单流、个股主力净流入、ETF资金流、结售汇掉期隐波、港股通活跃股）完成取数，未用旧模板编造。
+- 核心行情：美联储12:0全票加息25bp至4.00%-4.25%（年内第二次），点阵图2027年末4.6%（9人两次/8人三次）、核心PCE 2027上修2.7%，沃什称通胀未恶化→10Y美债4.936%(-7.1bp)、美股V型收平（道指50735.17/-0.01%、标普7258.07/+0.01%、纳指24063.38/+0.16%、费半+3.29%、美光+11.11%、微软-3.98%）；现货金12-09收3832.98(+1.98%)创三周高、12-10 09:14破3800(-0.85%)，SPDR 1033.01/1034.43吨口径分歧、CFTC净多92562手(-7961)；恒指22443.29/-0.49%成交1560.73亿近两月新低、南向+36.91亿，12-10早盘恒科3516.17/-0.19%但中芯/华虹/MINIMAX走强；A股沪指3635.07/-0.12%、成交1.42万亿缩1359亿、主力-230.03亿、量子+13.15亿/华为链-143亿；期指四品种全贴水减仓(IM-24401手)；ETF净申购仅6.15亿(588080+62.68亿/44.25亿份)；中间价6.71贬28点、即期6.6739、10月结售汇顺差550亿美元。
+- 信号：黄金=观望，恒指=持有，纳指=持有。四类各5 hot/5 picks、orderflow四维度+dir，sources 30。
+- 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / sources 30），signal/dir/rating/probability 枚举合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`；修正沪银单位一处笔误。
+- 提交：本地 commit `1861703` 成功；推送失败——`git push origin main` 无法连接 github.com:443（21053ms）。按规则未重试，文件已落盘、本地已提交，待网络恢复后手动 `git push origin main`。
