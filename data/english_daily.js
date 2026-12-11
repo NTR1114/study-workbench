@@ -1,136 +1,137 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-12-10",
-  topic: "Lungs, Breathing and the Science of Respiration（肺、呼吸与呼吸科学）",
+  date: "2026-12-11",
+  topic: "Soil, Agriculture and the Science of Sustainable Farming（土壤、农业与可持续耕作科学）",
   article: {
-    title: "Breath by Breath: The Lungs and the Science of Respiration",
-    titleCn: "一呼一吸之间：肺与呼吸的科学",
+    title: "Under Our Feet: Soil and the Future of Farming",
+    titleCn: "脚下之地：土壤与农业的未来",
     paras: [
       {
-        en: "Every minute an adult draws roughly twelve litres of air through the nose and mouth. The airway runs from the pharynx past the larynx into the trachea, which divides into two bronchi and then into a bronchiole of ever narrower diameter. At the end of each branch sits an alveolus, a thin-walled sac where oxygen enters the blood and carbon dioxide leaves it. This silent trade continues without instruction, sustaining every conscious thought and every movement we make.",
-        cn: "成年人每分钟大约通过鼻口吸入十二升空气。气道从咽部经过喉进入气管，气管分成两条支气管，再分成口径越来越细的细支气管。每条分支的末端是一个肺泡，那是一个薄壁小囊，氧气在此进入血液，二氧化碳则离开血液。这种无声的交换无需指令便持续进行，支撑着我们的每一个清醒念头和每一个动作。"
+        en: "Soil is often mistaken for mere dirt, yet it is a living archive of mineral particles, decayed matter and countless organisms. A productive field usually contains a balanced mixture of sand, silt and clay known as loam, which holds both air and water. Beneath it, the subsoil stores moisture and nutrients that roots reach in dry months. Farmers who read this hidden profile can predict how a field will behave long before a seed is sown.",
+        cn: "土壤常被误认为只是尘土，其实它是由矿物颗粒、腐殖质和无数生物构成的活档案。高产的田地通常含有沙、粉砂与黏土的平衡混合物，也就是壤土，它既能保持空气也能保持水分。在其下方，底土储存着水分和养分，根系在干旱月份可以触及。能读懂这一隐藏剖面的农民，早在播种之前就能预判一块田地的表现。"
       },
       {
-        en: "Breathing depends on muscles rather than on the lungs themselves. During inhalation the diaphragm flattens and the intercostal muscles lift the ribs, expanding the chest; air follows the lower pressure. Expiration is usually passive, as elastic tissue recoils and the chest shrinks. A smooth membrane called the pleura lets the lungs slide against the chest wall, while surfactant keeps the tiny sacs from collapsing. Together these movements produce the rhythm we call respiration.",
-        cn: "呼吸依赖的是肌肉，而不只是肺本身。吸气时，膈肌变平，肋间肌抬起肋骨，使胸腔扩张；空气便顺着较低的压力进入。呼气通常是被动的，因为有弹性的组织回缩，胸腔随之缩小。一层名为胸膜的光滑薄膜让肺能够贴着胸壁滑动，而表面活性物质则防止那些微小气囊塌陷。这些运动共同形成了我们称之为呼吸的节律。"
+        en: "The physical condition of soil matters as much as its chemistry. Heavy machinery can cause compaction, crushing the pores through which water and air move; aeration then declines and roots struggle. Excessively wet fields become waterlogged, while a compacted crust encourages runoff and erosion. Yet simple remedies exist: ploughing along the contour, breaking the crust with a harrow, and cutting a narrow furrow to guide rainfall gently downhill rather than allowing it to wash away the surface.",
+        cn: "土壤的物理状况与其化学性质同等重要。重型机械会造成板结，压扁水分和空气流通的孔隙；通气性随之下降，根系难以生长。过度潮湿的田地会积水，而板结的表层则会加剧径流与侵蚀。然而简单的补救办法是存在的：沿等高线耕作，用耙打破硬壳，再开出一道窄沟，引导雨水缓缓流下坡，而不是任其冲走表层土。"
       },
       {
-        en: "The airways defend themselves. Sticky mucus traps dust and microbes, and cilia sweep the debris upward so that a cough can remove it. If clearance fails, infection settles in the branches: bronchitis inflames the larger tubes, whereas pneumonia fills the alveoli with fluid. A spirometer records how much air a person can move, including the tidal volume of an ordinary breath and the residual volume left after a full expiration. A wheeze signals a narrowed passage.",
-        cn: "气道会保护自己。黏稠的黏液黏住灰尘和微生物，纤毛把碎屑向上清扫，再由咳嗽将其排出。如果清除失败，感染就会在分支中扎根：支气管炎使较大的管道发炎，肺炎则让肺泡充满液体。肺活量计记录一个人能进出多少空气，包括一次普通呼吸的潮气量，以及彻底呼气后残留的余气量。喘鸣则提示某条通道变窄了。"
+        en: "Chemistry is equally delicate. Calcareous ground tends to be alkaline and may lock away iron, whereas acidic soil can dissolve aluminium that damages roots. A careful grower tests the soil before adding fertiliser, because blind applications waste money and pollute waterways. Organic manure improves structure and feeds microbial communities, while lime or sulphur can shift the balance. The aim is not to force a single ideal but to keep conditions within a range in which crops can thrive.",
+        cn: "化学性质同样微妙。石灰质土壤往往偏碱性，可能把铁固定住；而酸性土壤会溶出损害根系的铝。细心的种植者在施肥前先检测土壤，因为盲目施用既浪费金钱又污染水道。有机粪肥能改善结构并滋养微生物群落，石灰或硫磺则可以调节酸碱平衡。目标并非强求某个单一理想值，而是把条件维持在作物能够茁壮生长的范围内。"
       },
       {
-        en: "Chronic illness shows how fragile this system is. Tuberculosis scars the lung and stiffens the tissue, while emphysema destroys the walls of the alveoli, leaving less surface for exchange. In a severe attack of suffocation, the body is starved of air; asphyxia follows when the brain is deprived of oxygen for too long. Yet breathing can be trained: patients learn to exhale slowly, to pace effort and to recognise the early warning of breathlessness before it becomes a crisis.",
-        cn: "慢性病显示出这一系统何等脆弱。结核病会在肺上留下瘢痕并使组织变硬，肺气肿则破坏肺泡壁，使可交换的面积减少。在严重窒息发作时，身体得不到空气；大脑缺氧过久便会导致窒息状态。然而呼吸是可以训练的：患者学会缓慢呼气，控制用力程度，并在气促演变成危机之前识别早期预警。"
+        en: "Modern research has shifted attention from yield alone to the ecology beneath the crop. Legumes fix nitrogen in partnership with bacteria, and mycorrhizal fungi extend the reach of roots in exchange for sugars. Rotating crops and intercropping reduce the pressure of pests, while residue left on the surface protects the soil. Practices grouped under agroecology and permaculture work with these relationships rather than against them. Such farming may look untidy, but it builds resilience against drought and flood.",
+        cn: "现代研究已把注意力从单纯的产量转向作物之下的生态。豆科植物与细菌合作固定氮素，菌根真菌则以糖分为交换，延伸根系的触及范围。轮作与间作减轻了害虫压力，留在地表的作物残余则保护着土壤。被归入农业生态学与永续农业的做法，是顺应而非对抗这些关系。这样的农田也许看起来不够整齐，却建立起抵御干旱与洪水的韧性。"
       }
     ],
     glossary: [
-      { w: "airway", pos: "n.", p: "/ˈeəweɪ/", cn: "气道；呼吸道" },
-      { w: "pharynx", pos: "n.", p: "/ˈfærɪŋks/", cn: "咽；咽部" },
-      { w: "larynx", pos: "n.", p: "/ˈlærɪŋks/", cn: "喉；喉部" },
-      { w: "trachea", pos: "n.", p: "/trəˈkiːə/", cn: "气管" },
-      { w: "bronchi", pos: "n.", p: "/ˈbrɒŋkaɪ/", cn: "支气管（bronchus 的复数）" },
-      { w: "bronchiole", pos: "n.", p: "/ˈbrɒŋkiəʊl/", cn: "细支气管" },
-      { w: "alveolus", pos: "n.", p: "/ˌælviˈəʊləs/", cn: "肺泡" },
-      { w: "diaphragm", pos: "n.", p: "/ˈdaɪəfræm/", cn: "膈；膈肌" },
-      { w: "intercostal", pos: "adj.", p: "/ˌɪntəˈkɒstl/", cn: "肋间的" },
-      { w: "expiration", pos: "n.", p: "/ˌekspɪˈreɪʃn/", cn: "呼气；期满" },
-      { w: "pleura", pos: "n.", p: "/ˈplʊərə/", cn: "胸膜" },
-      { w: "surfactant", pos: "n.", p: "/səˈfæktənt/", cn: "表面活性物质" },
-      { w: "respiration", pos: "n.", p: "/ˌrespəˈreɪʃn/", cn: "呼吸；呼吸作用" },
-      { w: "mucus", pos: "n.", p: "/ˈmjuːkəs/", cn: "黏液" },
-      { w: "cilia", pos: "n.", p: "/ˈsɪliə/", cn: "纤毛" },
-      { w: "spirometer", pos: "n.", p: "/spaɪˈrɒmɪtə(r)/", cn: "肺活量计；呼吸量测定器" },
-      { w: "tidal", pos: "adj.", p: "/ˈtaɪdl/", cn: "潮式的；每次呼吸的" },
-      { w: "residual", pos: "adj.", p: "/rɪˈzɪdjuəl/", cn: "剩余的；残余的" },
-      { w: "wheeze", pos: "n.", p: "/wiːz/", cn: "喘鸣；喘息声" },
-      { w: "bronchitis", pos: "n.", p: "/brɒŋˈkaɪtɪs/", cn: "支气管炎" },
-      { w: "pneumonia", pos: "n.", p: "/njuːˈməʊniə/", cn: "肺炎" },
-      { w: "tuberculosis", pos: "n.", p: "/tjuːˌbɜːkjəˈləʊsɪs/", cn: "结核病" },
-      { w: "emphysema", pos: "n.", p: "/ˌemfɪˈsiːmə/", cn: "肺气肿" },
-      { w: "suffocation", pos: "n.", p: "/ˌsʌfəˈkeɪʃn/", cn: "窒息；闷死" },
-      { w: "asphyxia", pos: "n.", p: "/æsˈfɪksiə/", cn: "窒息状态；缺氧" },
-      { w: "exhale", pos: "v.", p: "/eksˈheɪl/", cn: "呼出；呼气" },
-      { w: "breathlessness", pos: "n.", p: "/ˈbreθləsnəs/", cn: "气促；呼吸困难" },
-      { w: "elastic", pos: "adj.", p: "/ɪˈlæstɪk/", cn: "有弹性的；可回弹的" },
-      { w: "sac", pos: "n.", p: "/sæk/", cn: "囊；气囊" }
+      { w: "archive", pos: "n.", p: "/ˈɑːkaɪv/", cn: "档案；档案馆" },
+      { w: "mineral", pos: "n.", p: "/ˈmɪnərəl/", cn: "矿物质；矿物" },
+      { w: "loam", pos: "n.", p: "/ləʊm/", cn: "壤土；沃土" },
+      { w: "subsoil", pos: "n.", p: "/ˈsʌbsɔɪl/", cn: "底土；心土" },
+      { w: "nutrients", pos: "n.", p: "/ˈnjuːtriənts/", cn: "养分；营养物质（复数）" },
+      { w: "compaction", pos: "n.", p: "/kəmˈpækʃn/", cn: "压实；土壤板结" },
+      { w: "aeration", pos: "n.", p: "/ˌeəˈreɪʃn/", cn: "通气；充气" },
+      { w: "waterlogged", pos: "adj.", p: "/ˈwɔːtəlɒɡd/", cn: "积水的；水涝的" },
+      { w: "crust", pos: "n.", p: "/krʌst/", cn: "硬壳；表层板结层" },
+      { w: "runoff", pos: "n.", p: "/ˈrʌnɒf/", cn: "径流；地表流失的水" },
+      { w: "erosion", pos: "n.", p: "/ɪˈrəʊʒn/", cn: "侵蚀；水土流失" },
+      { w: "contour", pos: "n.", p: "/ˈkɒntʊə(r)/", cn: "等高线；轮廓" },
+      { w: "harrow", pos: "n.", p: "/ˈhærəʊ/", cn: "耙（农具）" },
+      { w: "furrow", pos: "n.", p: "/ˈfʌrəʊ/", cn: "犁沟；沟槽" },
+      { w: "calcareous", pos: "adj.", p: "/kælˈkeəriəs/", cn: "石灰质的；含钙的" },
+      { w: "alkaline", pos: "adj.", p: "/ˈælkəlaɪn/", cn: "碱性的；含碱的" },
+      { w: "acidic", pos: "adj.", p: "/əˈsɪdɪk/", cn: "酸性的" },
+      { w: "aluminium", pos: "n.", p: "/ˌæljəˈmɪniəm/", cn: "铝" },
+      { w: "fertiliser", pos: "n.", p: "/ˈfɜːtəlaɪzə(r)/", cn: "肥料；化肥" },
+      { w: "manure", pos: "n.", p: "/məˈnjʊə(r)/", cn: "粪肥；厩肥" },
+      { w: "microbial", pos: "adj.", p: "/maɪˈkrəʊbiəl/", cn: "微生物的" },
+      { w: "sulphur", pos: "n.", p: "/ˈsʌlfə(r)/", cn: "硫；硫磺" },
+      { w: "yield", pos: "n.", p: "/jiːld/", cn: "产量；产出" },
+      { w: "legumes", pos: "n.", p: "/ˈleɡjuːmz/", cn: "豆科植物（复数）" },
+      { w: "mycorrhizal", pos: "adj.", p: "/ˌmaɪkəˈraɪzəl/", cn: "菌根的" },
+      { w: "intercropping", pos: "n.", p: "/ˌɪntəˈkrɒpɪŋ/", cn: "间作；套种" },
+      { w: "residue", pos: "n.", p: "/ˈrezɪdjuː/", cn: "残余物；作物残留" },
+      { w: "agroecology", pos: "n.", p: "/ˌæɡrəʊiˈkɒlədʒi/", cn: "农业生态学" },
+      { w: "permaculture", pos: "n.", p: "/ˈpɜːməkʌltʃə(r)/", cn: "永续农业；永久农业" },
+      { w: "resilience", pos: "n.", p: "/rɪˈzɪliəns/", cn: "韧性；恢复力" }
     ]
   },
   words: [
-    { w: "lung", pos: "n.", p: "/lʌŋ/", cn: "肺；肺脏", ex: "Regular exercise strengthens the lung over time.", exCn: "规律运动能随着时间增强肺的功能。" },
-    { w: "airway", pos: "n.", p: "/ˈeəweɪ/", cn: "气道；呼吸道", ex: "A narrow airway makes breathing difficult during exercise.", exCn: "气道狭窄会让运动时呼吸困难。" },
-    { w: "trachea", pos: "n.", p: "/trəˈkiːə/", cn: "气管", ex: "The trachea carries air down toward the two main branches.", exCn: "气管把空气向下输送到两条主要分支。" },
-    { w: "bronchus", pos: "n.", p: "/ˈbrɒŋkəs/", cn: "支气管", ex: "Each bronchus leads air into one side of the chest.", exCn: "每条支气管把空气引入胸腔的一侧。" },
-    { w: "bronchiole", pos: "n.", p: "/ˈbrɒŋkiəʊl/", cn: "细支气管", ex: "A bronchiole is too small to be seen without a microscope.", exCn: "细支气管太小，没有显微镜就无法看见。" },
-    { w: "alveolus", pos: "n.", p: "/ˌælviˈəʊləs/", cn: "肺泡", ex: "Each alveolus is surrounded by tiny blood vessels.", exCn: "每个肺泡周围都环绕着微小的血管。" },
-    { w: "diaphragm", pos: "n.", p: "/ˈdaɪəfræm/", cn: "膈；膈肌", ex: "The diaphragm contracts when a person takes a deep breath.", exCn: "人深呼吸时膈肌会收缩。" },
-    { w: "pleura", pos: "n.", p: "/ˈplʊərə/", cn: "胸膜", ex: "The pleura reduces friction as the lungs expand.", exCn: "肺扩张时胸膜能减少摩擦。" },
-    { w: "surfactant", pos: "n.", p: "/səˈfæktənt/", cn: "表面活性物质", ex: "Surfactant prevents the small air sacs from collapsing.", exCn: "表面活性物质能防止微小气囊塌陷。" },
-    { w: "respiration", pos: "n.", p: "/ˌrespəˈreɪʃn/", cn: "呼吸；呼吸作用", ex: "The study measured the rate of respiration during sleep.", exCn: "这项研究测量了睡眠期间的呼吸频率。" },
-    { w: "exhale", pos: "v.", p: "/eksˈheɪl/", cn: "呼出；呼气", ex: "Patients are asked to exhale slowly into the device.", exCn: "患者被要求缓慢地向装置内呼气。" },
-    { w: "inhalation", pos: "n.", p: "/ˌɪnhəˈleɪʃn/", cn: "吸气；吸入", ex: "Inhalation brings air in when the chest expands.", exCn: "胸腔扩张时，吸气把空气带入体内。" },
-    { w: "expiration", pos: "n.", p: "/ˌekspɪˈreɪʃn/", cn: "呼气；呼出", ex: "Normal expiration does not require active muscle effort.", exCn: "正常呼气并不需要肌肉主动用力。" },
-    { w: "intercostal", pos: "adj.", p: "/ˌɪntəˈkɒstl/", cn: "肋间的", ex: "The intercostal muscles help raise the rib cage.", exCn: "肋间肌帮助抬起胸廓。" },
-    { w: "larynx", pos: "n.", p: "/ˈlærɪŋks/", cn: "喉；喉部", ex: "The larynx sits above the trachea in the neck.", exCn: "喉位于颈部气管的上方。" },
-    { w: "pharynx", pos: "n.", p: "/ˈfærɪŋks/", cn: "咽；咽部", ex: "Food and air both pass through the pharynx.", exCn: "食物和空气都要经过咽部。" },
-    { w: "epiglottis", pos: "n.", p: "/ˌepɪˈɡlɒtɪs/", cn: "会厌", ex: "The epiglottis closes over the airway while we swallow.", exCn: "吞咽时会厌会盖住气道。" },
-    { w: "mucus", pos: "n.", p: "/ˈmjuːkəs/", cn: "黏液", ex: "Thick mucus can block the small passages.", exCn: "黏稠的黏液可能堵塞细小的通道。" },
-    { w: "cilia", pos: "n.", p: "/ˈsɪliə/", cn: "纤毛", ex: "Tiny cilia move the mucus toward the throat.", exCn: "细小的纤毛把黏液推向咽喉。" },
-    { w: "spirometer", pos: "n.", p: "/spaɪˈrɒmɪtə(r)/", cn: "肺活量计；呼吸量测定器", ex: "A spirometer measures the volume of air moved in a breath.", exCn: "肺活量计测量一次呼吸中进出的空气量。" },
-    { w: "tidal", pos: "adj.", p: "/ˈtaɪdl/", cn: "潮式的；每次呼吸的", ex: "Tidal volume is the amount of air in an ordinary breath.", exCn: "潮气量是一次普通呼吸中的空气量。" },
-    { w: "residual", pos: "adj.", p: "/rɪˈzɪdjuəl/", cn: "剩余的；残余的", ex: "Even after a deep breath, some residual air remains.", exCn: "即使深呼吸之后，仍有一些残余空气留存。" },
-    { w: "bronchitis", pos: "n.", p: "/brɒŋˈkaɪtɪs/", cn: "支气管炎", ex: "Smoking increases the risk of chronic bronchitis.", exCn: "吸烟会增加患慢性支气管炎的风险。" },
-    { w: "pneumonia", pos: "n.", p: "/njuːˈməʊniə/", cn: "肺炎", ex: "She developed pneumonia after the infection spread to her lungs.", exCn: "感染扩散到肺部后，她患上了肺炎。" },
-    { w: "tuberculosis", pos: "n.", p: "/tjuːˌbɜːkjəˈləʊsɪs/", cn: "结核病", ex: "Tuberculosis can leave lasting scars in the lung.", exCn: "结核病会在肺里留下持久的瘢痕。" },
-    { w: "emphysema", pos: "n.", p: "/ˌemfɪˈsiːmə/", cn: "肺气肿", ex: "Emphysema reduces the surface available for gas exchange.", exCn: "肺气肿会减少可供气体交换的表面积。" },
-    { w: "suffocation", pos: "n.", p: "/ˌsʌfəˈkeɪʃn/", cn: "窒息；闷死", ex: "The miners were rescued before suffocation could occur.", exCn: "矿工们在窒息发生之前获救了。" },
-    { w: "asphyxia", pos: "n.", p: "/æsˈfɪksiə/", cn: "窒息状态；缺氧", ex: "Rapid treatment prevented asphyxia and brain injury.", exCn: "迅速治疗避免了窒息状态和脑损伤。" },
-    { w: "wheeze", pos: "n.", p: "/wiːz/", cn: "喘鸣；喘息声", ex: "A high-pitched wheeze may indicate a narrowed airway.", exCn: "高调的喘鸣可能提示气道变窄。" },
-    { w: "cough", pos: "n.", p: "/kɒf/", cn: "咳嗽", ex: "A persistent cough should be examined by a doctor.", exCn: "持续的咳嗽应该由医生检查。" }
+    { w: "soil", pos: "n.", p: "/sɔɪl/", cn: "土壤；泥土", ex: "Healthy soil supports roots, insects and microorganisms alike.", exCn: "健康的土壤同时滋养根系、昆虫和微生物。" },
+    { w: "subsoil", pos: "n.", p: "/ˈsʌbsɔɪl/", cn: "底土；心土", ex: "The subsoil holds water that crops can reach in summer.", exCn: "底土储存着作物在夏季能够触及的水分。" },
+    { w: "loam", pos: "n.", p: "/ləʊm/", cn: "壤土；沃土", ex: "Loam is prized because it retains moisture yet drains freely.", exCn: "壤土备受青睐，因为它既能保湿又能顺畅排水。" },
+    { w: "clay", pos: "n.", p: "/kleɪ/", cn: "黏土；黏土土质", ex: "Clay becomes sticky when wet and very hard when dry.", exCn: "黏土遇水发黏，干燥后则变得非常坚硬。" },
+    { w: "sandy", pos: "adj.", p: "/ˈsændi/", cn: "沙质的；含沙的", ex: "Sandy ground warms quickly but loses nutrients after rain.", exCn: "沙质土壤升温快，但雨后容易流失养分。" },
+    { w: "calcareous", pos: "adj.", p: "/kælˈkeəriəs/", cn: "石灰质的；含钙的", ex: "Calcareous hillsides often support unusual wildflowers.", exCn: "石灰质山坡常常生长着不常见的野花。" },
+    { w: "acidic", pos: "adj.", p: "/əˈsɪdɪk/", cn: "酸性的", ex: "Acidic rain can gradually damage leaves and roots.", exCn: "酸雨会逐渐损害叶片和根系。" },
+    { w: "alkaline", pos: "adj.", p: "/ˈælkəlaɪn/", cn: "碱性的；含碱的", ex: "Alkaline water may leave pale deposits on the leaves.", exCn: "碱性水可能在叶片上留下浅色沉积物。" },
+    { w: "compaction", pos: "n.", p: "/kəmˈpækʃn/", cn: "压实；土壤板结", ex: "Compaction caused by heavy vehicles reduces crop growth.", exCn: "重型车辆造成的板结会抑制作物生长。" },
+    { w: "aeration", pos: "n.", p: "/ˌeəˈreɪʃn/", cn: "通气；透气性", ex: "Good aeration allows roots to absorb oxygen efficiently.", exCn: "良好的通气性使根系能够高效吸收氧气。" },
+    { w: "permeability", pos: "n.", p: "/ˌpɜːmiəˈbɪləti/", cn: "渗透性；通透性", ex: "The permeability of the ground determines how fast rain drains.", exCn: "地面的渗透性决定了雨水排走的速度。" },
+    { w: "waterlogged", pos: "adj.", p: "/ˈwɔːtəlɒɡd/", cn: "积水的；水涝的", ex: "Waterlogged fields cannot be worked until the ground dries.", exCn: "积水的田地要等地干了才能耕作。" },
+    { w: "furrow", pos: "n.", p: "/ˈfʌrəʊ/", cn: "犁沟；沟槽", ex: "A shallow furrow guided the rainwater away from the young plants.", exCn: "一道浅沟把雨水引离了幼苗。" },
+    { w: "harrow", pos: "n.", p: "/ˈhærəʊ/", cn: "耙（农具）", ex: "The farmer used a harrow to break up the hard surface.", exCn: "农民用耙打碎坚硬的表层土。" },
+    { w: "sow", pos: "v.", p: "/səʊ/", cn: "播种；散布", ex: "They sow the seeds in early autumn before the rains arrive.", exCn: "他们在雨季到来前的初秋播种。" },
+    { w: "seedling", pos: "n.", p: "/ˈsiːdlɪŋ/", cn: "幼苗；秧苗", ex: "Each seedling was checked for disease before planting.", exCn: "每株幼苗在栽种前都经过了病害检查。" },
+    { w: "rhizosphere", pos: "n.", p: "/ˈraɪzəʊsfɪə(r)/", cn: "根际；根系周围的土壤区域", ex: "The rhizosphere contains far more microbes than open soil.", exCn: "根际所含的微生物远多于开阔土壤。" },
+    { w: "mycorrhiza", pos: "n.", p: "/ˌmaɪkəˈraɪzə/", cn: "菌根；真菌与根系的共生体", ex: "A mycorrhiza helps the plant obtain phosphorus from the soil.", exCn: "菌根帮助植物从土壤中获取磷。" },
+    { w: "legume", pos: "n.", p: "/ˈleɡjuːm/", cn: "豆科植物；豆荚", ex: "A legume can enrich the field with nitrogen naturally.", exCn: "豆科植物能自然地使田地富含氮素。" },
+    { w: "microbial", pos: "adj.", p: "/maɪˈkrəʊbiəl/", cn: "微生物的", ex: "Microbial activity rises when organic matter is added.", exCn: "加入有机质后，微生物活动会增强。" },
+    { w: "earthworm", pos: "n.", p: "/ˈɜːθwɜːm/", cn: "蚯蚓", ex: "An earthworm creates channels that carry air into the ground.", exCn: "蚯蚓会形成通道，把空气带入地下。" },
+    { w: "manure", pos: "n.", p: "/məˈnjʊə(r)/", cn: "粪肥；厩肥", ex: "Well-rotted manure improves both texture and fertility.", exCn: "充分腐熟的粪肥既能改善质地，也能提高肥力。" },
+    { w: "fertiliser", pos: "n.", p: "/ˈfɜːtəlaɪzə(r)/", cn: "肥料；化肥", ex: "Too much fertiliser can wash into nearby rivers.", exCn: "过量施肥会流入附近的河流。" },
+    { w: "rotation", pos: "n.", p: "/rəʊˈteɪʃn/", cn: "轮作；轮换", ex: "Crop rotation interrupts the life cycle of soil-borne disease.", exCn: "轮作能打断土传病害的生命周期。" },
+    { w: "intercropping", pos: "n.", p: "/ˌɪntəˈkrɒpɪŋ/", cn: "间作；套种", ex: "Intercropping two species makes better use of light and space.", exCn: "间作两个物种能更充分地利用光照和空间。" },
+    { w: "biochar", pos: "n.", p: "/ˈbaɪəʊtʃɑː(r)/", cn: "生物炭", ex: "Biochar can hold nutrients in the soil for a longer period.", exCn: "生物炭能把养分在土壤中保持更长时间。" },
+    { w: "agroecology", pos: "n.", p: "/ˌæɡrəʊiˈkɒlədʒi/", cn: "农业生态学", ex: "Agroecology treats a farm as a living ecosystem.", exCn: "农业生态学把农场视为一个活的生态系统。" },
+    { w: "permaculture", pos: "n.", p: "/ˈpɜːməkʌltʃə(r)/", cn: "永续农业；永久农业", ex: "Permaculture designs gardens that need few outside inputs.", exCn: "永续农业设计出的菜园几乎不需要外部投入。" },
+    { w: "pest", pos: "n.", p: "/pest/", cn: "害虫；有害生物", ex: "A healthy soil community can keep a pest under control.", exCn: "健康的土壤群落能够控制害虫。" },
+    { w: "fungicide", pos: "n.", p: "/ˈfʌndʒɪsaɪd/", cn: "杀菌剂；杀真菌剂", ex: "The gardener avoided fungicide by improving air circulation.", exCn: "园丁通过改善空气流通避免了使用杀菌剂。" }
   ],
   vocabArticle: {
-    title: "A Day in the Respiratory Lab（呼吸实验室的一天）",
-    titleCn: "呼吸实验室的一天",
+    title: "A Term on the Training Farm（实训农场的一学期）",
+    titleCn: "实训农场的一学期",
     paras: [
       {
-        en: "On the anatomy course we trace a single breath from the pharynx through the larynx, where the epiglottis guards the entrance. Below it the airway descends as the trachea, splits into a bronchus on each side, and ends in a bronchiole too narrow to see. One alveolus, we are told, offers only a pinpoint of surface, yet millions together make the lung an efficient organ of respiration. A thin pleura wraps the organ and keeps it moving smoothly against the chest.",
-        cn: "在解剖课上，我们追踪一口气从咽部经过喉，会厌在那里守着入口。再往下，气道以气管的形式下降，分成左右两条支气管，最终终止于细得看不见的细支气管。我们得知，一个肺泡提供的表面积只有针尖那么大，但数以百万计的肺泡合在一起，使肺成为高效的呼吸器官。一层薄薄的胸膜包裹着这个器官，让它贴着胸壁顺畅移动。"
+        en: "On the training farm we first learn to read the ground. A sandy field drains quickly, while heavy clay holds water; a balanced loam sits between them. Below the top layer lies the subsoil, where stored moisture waits for dry weeks. When machines compress the surface, compaction reduces aeration, and water cannot enter. We cut a furrow and drag a harrow across the crust until permeability returns. A waterlogged patch may be calcareous and pale, while acidic ground supports other weeds; alkaline soil needs testing before anything is sown.",
+        cn: "在实训农场，我们首先要学会读懂土地。沙质田排水很快，重黏土则蓄水；均衡的壤土介于两者之间。表层之下是底土，储存的水分等待干旱的周次使用。当机器压实表面时，板结会削弱通气性，水便进不去。我们挖出一道犁沟，用耙破碎硬壳，直到渗透性恢复。积水的地方可能呈石灰质的浅色，酸性土地则长出不同的杂草；碱性土壤在播种任何东西之前都需要检测。"
       },
       {
-        en: "The physiology lecture turns to the mechanics of inhalation and expiration. The diaphragm drops, the intercostal muscles lift, and surfactant stops the delicate sacs from sticking shut. When we exhale slowly, the pressure reverses and the chest relaxes. A film of mucus traps particles, while cilia carry it upward; a cough then clears the passage. Students watch a spirometer trace the tidal volume of quiet breathing and the residual air that never leaves.",
-        cn: "生理学课转向吸气与呼气的力学机制。膈肌下降，肋间肌抬起，表面活性物质阻止娇嫩的气囊粘在一起。我们缓慢呼气时，压力逆转，胸腔放松。一层黏液困住微粒，纤毛将其向上运送，随后咳嗽把通道清理干净。学生们看着肺活量计描出平静呼吸时的潮气量和永远不会排出的残余气体。"
+        en: "In spring we sow barley in straight rows and tag each seedling. Under the microscope the rhizosphere is crowded with life: a mycorrhiza attached to a root trades sugars for minerals, and a legume nearby feeds nitrogen to the soil. Microbial activity is strongest where manure was spread last autumn, whereas a purely mineral fertiliser feeds the crop but not the community. Each earthworm tunnels downward, carrying air and mixing the layers, so we count them before deciding whether the field needs help.",
+        cn: "春天我们把大麦按直线播种，并给每株幼苗挂上标签。显微镜下，根际挤满了生命：附着在根上的菌根以糖分换取矿物质，旁边的豆科植物则向土壤提供氮素。微生物活性在去年秋天施过粪肥的地方最强，而纯矿物肥料只喂养作物，却不滋养整个群落。每条蚯蚓都向下打洞，带入空气并混合土层，因此我们会先统计它们的数量，再决定田地是否需要帮助。"
       },
       {
-        en: "Our case studies are sobering. Bronchitis inflames the larger passages after a long infection, and pneumonia fills the small chambers with fluid. Tuberculosis leaves scars that stiffen the lung, whereas emphysema destroys the walls that keep an alveolus open. A child choking in a crowded room may suffer suffocation within minutes; without prompt help, asphyxia damages the brain. Even a mild wheeze, the lecturer warns, deserves attention rather than dismissal.",
-        cn: "我们的病例研究令人警醒。长期感染后，支气管炎会使较大的气道发炎，肺炎则会让小气室充满液体。结核病留下的瘢痕使肺变硬，而肺气肿破坏了维持肺泡张开的结构。一个在拥挤房间里被噎住的孩子可能在几分钟内窒息；若不及时救助，缺氧会损伤大脑。讲课老师提醒我们，即便是轻微的喘鸣，也值得重视而不该被忽视。"
+        en: "Later we compare management systems. A simple rotation of cereal, legume and root crops interrupts the life cycle of a pest; intercropping barley with clover keeps the surface covered for longer. When leaves develop spots, we try a biological spray before reaching for a fungicide. A little biochar mixed into the surface holds nutrients that would otherwise wash away. These measures belong to agroecology, which studies the farm as an ecosystem. Permaculture goes further, designing a garden that largely looks after itself.",
+        cn: "之后我们比较不同的管理模式。谷物、豆科植物与根茎类作物的简单轮作，可以打断害虫的生命周期；大麦与三叶草间作能让地表更久地被覆盖。当叶片出现斑点时，我们会先尝试生物喷剂，再考虑使用杀菌剂。掺入表层的一点点生物炭，能留住本会被冲走的养分。这些措施属于农业生态学，它把农场当作生态系统来研究。永续农业走得更远，设计出一个基本能自我照料的园地。"
       },
       {
-        en: "At the end of the session we practise what we have learned. We ask a volunteer to exhale into the spirometer, count the seconds of expiration and note how tidal volume changes with effort. Nobody mistakes a brief wheeze for normal breathing now, and nobody laughs at a cough. The tutor reminds us that respiration is not a single organ but a partnership: the airway, the pleura, the diaphragm and each tiny bronchiole depend on one another. Understanding an alveolus, she says, is understanding how life stays in the balance.",
-        cn: "课程结束时，我们练习所学内容。我们请一位志愿者向肺活量计呼气，数出呼气持续的秒数，并记录潮气量如何随用力程度变化。现在没有人会把短暂的喘鸣误当成正常呼吸，也没有人会嘲笑咳嗽。导师提醒我们，呼吸不是某一个器官的事，而是一种协作：气道、胸膜、膈肌和每一根细支气管都彼此依赖。她说，理解一个肺泡，就是理解生命如何维持平衡。"
+        en: "By harvest, the contrast is plain. The plot with a mulched surface and living roots holds moisture longer, and its yield is steadier from year to year. We walk the rows with soil in our hands, noting the smell, the crumbs and the earthworm casts. Nobody calls this tidy farming, yet the underground network makes the crop less dependent on expensive inputs. The lesson is simple: feeding the soil is not sentiment; it is practical management of a finite resource.",
+        cn: "到了收获时，差别一目了然。覆盖着覆盖物、保有活根的田块保湿时间更长，产量也年复一年更加稳定。我们手里握着土走过田垄，留意气味、团粒和蚯蚓粪。没有人把这种耕作称为整洁，但地下的网络让作物不再那么依赖昂贵的投入。道理很简单：养护土壤不是多愁善感，而是对一种有限资源的务实管理。"
       }
     ]
   },
   grammar: [
     {
-      q: "Doctors monitored the patient closely lest the airway ___ blocked during the operation.",
+      q: "Calcareous soils differ from sandy ones ___ they retain more calcium and often react alkaline.",
       options: [
-        "be",
-        "is",
-        "was",
-        "will be"
+        "in that",
+        "in which",
+        "that",
+        "because of"
       ],
       answer: 0,
-      explain: "考点：lest / for fear that / in case 引导的目的状语从句中的虚拟语气，谓语用 (should +) 动词原形。本句意为「医生密切监测病人，以防手术中气道被堵住」。airway 与 block 之间是被动关系，完整形式为 (should) be blocked，省略 should 后只保留 be，故选 A。B（is）和 C（was）是陈述语气，表达的是真实发生的事实，无法体现「以防万一」的主观防范色彩；D（will be）把虚拟目的从句写成将来陈述，同样不成立。辨析要点：lest 引导的从句几乎总用虚拟语气；in case 在英式英语中有时可接陈述语气表示真实可能性，但若强调预防，仍可用 (should) do；for fear that 与 lest 用法最接近。雅思写作讨论医疗安全、风险防控时，lest ... (should) be done 能有效提升句式的学术感。"
+      explain: "考点：in that 引导原因状语从句。in that 是固定复合连词，意为「在于；因为」，用来说明前面主句所述差异的具体原因，本句意为「石灰质土壤与沙质土壤不同，在于前者保留更多钙，且常呈碱性反应」，故选 A。B（in which）是「介词 + 关系代词」结构，引导定语从句时需要有先行词并在从句中充当地点或抽象状语，本句没有合适的先行词；C（that）单独使用无法在这里引导原因状语从句；D（because of）是介词短语，后面只能接名词、代词或动名词，不能直接接完整的主谓结构 they retain。学术写作中「A differs from B in that ...」是解释差异的高频句型，比 because 更正式，也常出现在雅思阅读和写作的因果论证中。"
     },
     {
-      q: "Under no circumstances ___ the oxygen supply be switched off while the patient is still conscious.",
+      q: "The surface was too compact for rainwater ___ through quickly after heavy storms.",
       options: [
-        "should",
-        "it should",
-        "should it",
-        "it is"
+        "penetrate",
+        "to penetrate",
+        "penetrating",
+        "penetrated"
       ],
-      answer: 0,
-      explain: "考点：含否定意义的介词短语置于句首时的部分倒装。Under no circumstances 意为「在任何情况下都不」，相当于 never，属于否定状语；放在句首时，必须把助动词或情态动词提到主语之前，而主要动词仍留在主语之后。本句正常语序是 The oxygen supply should not be switched off under any circumstances，倒装后为 Under no circumstances should the oxygen supply be switched off，因此选 A。B（it should）没有倒装，且凭空多出主语 it；C（should it）把 it 误当作倒装对象，造成双主语；D（it is）既未倒装，也改变了句意和语态。同类常见否定开头还有 at no time、in no way、on no account、nowhere、little、seldom、rarely 等。注意区分：only 修饰状语置于句首时也会引起部分倒装（Only then did we understand），但 only 修饰主语时不倒装（Only the doctor knew）。"
+      answer: 1,
+      explain: "考点：too + 形容词 + for sb/sth + to do 的不定式复合结构。该结构中，for 后面的 rainwater 是不定式的逻辑主语，它与动词 penetrate 构成主动关系——是雨水渗透土壤，因此用主动形式 to penetrate，故选 B。该结构整体带有否定含义，表示「表面太板结，以至于雨水无法快速渗透」。A（penetrate）缺少不定式标记 to，不能跟在 for rainwater 之后作结果状语；C（penetrating）是现在分词，无法表达「达到某种程度而产生的结果」；D（penetrated）是过去分词，含被动意味，等于说雨水被渗透，逻辑关系错误。注意对比：若逻辑主语是承受动作的一方，才用被动，例如 The soil is too hard to be dug by hand（土壤太硬，难以用手挖）。"
     }
   ]
 };

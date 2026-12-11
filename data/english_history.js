@@ -593,5 +593,11 @@ window.ENGLISH_HISTORY = [
     topic: "Lungs, Breathing and the Science of Respiration（肺、呼吸与呼吸科学）",
     articleTitle: "Breath by Breath: The Lungs and the Science of Respiration",
     words: ["lung","airway","trachea","bronchus","bronchiole","alveolus","diaphragm","pleura","surfactant","respiration","exhale","inhalation","expiration","intercostal","larynx","pharynx","epiglottis","mucus","cilia","spirometer","tidal","residual","bronchitis","pneumonia","tuberculosis","emphysema","suffocation","asphyxia","wheeze","cough"]
+  },
+  {
+    date: "2026-12-11",
+    topic: "Soil, Agriculture and the Science of Sustainable Farming（土壤、农业与可持续耕作科学）",
+    articleTitle: "Under Our Feet: Soil and the Future of Farming",
+    words: ["soil","subsoil","loam","clay","sandy","calcareous","acidic","alkaline","compaction","aeration","permeability","waterlogged","furrow","harrow","sow","seedling","rhizosphere","mycorrhiza","legume","microbial","earthworm","manure","fertiliser","rotation","intercropping","biochar","agroecology","permaculture","pest","fungicide"]
   }
 ];
