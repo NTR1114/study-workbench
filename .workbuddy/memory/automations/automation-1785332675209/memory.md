@@ -281,3 +281,11 @@
 - 信号：黄金=卖出（破3700+美元一年半高+组合去杠杆，但仓位背离），恒指=观望（逼近52周低+南向撤离），纳指=卖出（暴跌3%+VIX升+AI融资疑虑）。四类各5 hot/5 picks，orderflow四维度+dir，sources 28。
 - 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / sources 28），signal/dir/rating/probability 枚举全部合法，无 Markdown 围栏/无 `</script>`，以 `};` 结尾。
 - 提交：本地 commit `6370eb0` 成功；推送失败——`git push origin main` 无法连接 github.com:443（21072ms）。按规则未重试，文件已落盘、本地已提交，待网络恢复后手动 `git push origin main`。
+
+## 2026-12-12 10:02 (周六) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2026-12-12，updatedAt=2026-12-12T10:02:24+08:00；周末版，行情基准为12-11 A股/港股/美股收盘、黄金外汇为12-11结算至12-12亚市，三段窗口为下周一12-14预案。
+- 取数路径：加载 workbuddy-finance-skill 读红线/路由与 daily-briefing/market-state/macro-transmission/fund-flow；list_installed_plugins 显示无 connector（No connectors installed）；domain_search 8 次（全球收盘与美联储CPI、A股收盘资金、港股南向、期指ETF汇率、周末机构策略、黄金持仓目标价、商品期货持仓、外汇隐波掉期）完成取数，未用旧模板编造。
+- 核心行情：鹰派利率落地后的技术修复+政策稳市+油价退潮。美联储12-09加息25bp至4.00%-4.25%、点阵图2027末4.6%，11月CPI同比3.7%/核心2.9%（5月来新高），CME 1月加息25bp约76.9%；美元12-11回落至105.49（前日高105.7627创2025-03来新高）、10Y美债4.911%。现货金12-10崩3.91%后12-11反弹1.34%收3732.10，COMEX 3753.40，CFTC截至12-08净多+9409手至101971，SPDR约1033.86-1034.43吨；纳指12-11 +1.09%报23587.96、费半+4%、中概金龙+3%，但近5日-2.48%；恒指22227.41/-0.88%、盘中21892.99年内新低、恒科+0.31%，南向+88.19亿（周累计50.71亿环比降七成），高盛上调H股至超配。A股沪指3629.10/-0.65%、成交1.7142万亿放量469亿、主力-189.65亿但2924涨、公用事业+14.76亿，家电旅游领涨、半导体/贵金属领跌；期指四品种全减仓约6.1万手且前20全净空，IF/IH深贴水而IC/IM转升水；ETF净流入226.06亿（宽基+203.31亿、560010 +54.92亿）；中间价6.7088贬35点、1Y掉期-2065点、1M/1Y ATM隐波1.775%/3.204%，10月结售汇顺差550亿美元。
+- 信号：黄金=观望，恒指=持有，纳指=持有。四类各5 hot/5 picks、orderflow四维度+dir，sources 27。
+- 校验：node --check 与 vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / sources 27），signal/dir/rating/probability 枚举合法，以 `};` 结尾，无 Markdown 围栏/无 `</script>`。
+- 提交：本地 commit `713bb30` 成功；推送成功——`git push origin main` 5f160b0..713bb30（git-credential-manager 缺失仅警告，不影响上传）。

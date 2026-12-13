@@ -599,5 +599,11 @@ window.ENGLISH_HISTORY = [
     topic: "Soil, Agriculture and the Science of Sustainable Farming（土壤、农业与可持续耕作科学）",
     articleTitle: "Under Our Feet: Soil and the Future of Farming",
     words: ["soil","subsoil","loam","clay","sandy","calcareous","acidic","alkaline","compaction","aeration","permeability","waterlogged","furrow","harrow","sow","seedling","rhizosphere","mycorrhiza","legume","microbial","earthworm","manure","fertiliser","rotation","intercropping","biochar","agroecology","permaculture","pest","fungicide"]
+  },
+  {
+    date: "2026-12-12",
+    topic: "Wind, Wind Power and the Science of Moving Air（风、风力发电与空气流动的科学）",
+    articleTitle: "The Invisible Engine: Wind and the Science of Moving Air",
+    words: ["aerodynamic","anemometer","barometric","breeze","convection","density","eddy","flicker","horizontal","kinetic","laminar","leeward","obstruction","offshore","oscillation","propulsion","rotor","shear","squall","vane","wake","windward","ample","compel","converge","depict","gradual","invoke","recede","substantiate"]
   }
 ];
