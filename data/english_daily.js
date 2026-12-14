@@ -1,137 +1,137 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-12-12",
-  topic: "Wind, Wind Power and the Science of Moving Air（风、风力发电与空气流动的科学）",
+  date: "2026-12-14",
+  topic: "Electromagnetic Waves, Radio and the Invisible Infrastructure of Communication（电磁波、无线电与通信的隐形基础设施）",
   article: {
-    title: "The Invisible Engine: Wind and the Science of Moving Air",
-    titleCn: "看不见的引擎：风与空气流动的科学",
+    title: "The Invisible Spectrum: How Electromagnetic Waves Connect the World",
+    titleCn: "看不见的频谱：电磁波如何连接世界",
     paras: [
       {
-        en: "Wind is air in motion, driven by the uneven heating of the planet. Where sunlight warms the ground, the overlying air expands, becomes less dense and rises; cooler air flows in to replace it. This convection operates from the scale of a sea breeze to that of a continental monsoon. Because the Earth rotates, moving air is deflected, tracing curved paths rather than straight lines. Meteorologists record these patterns with anemometers and barometric charts, converting an invisible force into data.",
-        cn: "风就是流动的空气，由地球受热不均所驱动。阳光加热地面时，上方空气膨胀、密度降低并上升；较冷的空气随即流入补充。这种对流既存在于海风这样的小尺度，也存在于大陆季风那样的大尺度。由于地球自转，流动的空气会发生偏转，走出曲线而非直线。气象学家用风速仪和气压图记录这些模式，把一种看不见的力量转化为数据。"
+        en: "Invisible signals pass through the walls of almost every room, carrying music, weather reports and emergency messages that nobody switched on deliberately. They travel as electromagnetic waves: coupled disturbances of electric and magnetic fields that require no material medium and cross a vacuum at the speed of light. Unlike sound, which fades with distance and cannot cross empty space, these waves can circle the globe. Their frequency, measured in hertz, governs how much information a single channel can carry.",
+        cn: "看不见的信号穿过几乎每个房间的墙壁，传送着没人有意打开的音乐、天气预报和紧急信息。它们以电磁波的形式传播：电场与磁场相互耦合的扰动不需要任何物质介质，能以光速穿过真空。与声音不同——声音会随距离衰减且无法穿越空无一物的空间——这些波可以环绕地球。它们的频率以赫兹计量，决定单个信道能承载多少信息。"
       },
       {
-        en: "The force captured by a turbine grows sharply with wind speed: doubling the speed multiplies the energy many times over. Yet air seldom arrives as a smooth stream. Hills, trees and buildings produce shear, eddies and gusts that shake the rotor and shorten its durability. Engineers calibrate blade angles and study lift and drag, choosing sites where laminar flow is least disturbed. Masts record how conditions change with height, because a slight rise in altitude brings a steadier supply.",
-        cn: "风力机捕获的能量随风速急剧增加：风速翻倍，能量会成倍增长。然而空气很少以平稳的气流到来。山丘、树木和建筑会产生切变、涡流和阵风，晃动叶轮并缩短其耐用性。工程师校准叶片角度、研究升力与阻力，选择层流受干扰最小的场址。测风塔记录条件随高度的变化，因为海拔稍有上升就能带来更稳定的风源。"
+        en: "To send a message, a transmitter drives an oscillator at a chosen frequency, and modulation imprints information by varying the wave's amplitude or phase. A receiver captures the faint current induced in an antenna, filters out competing signals and then decodes the pattern back into speech or data. Between the two lies a chain of amplifiers, waveguides and conductors, each introducing a small attenuation. Engineers compensate with repeaters and error-correcting codes, because even a tiny loss can corrupt a conversation.",
+        cn: "要发送信息，发射机以选定频率驱动振荡器，调制则通过改变波的振幅或相位把信息烙印其上。接收机捕捉天线中感应出的微弱电流，滤除相互竞争的信号，再把图样解码回语音或数据。两者之间是一连串放大器、波导和导体，每一环都会带来少量衰减。工程师用中继器和纠错码加以补偿，因为哪怕极其微小的损耗也可能毁掉一段通话。"
       },
       {
-        en: "Offshore farms exploit stronger breezes, but they face salt, waves and transmission cables. Their silhouettes have prompted debate about landscapes and wildlife, and a squall can interrupt output when demand peaks. Grid managers must balance reliability with curtailment, refusing cheap power because the network cannot carry it. Siting matters as much as engineering: a windward ridge may gather speed, while a leeward valley suffers a wake of slower, confused air. Modelling reduces such losses without slowing the energy transition.",
-        cn: "海上风电场利用更强的风，却要面对盐雾、海浪和输电电缆。它们的轮廓引发关于景观与野生动物的争论，而一阵狂风就可能在需求高峰时中断输出。电网管理者必须在可靠性与限电之间权衡，因为网络无法输送而拒绝廉价电力。选址与工程同等重要：迎风的山脊可能聚拢风速，背风的山谷则受困于缓慢紊乱的尾流。建模能在不拖慢能源转型的情况下减少这类损失。"
+        en: "The behaviour of a wave depends on its wavelength. Long waves diffract around hills and follow the curvature of the Earth, whereas shorter microwaves travel in straighter lines and are reflected by the ionosphere only under particular conditions. Polarisation, the orientation of the wave's electric field, lets broadcasters pack two independent programmes onto one frequency. Diffraction also imposes limits: an obstacle comparable in size to the wavelength makes the signal bend and weaken, creating dead zones in mountain valleys.",
+        cn: "波的行为取决于它的波长。长波会绕过山丘衍射，并顺着地球曲率传播；较短的微波则走得更直，只有在特定条件下才会被电离层反射。极化，也就是波的电场取向，让广播机构能把两套独立节目挤进同一个频率。衍射也会带来限制：当障碍物尺寸与波长相近时，信号便会弯曲减弱，在山谷中形成盲区。"
       },
       {
-        en: "The economics of wind have changed. Better rotors and improved forecasting have lowered costs, so wind now competes with fossil fuels without subsidy in many regions. Public acceptance depends on fair benefit-sharing: nearby communities want local jobs or lower bills. When residents are consulted early, projects succeed; when merely informed afterwards, reluctance hardens into opposition. Wind cannot solve every problem, yet it teaches a lesson: technical potential becomes useful power only when institutions converge on a workable plan.",
-        cn: "风能的经济格局已经改变。更好的叶轮和改进的预测降低了成本，因此许多地区的风能无需补贴就能与化石燃料竞争。公众接受度取决于公平的利益共享：附近社区希望获得本地就业或更低的账单。居民若被及早咨询，项目就能成功；若只是事后被告知，抵触便会演变成反对。风无法解决所有问题，但它给出一个启示：只有当各方机构就可行方案达成共识，技术潜力才会变成实用的电力。"
+        en: "Modern networks exploit these physical facts with remarkable efficiency. Telemetry from distant sensors is multiplexed so that thousands of readings share a single link, while digitised systems convert analogue sound into bits that survive repeated copying. Yet capacity is not infinite: crosstalk between adjacent channels and environmental noise reduce intelligibility, and redundancy must be built in to keep the link credible when conditions deteriorate. Subsequent generations will not repeal the physics; they will simply negotiate it more elegantly.",
+        cn: "现代网络以惊人的效率利用这些物理事实。来自遥远传感器的遥测数据被复用，使成千上万条读数共享一条链路；数字化系统则把模拟声音转换为可以在反复复制中保持不变的比特。然而容量并非无限：相邻信道间的串扰和环境噪声会降低清晰度，因此必须内置冗余，才能在条件恶化时保持链路可靠。后续几代技术不会废止这些物理规律，只会更巧妙地与它们相处。"
       }
     ],
     glossary: [
-      { w: "uneven", pos: "adj.", p: "/ʌnˈiːvn/", cn: "不均匀的；不平整的" },
-      { w: "overlying", pos: "adj.", p: "/ˌəʊvəˈlaɪɪŋ/", cn: "覆盖在上面的；上覆的" },
-      { w: "dense", pos: "adj.", p: "/dens/", cn: "稠密的；密度大的" },
-      { w: "convection", pos: "n.", p: "/kənˈvekʃn/", cn: "对流" },
-      { w: "deflected", pos: "v.", p: "/dɪˈflektɪd/", cn: "使偏转；使转向（过去分词）" },
-      { w: "anemometers", pos: "n.", p: "/ˌænɪˈmɒmɪtəz/", cn: "风速仪（复数）" },
-      { w: "barometric", pos: "adj.", p: "/ˌbærəʊˈmetrɪk/", cn: "气压的；气压计的" },
-      { w: "multiplies", pos: "v.", p: "/ˈmʌltɪplaɪz/", cn: "成倍增加；乘以" },
-      { w: "shear", pos: "n.", p: "/ʃɪə(r)/", cn: "切变；剪切力" },
-      { w: "eddies", pos: "n.", p: "/ˈediz/", cn: "涡流；旋涡（复数）" },
-      { w: "gusts", pos: "n.", p: "/ɡʌsts/", cn: "阵风（复数）" },
-      { w: "rotor", pos: "n.", p: "/ˈrəʊtə(r)/", cn: "转子；叶轮" },
-      { w: "durability", pos: "n.", p: "/ˌdjʊərəˈbɪləti/", cn: "耐用性；持久性" },
-      { w: "calibrate", pos: "v.", p: "/ˈkælɪbreɪt/", cn: "校准；标定" },
-      { w: "laminar", pos: "adj.", p: "/ˈlæmɪnə(r)/", cn: "层流的；层状的" },
-      { w: "masts", pos: "n.", p: "/mɑːsts/", cn: "桅杆；测风塔（复数）" },
-      { w: "altitude", pos: "n.", p: "/ˈæltɪtjuːd/", cn: "高度；海拔" },
-      { w: "offshore", pos: "adj.", p: "/ˌɒfˈʃɔː(r)/", cn: "近海的；离岸的" },
-      { w: "silhouettes", pos: "n.", p: "/ˌsɪluˈets/", cn: "剪影；轮廓（复数）" },
-      { w: "squall", pos: "n.", p: "/skwɔːl/", cn: "飑；突然刮起的狂风" },
-      { w: "transmission", pos: "n.", p: "/trænˈzmɪʃn/", cn: "输电；传输" },
-      { w: "reliability", pos: "n.", p: "/rɪˌlaɪəˈbɪləti/", cn: "可靠性" },
-      { w: "curtailment", pos: "n.", p: "/kəˈteɪlmənt/", cn: "削减；限电" },
-      { w: "windward", pos: "adj.", p: "/ˈwɪndwəd/", cn: "迎风的；上风的" },
-      { w: "leeward", pos: "adj.", p: "/ˈliːwəd/", cn: "背风的；下风的" },
-      { w: "wake", pos: "n.", p: "/weɪk/", cn: "尾流；尾迹" },
-      { w: "modelling", pos: "n.", p: "/ˈmɒdəlɪŋ/", cn: "建模；模拟" },
-      { w: "subsidy", pos: "n.", p: "/ˈsʌbsədi/", cn: "补贴；补助金" },
-      { w: "reluctance", pos: "n.", p: "/rɪˈlʌktəns/", cn: "不情愿；抵触" },
-      { w: "converge", pos: "v.", p: "/kənˈvɜːdʒ/", cn: "汇聚；趋同" }
+      { w: "electromagnetic", pos: "adj.", p: "/ɪˌlektrəʊˈmæɡnətɪk/", cn: "电磁的" },
+      { w: "vacuum", pos: "n.", p: "/ˈvækjuːm/", cn: "真空" },
+      { w: "hertz", pos: "n.", p: "/hɜːts/", cn: "赫兹（频率单位）" },
+      { w: "transmitter", pos: "n.", p: "/trænzˈmɪtə(r)/", cn: "发射机；发射器" },
+      { w: "oscillator", pos: "n.", p: "/ˈɒsɪleɪtə(r)/", cn: "振荡器" },
+      { w: "modulation", pos: "n.", p: "/ˌmɒdjuˈleɪʃn/", cn: "调制；调节" },
+      { w: "amplitude", pos: "n.", p: "/ˈæmplɪtjuːd/", cn: "振幅；幅度" },
+      { w: "phase", pos: "n.", p: "/feɪz/", cn: "相位；阶段" },
+      { w: "receiver", pos: "n.", p: "/rɪˈsiːvə(r)/", cn: "接收机；接收器" },
+      { w: "antenna", pos: "n.", p: "/ænˈtenə/", cn: "天线" },
+      { w: "attenuation", pos: "n.", p: "/əˌtenjuˈeɪʃn/", cn: "衰减；减弱" },
+      { w: "amplifier", pos: "n.", p: "/ˈæmplɪfaɪə(r)/", cn: "放大器" },
+      { w: "waveguide", pos: "n.", p: "/ˈweɪvɡaɪd/", cn: "波导" },
+      { w: "conductor", pos: "n.", p: "/kənˈdʌktə(r)/", cn: "导体" },
+      { w: "repeater", pos: "n.", p: "/rɪˈpiːtə(r)/", cn: "中继器；转发器" },
+      { w: "wavelength", pos: "n.", p: "/ˈweɪvleŋθ/", cn: "波长" },
+      { w: "diffract", pos: "v.", p: "/dɪˈfrækt/", cn: "衍射；绕射" },
+      { w: "curvature", pos: "n.", p: "/ˈkɜːvətʃə(r)/", cn: "曲率；弯曲" },
+      { w: "ionosphere", pos: "n.", p: "/aɪˈɒnəsfɪə(r)/", cn: "电离层" },
+      { w: "polarisation", pos: "n.", p: "/ˌpəʊləraɪˈzeɪʃn/", cn: "极化；偏振" },
+      { w: "obstacle", pos: "n.", p: "/ˈɒbstəkl/", cn: "障碍物；阻碍" },
+      { w: "telemetry", pos: "n.", p: "/təˈlemətri/", cn: "遥测；遥测数据" },
+      { w: "multiplexed", pos: "adj./v.", p: "/ˈmʌltɪplekst/", cn: "复用的；多路传输的" },
+      { w: "digitised", pos: "adj./v.", p: "/ˈdɪdʒɪtaɪzd/", cn: "数字化的" },
+      { w: "analogue", pos: "adj.", p: "/ˈænəlɒɡ/", cn: "模拟的" },
+      { w: "crosstalk", pos: "n.", p: "/ˈkrɒstɔːk/", cn: "串音；串扰" },
+      { w: "intelligibility", pos: "n.", p: "/ɪnˌtelɪdʒɪˈbɪləti/", cn: "可理解度；清晰度" },
+      { w: "redundancy", pos: "n.", p: "/rɪˈdʌndənsi/", cn: "冗余；冗余度" },
+      { w: "credible", pos: "adj.", p: "/ˈkredəbl/", cn: "可信的；可靠的" },
+      { w: "deteriorate", pos: "v.", p: "/dɪˈtɪəriəreɪt/", cn: "恶化；退化" }
     ]
   },
   words: [
-    { w: "aerodynamic", pos: "adj.", p: "/ˌeərəʊdaɪˈnæmɪk/", cn: "空气动力学的；流线型的", ex: "The car's aerodynamic shape reduces fuel consumption at high speed.", exCn: "这辆车的流线型外形降低了高速行驶时的油耗。" },
-    { w: "anemometer", pos: "n.", p: "/ˌænɪˈmɒmɪtə(r)/", cn: "风速仪；风速表", ex: "An anemometer on the roof recorded the strongest gust of the winter.", exCn: "屋顶上的风速仪记录下了今冬最强的一阵风。" },
-    { w: "barometric", pos: "adj.", p: "/ˌbærəʊˈmetrɪk/", cn: "气压的；气压计的", ex: "A sudden barometric change often warns of an approaching storm.", exCn: "气压的突然变化往往预示着暴风雨的来临。" },
-    { w: "breeze", pos: "n.", p: "/briːz/", cn: "微风；和风", ex: "A cool breeze made the long walk along the coast pleasant.", exCn: "一阵凉爽的微风让沿着海岸的长途散步变得惬意。" },
-    { w: "convection", pos: "n.", p: "/kənˈvekʃn/", cn: "对流；对流作用", ex: "Convection currents carry warm air upward from the heated surface.", exCn: "对流气流把受热地表的暖空气带向高处。" },
-    { w: "density", pos: "n.", p: "/ˈdensəti/", cn: "密度；稠密度", ex: "The density of the crowd made it difficult to reach the exit.", exCn: "人群的密集程度使人难以走到出口。" },
-    { w: "eddy", pos: "n.", p: "/ˈedi/", cn: "涡流；旋涡", ex: "A small eddy formed behind the rock and slowed the current.", exCn: "岩石后方形成了一个小涡流，减缓了水流。" },
-    { w: "flicker", pos: "n.", p: "/ˈflɪkə(r)/", cn: "闪烁；摇曳", ex: "The flicker of the lamp reminded us that the power supply was unstable.", exCn: "灯光的闪烁提醒我们电力供应并不稳定。" },
-    { w: "horizontal", pos: "adj.", p: "/ˌhɒrɪˈzɒntl/", cn: "水平的；横的", ex: "Draw a horizontal line across the page before marking the points.", exCn: "在标出各点之前，先在纸上画一条水平线。" },
-    { w: "kinetic", pos: "adj.", p: "/kɪˈnetɪk/", cn: "运动的；动能的", ex: "Kinetic energy from the moving air is converted into electricity.", exCn: "流动空气的动能被转化为电能。" },
-    { w: "laminar", pos: "adj.", p: "/ˈlæmɪnə(r)/", cn: "层流的；层状的", ex: "Laminar flow over the wing allows the aircraft to fly efficiently.", exCn: "机翼上方的层流使飞机能够高效飞行。" },
-    { w: "leeward", pos: "adj.", p: "/ˈliːwəd/", cn: "背风的；下风的", ex: "The leeward side of the island receives far less rain.", exCn: "这座岛的背风侧降雨要少得多。" },
-    { w: "obstruction", pos: "n.", p: "/əbˈstrʌkʃn/", cn: "障碍物；阻碍", ex: "A tall obstruction disrupts the smooth flow of air around a building.", exCn: "高大的障碍物会扰乱建筑周围平稳的气流。" },
-    { w: "offshore", pos: "adj.", p: "/ˌɒfˈʃɔː(r)/", cn: "离岸的；近海的", ex: "Offshore wind farms are harder to maintain than land-based ones.", exCn: "海上风电场比陆上风电场更难维护。" },
-    { w: "oscillation", pos: "n.", p: "/ˌɒsɪˈleɪʃn/", cn: "振荡；摆动", ex: "A rapid oscillation of the needle indicated unstable wind direction.", exCn: "指针的快速摆动表明风向不稳定。" },
-    { w: "propulsion", pos: "n.", p: "/prəˈpʌlʃn/", cn: "推进；推进力", ex: "The study of propulsion explains how wings and sails generate motion.", exCn: "推进原理的研究解释了机翼和帆如何产生运动。" },
-    { w: "rotor", pos: "n.", p: "/ˈrəʊtə(r)/", cn: "转子；叶轮", ex: "A damaged rotor must be replaced before the turbine restarts.", exCn: "损坏的叶轮必须在风机重启前更换。" },
-    { w: "shear", pos: "n.", p: "/ʃɪə(r)/", cn: "剪切力；切变", ex: "Strong shear between two layers of air can create rough conditions.", exCn: "两层空气之间的强烈切变会造成颠簸的飞行条件。" },
-    { w: "squall", pos: "n.", p: "/skwɔːl/", cn: "飑；突然刮起的狂风", ex: "The squall arrived without warning and scattered the boats.", exCn: "狂风毫无征兆地袭来，把船只吹散了。" },
-    { w: "vane", pos: "n.", p: "/veɪn/", cn: "风向标；叶片", ex: "The vane on the tower pointed steadily towards the north.", exCn: "塔上的风向标稳定地指向北方。" },
-    { w: "wake", pos: "n.", p: "/weɪk/", cn: "尾流；尾迹", ex: "Boats slow down in the turbulent wake of a large ship.", exCn: "船只在大型船舶湍急的尾流中会减速。" },
-    { w: "windward", pos: "adj.", p: "/ˈwɪndwəd/", cn: "迎风的；上风的", ex: "The windward slope is exposed to the full force of the gale.", exCn: "迎风坡承受着强风的全部威力。" },
-    { w: "ample", pos: "adj.", p: "/ˈæmpl/", cn: "充足的；宽敞的", ex: "There is ample evidence that early planning saves money.", exCn: "有充分的证据表明，提前规划能节省资金。" },
-    { w: "compel", pos: "v.", p: "/kəmˈpel/", cn: "迫使；强迫", ex: "Rising costs compelled the company to redesign its production line.", exCn: "成本上升迫使公司重新设计生产线。" },
-    { w: "converge", pos: "v.", p: "/kənˈvɜːdʒ/", cn: "汇聚；趋同", ex: "The two paths converge at the top of the hill.", exCn: "两条小路在山顶汇合。" },
-    { w: "depict", pos: "v.", p: "/dɪˈpɪkt/", cn: "描绘；描述", ex: "The report depicts a city struggling with rising temperatures.", exCn: "这份报告描绘了一座挣扎于气温上升中的城市。" },
-    { w: "gradual", pos: "adj.", p: "/ˈɡrædʒuəl/", cn: "逐渐的；渐进的", ex: "A gradual change in policy is easier for communities to accept.", exCn: "政策的渐进变化更容易被社区接受。" },
-    { w: "invoke", pos: "v.", p: "/ɪnˈvəʊk/", cn: "援引；唤起", ex: "The committee invoked earlier agreements to justify its decision.", exCn: "委员会援引早先的协议来为其决定辩护。" },
-    { w: "recede", pos: "v.", p: "/rɪˈsiːd/", cn: "后退；减弱", ex: "As the floodwaters recede, the true cost of the damage becomes clear.", exCn: "随着洪水退去，损失的真正代价变得清晰起来。" },
-    { w: "substantiate", pos: "v.", p: "/səbˈstænʃieɪt/", cn: "证实；证明", ex: "The scientist could not substantiate the claim with reliable data.", exCn: "这位科学家无法用可靠数据证实这一说法。" }
+    { w: "transmitter", pos: "n.", p: "/trænzˈmɪtə(r)/", cn: "发射机；发射器", ex: "The transmitter sends a coded signal to the receiving station.", exCn: "发射机把编码信号送往接收站。" },
+    { w: "receiver", pos: "n.", p: "/rɪˈsiːvə(r)/", cn: "接收机；接收器", ex: "A cheap receiver can still pick up the weather forecast.", exCn: "一台便宜的接收机仍能收到天气预报。" },
+    { w: "antenna", pos: "n.", p: "/ænˈtenə/", cn: "天线", ex: "We adjusted the antenna until the picture became clear.", exCn: "我们调整天线，直到画面变清晰。" },
+    { w: "modulation", pos: "n.", p: "/ˌmɒdjuˈleɪʃn/", cn: "调制；调节", ex: "Modulation allows a single wave to carry a complex message.", exCn: "调制使单一电波能够承载复杂信息。" },
+    { w: "attenuation", pos: "n.", p: "/əˌtenjuˈeɪʃn/", cn: "衰减；减弱", ex: "Heavy rain causes noticeable attenuation over long distances.", exCn: "大雨在远距离上造成明显的信号衰减。" },
+    { w: "propagation", pos: "n.", p: "/ˌprɒpəˈɡeɪʃn/", cn: "传播；扩散", ex: "The propagation of radio waves is affected by the upper atmosphere.", exCn: "无线电波的传播受高层大气影响。" },
+    { w: "ionosphere", pos: "n.", p: "/aɪˈɒnəsfɪə(r)/", cn: "电离层", ex: "The ionosphere reflects some short waves back to Earth.", exCn: "电离层把某些短波反射回地面。" },
+    { w: "oscillator", pos: "n.", p: "/ˈɒsɪleɪtə(r)/", cn: "振荡器", ex: "The oscillator produces a steady wave at a fixed frequency.", exCn: "振荡器以固定频率产生稳定的波。" },
+    { w: "conductor", pos: "n.", p: "/kənˈdʌktə(r)/", cn: "导体", ex: "Copper is an excellent conductor of electricity.", exCn: "铜是极好的导电体。" },
+    { w: "diffraction", pos: "n.", p: "/dɪˈfrækʃn/", cn: "衍射；绕射", ex: "Diffraction allows the signal to bend around a hill.", exCn: "衍射使信号能够绕山丘弯曲传播。" },
+    { w: "polarisation", pos: "n.", p: "/ˌpəʊləraɪˈzeɪʃn/", cn: "极化；偏振", ex: "Polarisation reduces glare reflected from the water's surface.", exCn: "偏振减少了水面反射的眩光。" },
+    { w: "telemetry", pos: "n.", p: "/təˈlemətri/", cn: "遥测；遥测数据", ex: "Telemetry from the probe reached Earth after several minutes.", exCn: "探测器的遥测数据几分钟后抵达地球。" },
+    { w: "multiplex", pos: "v./n.", p: "/ˈmʌltɪpleks/", cn: "复用；多路传输", ex: "Engineers multiplex several channels onto a single cable.", exCn: "工程师把多个信道复用到同一根线缆上。" },
+    { w: "microwave", pos: "n.", p: "/ˈmaɪkrəweɪv/", cn: "微波", ex: "A microwave link needs a clear line of sight.", exCn: "微波链路需要无遮挡的视距。" },
+    { w: "transmission", pos: "n.", p: "/trænzˈmɪʃn/", cn: "传输；播送", ex: "Digital transmission preserves quality over long distances.", exCn: "数字传输能在远距离上保持质量。" },
+    { w: "decode", pos: "v.", p: "/ˌdiːˈkəʊd/", cn: "解码；译码", ex: "The software can decode the message in real time.", exCn: "该软件能实时解码这条信息。" },
+    { w: "wireless", pos: "adj.", p: "/ˈwaɪərləs/", cn: "无线的", ex: "Wireless networks have transformed how students access research.", exCn: "无线网络改变了学生获取研究资料的方式。" },
+    { w: "vacuum", pos: "n.", p: "/ˈvækjuːm/", cn: "真空", ex: "Light travels through a vacuum without losing speed.", exCn: "光穿过真空时不会减速。" },
+    { w: "hertz", pos: "n.", p: "/hɜːts/", cn: "赫兹（频率单位）", ex: "The station broadcasts at ninety-eight megahertz.", exCn: "该电台以九十八兆赫的频率广播。" },
+    { w: "analogue", pos: "adj.", p: "/ˈænəlɒɡ/", cn: "模拟的", ex: "An analogue recording degrades each time it is copied.", exCn: "模拟录音每复制一次就会退化一次。" },
+    { w: "digitise", pos: "v.", p: "/ˈdɪdʒɪtaɪz/", cn: "数字化", ex: "The archive will digitise thousands of old photographs.", exCn: "档案馆将把数千张老照片数字化。" },
+    { w: "intelligibility", pos: "n.", p: "/ɪnˌtelɪdʒɪˈbɪləti/", cn: "可理解度；清晰度", ex: "Background noise reduced the intelligibility of the speaker's voice.", exCn: "背景噪音降低了讲话者声音的清晰度。" },
+    { w: "crosstalk", pos: "n.", p: "/ˈkrɒstɔːk/", cn: "串音；串扰", ex: "Crosstalk from the next channel ruined the recording.", exCn: "相邻信道的串音毁掉了这段录音。" },
+    { w: "redundancy", pos: "n.", p: "/rɪˈdʌndənsi/", cn: "冗余；冗余度", ex: "Built-in redundancy keeps the network working after a failure.", exCn: "内置冗余使网络在故障后仍能运行。" },
+    { w: "credible", pos: "adj.", p: "/ˈkredəbl/", cn: "可信的；可靠的", ex: "The team offered a credible explanation for the error.", exCn: "团队为这一错误给出了可信的解释。" },
+    { w: "deviate", pos: "v.", p: "/ˈdiːvieɪt/", cn: "偏离；背离", ex: "The reading deviated slightly from the expected value.", exCn: "读数与预期值略有偏离。" },
+    { w: "discrete", pos: "adj.", p: "/dɪˈskriːt/", cn: "离散的；分离的", ex: "The data arrive in discrete packets rather than a continuous stream.", exCn: "数据以离散的数据包而非连续流的形式到达。" },
+    { w: "elicit", pos: "v.", p: "/iˈlɪsɪt/", cn: "引出；探出", ex: "The survey elicited responses from nearly all participants.", exCn: "这项调查引出了几乎所有参与者的回应。" },
+    { w: "formulate", pos: "v.", p: "/ˈfɔːmjuleɪt/", cn: "制定；表述", ex: "Researchers formulated a model of signal loss.", exCn: "研究者构建了一个信号损耗模型。" },
+    { w: "subsequent", pos: "adj.", p: "/ˈsʌbsɪkwənt/", cn: "随后的；后来的", ex: "Subsequent tests confirmed the earlier prediction.", exCn: "随后的测试证实了早先的预测。" }
   ],
   vocabArticle: {
-    title: "A Term at the Wind Station（风力站的一学期）",
-    titleCn: "风力站的一学期",
+    title: "A Week in the Radio Lab（无线电实验室的一周）",
+    titleCn: "无线电实验室的一周",
     paras: [
       {
-        en: "On the field course we begin with the air itself. Unequal heating sets up convection, and density falls as a parcel of air warms and rises. A light breeze may hide considerable kinetic energy, so we measure it with a vane and an anemometer, then plot the horizontal pattern on a map. A barometric chart helps us anticipate a squall before dark clouds appear. Each oscillation of the needle produces a flicker on the screen, and we depict every shift in a logbook, because a gradual swing can recede from memory within hours.",
-        cn: "在野外实习中，我们从空气本身开始。受热不均形成对流，一团空气变暖上升时密度下降。一阵微风可能蕴藏着可观的动能，于是我们用风向标和风速仪测量它，再把水平分布画在地图上。气压图帮助我们在乌云出现前预知狂风。指针的每一次摆动都会在屏幕上产生闪烁，我们把每次变化都记录在日志里，因为渐进的转变几小时后就可能从记忆中消退。"
+        en: "Our laboratory begins with a modest transmitter: an oscillator whose steady frequency, measured in hertz, is shaped by a simple modulation to carry a message. Nothing visible leaves the antenna, yet the wireless propagation of that signal can be traced by a receiver that will decode it several rooms away. We record every reading on a chart and ask why the same apparatus behaves so differently in rain.",
+        cn: "我们的实验室从一台不起眼的发射机开始：一个振荡器产生稳定频率，以赫兹计量，再由简单的调制塑造成可承载信息的波。天线看不出任何东西离开，但那信号的无线传播可以被几间房外的接收机追踪并解码。我们把每次读数记在图表上，追问同一套装置为何在雨天表现迥异。"
       },
       {
-        en: "At the turbine site, engineers test how air behaves around a rotor. Laminar flow over a blade generates lift, while turbulent air creates shear along the surface and a small eddy in its wake. An aerodynamic casing reduces drag, and a tail vane keeps the machine facing the wind. Any obstruction behind the mast disturbs the flow again. The same principles of propulsion explain why a curved surface can pull a craft forward even when the wind blows from the side.",
-        cn: "在风机场址，工程师测试空气在叶轮周围的行为。叶片上方的层流产生升力，而湍流则在表面形成剪切，并在尾流中留下一个小涡流。符合空气动力学的外壳减少了阻力，尾部的风向标让机器始终迎风。桅杆后的任何障碍物都会再次扰乱气流。同样的推进原理也解释了为什么曲面能在风从侧面吹来时依然拉着载具前进。"
+        en: "A wave needs no conductor and crosses a vacuum easily, but a microwave link still loses power through attenuation. High in the atmosphere the ionosphere bends some frequencies back towards Earth, while diffraction around a ridge and the choice of polarisation determine what a distant station actually hears. To keep transmission reliable, engineers multiplex several telemetry streams and record how each one fades.",
+        cn: "波不需要导体，能轻易穿过真空，但微波链路仍会因衰减而损失功率。在高空，电离层把某些频率弯折回地面，而绕过山脊的衍射和极化的选择，决定了远处站点实际能收到什么。为使传输可靠，工程师把多条遥测流复用，并记录每一条如何减弱。"
       },
       {
-        en: "Our second site is offshore, where the wind is stronger and the horizon clear. A windward ridge funnels the flow towards the machines, while a leeward valley sits in disturbed air and produces less power. There is ample space for maintenance boats, but waves make every visit costly. We compare the readings from both sites, since a beautiful map cannot substantiate a prediction on its own; only long records can.",
-        cn: "我们的第二个场址在海上，那里风更强、视野开阔。迎风的山脊把气流引向机器，背风的山谷则处在受扰动的空气中，发电较少。那里有充足的空间供维修船停靠，但海浪让每次到访都代价高昂。我们比较两个场址的读数，因为一张漂亮的地图本身无法证实预测，只有长期记录才可以。"
+        en: "The older analogue recorder sounds warm but copies badly; once we digitise the signal, every repeated copy stays identical. Even then, crosstalk from a neighbouring cable and readings that deviate from the expected frequency damage intelligibility, so a credible system adds redundancy: discrete checks that let software spot an error without asking the speaker to repeat a word.",
+        cn: "老式模拟录音听起来温暖，却经不起复制；一旦我们把信号数字化，每次重复复制都完全一致。即便如此，相邻线缆的串音和偏离预期频率的读数仍会损害清晰度，因此可信的系统会加入冗余：用一项项彼此分离的检查让软件自行发现错误，而不必请说话者重复一个词。"
       },
       {
-        en: "In the final seminar we consider the rules around the project. Investors can invoke environmental targets to compel faster approval, yet local residents ask for evidence before they accept a plan. Representatives of the council, the operator and the village converge on one demand: the data must be public. When arguments are supported rather than asserted, disagreement need not recede into silence; it can become a workable compromise.",
-        cn: "在最后的研讨课上，我们讨论项目相关的规则。投资者可以援引环保目标来迫使审批加快，但当地居民在接受方案前要求看到证据。议会、运营方和村庄的代表汇聚在同一个要求上：数据必须公开。当论点有据可依而非只是断言时，分歧不必退回沉默，而可以成为可行的妥协。"
+        en: "Field tests elicit a surprising result: the cheapest antenna often outperforms the elaborate one. We formulate a rule from the data and test it again in subsequent weeks, comparing attenuation, polarisation and receiver sensitivity under identical conditions. The lesson is plain: technology changes quickly, but every wireless transmission still obeys the same quiet physics.",
+        cn: "实地测试引出了一个令人意外的结果：最便宜的天线常常胜过精心制作的那根。我们根据数据表述出一条规则，并在随后几周反复检验，在相同条件下比较衰减、极化和接收机灵敏度。道理很朴素：技术更迭迅速，但每一次无线传输依然服从同样沉默的物理规律。"
       }
     ]
   },
   grammar: [
     {
-      q: "It is astonishing that such a violent squall ___ within a single hour, leaving the coast calm by dawn.",
+      q: "Never before ___ such a clear demonstration of how radio waves can circle the globe.",
       options: [
-        "should recede",
-        "receded",
-        "would recede",
-        "had receded"
+        "we had seen",
+        "had we seen",
+        "we saw",
+        "did we see"
       ],
-      answer: 0,
-      explain: "考点：情态动词 should 用于「It is + 表示惊讶、意外、遗憾的形容词 + that 从句」，表示「竟然」，后接动词原形，并不表示义务或建议。本句意为「令人惊讶的是，这样一场狂风竟在一小时内退去，黎明前海岸已归于平静」，故选 A。这类 should 表达说话人的情绪评价，常见于 astonishing、strange、surprising、incredible、regrettable 等形容词之后，是雅思阅读与写作中较正式的句型。B（receded）是陈述语气，只客观陈述事实，无法体现该句型要求的「出乎意料」色彩；C（would recede）表示过去将来或假设，与句末已经发生的结果矛盾；D（had receded）为过去完成时，强调先于某个过去时间点，语义和时态都不合适。注意与另一考点区分：It is essential that ... (should) be done 中的 should 属于表「必要」的虚拟语气，而本句的 should 是情态动词表惊讶，两者含义不同。"
+      answer: 1,
+      explain: "考点：否定副词置于句首引起的部分倒装，以及与 never before 搭配的过去完成时。当 never、seldom、rarely、little、nowhere 等含有否定意义的副词或短语放在句首时，主句必须用部分倒装，即把助动词、情态动词或 be 动词提到主语之前，实义动词仍留在主语后。本句 never before 表示「此前从未」，强调在过去某个时间点之前都没有过，因此用过去完成时 had done，倒装后为 had we seen，选 B。正常语序是 We had never before seen such a clear demonstration...。A（we had seen）时态正确但没有倒装，句首为否定副词时不成立；C（we saw）既未倒装，一般现在过去时也表达不出「在此之前从未」的完成含义；D（did we see）虽然倒装了，但一般过去时只描述过去某一次经历，无法与 never before 所要求的「截至当时为止」的时间范围相配。归纳：句首否定词 + 助动词 + 主语 + 动词原形，是雅思阅读中常见的强调性语序，识别标志就是句首的 never / seldom / rarely / not only 等词。"
     },
     {
-      q: "The new transmission line ___ completed before the winter storms, according to the revised schedule.",
+      q: "___ the ionosphere will reflect the signal tonight remains uncertain, even though the forecast looks favourable.",
       options: [
-        "is to be",
-        "is about to be",
-        "was being",
-        "has been"
+        "If",
+        "Whether",
+        "That",
+        "What"
       ],
-      answer: 0,
-      explain: "考点：be to + 动词原形表示按计划、安排将要发生的事情，常见于正式语体，尤其出现在工程项目、政策安排等语境中。本句主语 the new transmission line 与动词 complete 之间是被动关系，因此用被动形式 is to be completed，意为「根据修订后的计划，这条新输电线路定于冬季风暴到来前完工」，故选 A。B（is about to be）表示「马上就要」，强调迫在眉睫，一般不与 before the winter storms 这样较远的时间状语以及 according to the revised schedule 这种计划性表达连用；C（was being completed）是过去进行时的被动，描述过去某时正在被完成，与句未来的时间安排冲突；D（has been completed）为现在完成时的被动，表示已经完工，与「修订后的计划」和将来时间状语都矛盾。补充：be to do 还可表示职责或命令，如 You are to report at once；其被动式 be to be done 在雅思阅读中描述预定竣工、计划实施时十分常见。"
+      answer: 1,
+      explain: "考点：whether 引导主语从句，以及 if 与 whether 的用法分工。本句空格处需要一个词引导主语从句，并在语义上表达「是否」——整句意为「电离层今晚是否会反射这个信号仍不确定」。当主语从句位于句首时，表示「是否」只能用 whether，不能用 if，因为 if 引导名词性从句通常只用于动词或介词之后的宾语从句，因此选 B。A（If）虽然也能译作「是否」，但不能置于句首引导主语从句，这是雅思语法的高频陷阱；C（That）引导主语从句时表达的是一个确定的陈述事实，如 That the ionosphere reflects the signal is known，与句末 remains uncertain「仍不确定」直接矛盾；D（What）引导名词性从句时必须在从句中充当主语、宾语或表语，而本句从句 the ionosphere will reflect the signal 主谓宾齐全、不缺成分，故不能用。补充辨析：whether 后可以紧跟 or not（whether or not the signal returns），if 一般不可；介词之后也只能用 whether（It depends on whether the layer is stable）。掌握这三条边界——句首、or not、介词后——基本就能判断该用 whether 还是 if。"
     }
   ]
 };

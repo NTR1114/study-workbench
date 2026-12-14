@@ -605,5 +605,17 @@ window.ENGLISH_HISTORY = [
     topic: "Wind, Wind Power and the Science of Moving Air（风、风力发电与空气流动的科学）",
     articleTitle: "The Invisible Engine: Wind and the Science of Moving Air",
     words: ["aerodynamic","anemometer","barometric","breeze","convection","density","eddy","flicker","horizontal","kinetic","laminar","leeward","obstruction","offshore","oscillation","propulsion","rotor","shear","squall","vane","wake","windward","ample","compel","converge","depict","gradual","invoke","recede","substantiate"]
+  },
+  {
+    date: "2026-12-13",
+    topic: "Coral Reefs, Symbiosis and the Science of the Ocean's Rainforests（珊瑚礁、共生关系与海洋雨林的科学）",
+    articleTitle: "Living Stone: How Coral Reefs Build and Protect Themselves",
+    words: ["atoll","polyp","calcification","aragonite","zooxanthellae","bleaching","bicarbonate","accretion","turbidity","benthic","pelagic","detritus","grazer","parrotfish","fringing","carbonate","algal","irradiance","photic","zonation","conducive","corroborate","deficient","elaborate","immense","myriad","portray","prolific","sequential","synergy"]
+  },
+  {
+    date: "2026-12-14",
+    topic: "Electromagnetic Waves, Radio and the Invisible Infrastructure of Communication（电磁波、无线电与通信的隐形基础设施）",
+    articleTitle: "The Invisible Spectrum: How Electromagnetic Waves Connect the World",
+    words: ["transmitter","receiver","antenna","modulation","attenuation","propagation","ionosphere","oscillator","conductor","diffraction","polarisation","telemetry","multiplex","microwave","transmission","decode","wireless","vacuum","hertz","analogue","digitise","intelligibility","crosstalk","redundancy","credible","deviate","discrete","elicit","formulate","subsequent"]
   }
 ];
