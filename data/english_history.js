@@ -617,5 +617,17 @@ window.ENGLISH_HISTORY = [
     topic: "Electromagnetic Waves, Radio and the Invisible Infrastructure of Communication（电磁波、无线电与通信的隐形基础设施）",
     articleTitle: "The Invisible Spectrum: How Electromagnetic Waves Connect the World",
     words: ["transmitter","receiver","antenna","modulation","attenuation","propagation","ionosphere","oscillator","conductor","diffraction","polarisation","telemetry","multiplex","microwave","transmission","decode","wireless","vacuum","hertz","analogue","digitise","intelligibility","crosstalk","redundancy","credible","deviate","discrete","elicit","formulate","subsequent"]
+  },
+  {
+    date: "2026-12-15",
+    topic: "The Digestive System, Gut Microbiome and the Science of Processing Food（消化系统、肠道菌群与食物加工的科学）",
+    articleTitle: "The Hidden Journey of a Meal: Digestion and Our Microbial Partners",
+    words: ["oesophagus","stomach","intestine","duodenum","jejunum","ileum","colon","rectum","pancreas","liver","gallbladder","bile","gastric","mucosa","villus","microbiome","microbiota","probiotic","prebiotic","fermentation","peristalsis","absorption","bowel","faeces","defecation","constipation","diarrhoea","ulcer","reflux","metabolism"]
+  },
+  {
+    date: "2026-12-16",
+    topic: "Magnetism, Magnetic Fields and the Science of Invisible Forces（磁性、磁场与看不见的力的科学）",
+    articleTitle: "The Invisible Force: How Magnetism Shapes Our World",
+    words: ["magnet","magnetism","magnetic","magnetite","lodestone","electromagnet","ferromagnetic","paramagnetic","diamagnetic","ferrite","neodymium","solenoid","coil","pole","dipole","repulsion","hysteresis","susceptibility","domain","remanence","coercivity","gyroscope","levitation","magnetosphere","aurora","geomagnetic","magnetometer","tesla","magnetize","flux"]
   }
 ];

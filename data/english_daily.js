@@ -1,137 +1,137 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-12-14",
-  topic: "Electromagnetic Waves, Radio and the Invisible Infrastructure of Communication（电磁波、无线电与通信的隐形基础设施）",
+  date: "2026-12-16",
+  topic: "Magnetism, Magnetic Fields and the Science of Invisible Forces（磁性、磁场与看不见的力的科学）",
   article: {
-    title: "The Invisible Spectrum: How Electromagnetic Waves Connect the World",
-    titleCn: "看不见的频谱：电磁波如何连接世界",
+    title: "The Invisible Force: How Magnetism Shapes Our World",
+    titleCn: "看不见的力：磁性如何塑造我们的世界",
     paras: [
       {
-        en: "Invisible signals pass through the walls of almost every room, carrying music, weather reports and emergency messages that nobody switched on deliberately. They travel as electromagnetic waves: coupled disturbances of electric and magnetic fields that require no material medium and cross a vacuum at the speed of light. Unlike sound, which fades with distance and cannot cross empty space, these waves can circle the globe. Their frequency, measured in hertz, governs how much information a single channel can carry.",
-        cn: "看不见的信号穿过几乎每个房间的墙壁，传送着没人有意打开的音乐、天气预报和紧急信息。它们以电磁波的形式传播：电场与磁场相互耦合的扰动不需要任何物质介质，能以光速穿过真空。与声音不同——声音会随距离衰减且无法穿越空无一物的空间——这些波可以环绕地球。它们的频率以赫兹计量，决定单个信道能承载多少信息。"
+        en: "Sailors knew that a black stone called lodestone pulled iron towards it. That stone was magnetite, and we now name its behaviour magnetism. Every magnet has a north pole and a south pole. Bring one pole near its twin and repulsion pushes them apart; bring opposites close and they cling. A compass needle acts as a dipole, turning until it aligns with the planet's vast magnetic field. Such forces seemed magical, yet today a magnet's strength is measured in tesla.",
+        cn: "水手们早就知道，一种被称为天然磁石的黑色石头能把铁吸过来。那种石头就是磁铁矿，我们如今把它的这种特性称为磁性。每块磁铁都有北极和南极。把一极靠近相同的另一极，斥力就会把它们推开；把异极靠近，它们就会吸在一起。指南针的指针就像一个偶极子，会一直转动，直到与地球庞大的磁场对齐。这样的力过去看似神奇，如今磁铁的强度却可以用特斯拉精确计量。"
       },
       {
-        en: "To send a message, a transmitter drives an oscillator at a chosen frequency, and modulation imprints information by varying the wave's amplitude or phase. A receiver captures the faint current induced in an antenna, filters out competing signals and then decodes the pattern back into speech or data. Between the two lies a chain of amplifiers, waveguides and conductors, each introducing a small attenuation. Engineers compensate with repeaters and error-correcting codes, because even a tiny loss can corrupt a conversation.",
-        cn: "要发送信息，发射机以选定频率驱动振荡器，调制则通过改变波的振幅或相位把信息烙印其上。接收机捕捉天线中感应出的微弱电流，滤除相互竞争的信号，再把图样解码回语音或数据。两者之间是一连串放大器、波导和导体，每一环都会带来少量衰减。工程师用中继器和纠错码加以补偿，因为哪怕极其微小的损耗也可能毁掉一段通话。"
+        en: "Materials respond differently to a field. Ferromagnetic metals contain regions, each domain acting like a miniature magnet whose alignment survives removal of the field; this leftover pull is remanence. Paramagnetic substances enter a field weakly, whereas diamagnetic ones are pushed away. How readily a material responds is its susceptibility. Some alloys resist losing that pull, a quality called coercivity, while the lag between cause and effect is hysteresis. Engineers pick ferrite for cheap cores and neodymium for permanent magnets.",
+        cn: "不同材料对磁场的反应各不相同。铁磁性金属内部包含一些区域，每个磁畴都像一块微型磁铁，其排列方向在磁场撤去后仍能保持；这种残留的吸力就是剩磁。顺磁性物质会微弱地进入磁场，而抗磁性物质则被推离磁场。材料响应的难易程度就是它的磁化率。有些合金不易失去这种吸力，这一特性称为矫顽力，而原因与效果之间的滞后被称为磁滞。工程师选用铁氧体做廉价磁芯，选用钕来制造永磁体。"
       },
       {
-        en: "The behaviour of a wave depends on its wavelength. Long waves diffract around hills and follow the curvature of the Earth, whereas shorter microwaves travel in straighter lines and are reflected by the ionosphere only under particular conditions. Polarisation, the orientation of the wave's electric field, lets broadcasters pack two independent programmes onto one frequency. Diffraction also imposes limits: an obstacle comparable in size to the wavelength makes the signal bend and weaken, creating dead zones in mountain valleys.",
-        cn: "波的行为取决于它的波长。长波会绕过山丘衍射，并顺着地球曲率传播；较短的微波则走得更直，只有在特定条件下才会被电离层反射。极化，也就是波的电场取向，让广播机构能把两套独立节目挤进同一个频率。衍射也会带来限制：当障碍物尺寸与波长相近时，信号便会弯曲减弱，在山谷中形成盲区。"
+        en: "When current flows through a coil, a field appears; winding that coil into a solenoid concentrates the field inside. Such an electromagnet can be switched off as easily as on, which is why it drives motors. To magnetize a steel bar, place it inside a solenoid. Other devices exploit the same effect: a magnetometer detects changes in field strength, while a gyroscope uses a spinning rotor to keep its orientation. Magnetic levitation lets trains glide above the rails without friction.",
+        cn: "当电流流过线圈时，周围便出现磁场；把线圈绕成螺线管，磁场就会集中在其内部。这样的电磁铁可以像开启一样容易地关闭，这正是它驱动电动机的原因。要使钢条磁化，只需把它放进螺线管里。其他装置也利用同一效应：磁力计探测磁场强度的变化，而陀螺仪则依靠高速旋转的转子保持方向。磁悬浮让列车无需摩擦就能在轨道上方滑行。"
       },
       {
-        en: "Modern networks exploit these physical facts with remarkable efficiency. Telemetry from distant sensors is multiplexed so that thousands of readings share a single link, while digitised systems convert analogue sound into bits that survive repeated copying. Yet capacity is not infinite: crosstalk between adjacent channels and environmental noise reduce intelligibility, and redundancy must be built in to keep the link credible when conditions deteriorate. Subsequent generations will not repeal the physics; they will simply negotiate it more elegantly.",
-        cn: "现代网络以惊人的效率利用这些物理事实。来自遥远传感器的遥测数据被复用，使成千上万条读数共享一条链路；数字化系统则把模拟声音转换为可以在反复复制中保持不变的比特。然而容量并非无限：相邻信道间的串扰和环境噪声会降低清晰度，因此必须内置冗余，才能在条件恶化时保持链路可靠。后续几代技术不会废止这些物理规律，只会更巧妙地与它们相处。"
+        en: "The Earth behaves like a magnet. Its molten core generates a geomagnetic field that stretches into space, forming the magnetosphere, a shield that deflects charged particles from the Sun. Where field lines converge near the poles, those particles strike the atmosphere and kindle the aurora, curtains of green and violet light. This flux is not constant: it shifts over centuries, so navigators must update their charts. From a refrigerator magnet to the planet's invisible armour, that force shapes our world.",
+        cn: "地球本身就像一块磁铁。它熔融的地核产生地磁场，延伸到太空形成磁层，这层屏障使来自太阳的带电粒子偏转。在磁感线于两极附近汇聚的地方，这些粒子撞击大气层，点燃极光——绿色与紫色的光幕。这种磁通量并非恒定不变：它会在数百年间发生偏移，因此航海者必须更新他们的海图。从冰箱贴到这颗星球看不见的铠甲，同一种力量塑造着我们的世界。"
       }
     ],
     glossary: [
-      { w: "electromagnetic", pos: "adj.", p: "/ɪˌlektrəʊˈmæɡnətɪk/", cn: "电磁的" },
-      { w: "vacuum", pos: "n.", p: "/ˈvækjuːm/", cn: "真空" },
-      { w: "hertz", pos: "n.", p: "/hɜːts/", cn: "赫兹（频率单位）" },
-      { w: "transmitter", pos: "n.", p: "/trænzˈmɪtə(r)/", cn: "发射机；发射器" },
-      { w: "oscillator", pos: "n.", p: "/ˈɒsɪleɪtə(r)/", cn: "振荡器" },
-      { w: "modulation", pos: "n.", p: "/ˌmɒdjuˈleɪʃn/", cn: "调制；调节" },
-      { w: "amplitude", pos: "n.", p: "/ˈæmplɪtjuːd/", cn: "振幅；幅度" },
-      { w: "phase", pos: "n.", p: "/feɪz/", cn: "相位；阶段" },
-      { w: "receiver", pos: "n.", p: "/rɪˈsiːvə(r)/", cn: "接收机；接收器" },
-      { w: "antenna", pos: "n.", p: "/ænˈtenə/", cn: "天线" },
-      { w: "attenuation", pos: "n.", p: "/əˌtenjuˈeɪʃn/", cn: "衰减；减弱" },
-      { w: "amplifier", pos: "n.", p: "/ˈæmplɪfaɪə(r)/", cn: "放大器" },
-      { w: "waveguide", pos: "n.", p: "/ˈweɪvɡaɪd/", cn: "波导" },
-      { w: "conductor", pos: "n.", p: "/kənˈdʌktə(r)/", cn: "导体" },
-      { w: "repeater", pos: "n.", p: "/rɪˈpiːtə(r)/", cn: "中继器；转发器" },
-      { w: "wavelength", pos: "n.", p: "/ˈweɪvleŋθ/", cn: "波长" },
-      { w: "diffract", pos: "v.", p: "/dɪˈfrækt/", cn: "衍射；绕射" },
-      { w: "curvature", pos: "n.", p: "/ˈkɜːvətʃə(r)/", cn: "曲率；弯曲" },
-      { w: "ionosphere", pos: "n.", p: "/aɪˈɒnəsfɪə(r)/", cn: "电离层" },
-      { w: "polarisation", pos: "n.", p: "/ˌpəʊləraɪˈzeɪʃn/", cn: "极化；偏振" },
-      { w: "obstacle", pos: "n.", p: "/ˈɒbstəkl/", cn: "障碍物；阻碍" },
-      { w: "telemetry", pos: "n.", p: "/təˈlemətri/", cn: "遥测；遥测数据" },
-      { w: "multiplexed", pos: "adj./v.", p: "/ˈmʌltɪplekst/", cn: "复用的；多路传输的" },
-      { w: "digitised", pos: "adj./v.", p: "/ˈdɪdʒɪtaɪzd/", cn: "数字化的" },
-      { w: "analogue", pos: "adj.", p: "/ˈænəlɒɡ/", cn: "模拟的" },
-      { w: "crosstalk", pos: "n.", p: "/ˈkrɒstɔːk/", cn: "串音；串扰" },
-      { w: "intelligibility", pos: "n.", p: "/ɪnˌtelɪdʒɪˈbɪləti/", cn: "可理解度；清晰度" },
-      { w: "redundancy", pos: "n.", p: "/rɪˈdʌndənsi/", cn: "冗余；冗余度" },
-      { w: "credible", pos: "adj.", p: "/ˈkredəbl/", cn: "可信的；可靠的" },
-      { w: "deteriorate", pos: "v.", p: "/dɪˈtɪəriəreɪt/", cn: "恶化；退化" }
+      { w: "lodestone", pos: "n.", p: "/ˈləʊdstəʊn/", cn: "天然磁石；磁石" },
+      { w: "magnetite", pos: "n.", p: "/ˈmæɡnətaɪt/", cn: "磁铁矿" },
+      { w: "magnetism", pos: "n.", p: "/ˈmæɡnətɪzəm/", cn: "磁性；磁力" },
+      { w: "magnet", pos: "n.", p: "/ˈmæɡnət/", cn: "磁铁；磁体" },
+      { w: "pole", pos: "n.", p: "/pəʊl/", cn: "磁极；极" },
+      { w: "repulsion", pos: "n.", p: "/rɪˈpʌlʃn/", cn: "排斥；斥力" },
+      { w: "dipole", pos: "n.", p: "/ˈdaɪpəʊl/", cn: "偶极子；双极" },
+      { w: "magnetic", pos: "adj.", p: "/mæɡˈnetɪk/", cn: "磁性的；有磁力的" },
+      { w: "tesla", pos: "n.", p: "/ˈteslə/", cn: "特斯拉（磁通密度单位）" },
+      { w: "ferromagnetic", pos: "adj.", p: "/ˌferrəʊmæɡˈnetɪk/", cn: "铁磁性的" },
+      { w: "domain", pos: "n.", p: "/dəˈmeɪn/", cn: "磁畴；领域" },
+      { w: "remanence", pos: "n.", p: "/ˈremənəns/", cn: "剩磁；残余磁性" },
+      { w: "paramagnetic", pos: "adj.", p: "/ˌpærəmæɡˈnetɪk/", cn: "顺磁性的" },
+      { w: "diamagnetic", pos: "adj.", p: "/ˌdaɪəmæɡˈnetɪk/", cn: "抗磁性的；反磁性的" },
+      { w: "susceptibility", pos: "n.", p: "/səˌseptəˈbɪləti/", cn: "磁化率；敏感性" },
+      { w: "coercivity", pos: "n.", p: "/ˌkəʊɜːˈsɪvəti/", cn: "矫顽力" },
+      { w: "hysteresis", pos: "n.", p: "/ˌhɪstəˈriːsɪs/", cn: "磁滞；滞后现象" },
+      { w: "ferrite", pos: "n.", p: "/ˈferaɪt/", cn: "铁氧体；铁素体" },
+      { w: "neodymium", pos: "n.", p: "/ˌniːəʊˈdɪmiəm/", cn: "钕" },
+      { w: "coil", pos: "n.", p: "/kɔɪl/", cn: "线圈；卷" },
+      { w: "solenoid", pos: "n.", p: "/ˈsəʊlənɔɪd/", cn: "螺线管；电磁线圈" },
+      { w: "electromagnet", pos: "n.", p: "/ɪˈlektrəʊmæɡnət/", cn: "电磁铁" },
+      { w: "magnetize", pos: "v.", p: "/ˈmæɡnətaɪz/", cn: "使磁化；使有磁性" },
+      { w: "magnetometer", pos: "n.", p: "/ˌmæɡnəˈtɒmɪtə(r)/", cn: "磁力计；磁强计" },
+      { w: "gyroscope", pos: "n.", p: "/ˈdʒaɪrəskəʊp/", cn: "陀螺仪；回转仪" },
+      { w: "levitation", pos: "n.", p: "/ˌlevɪˈteɪʃn/", cn: "悬浮；漂浮" },
+      { w: "geomagnetic", pos: "adj.", p: "/ˌdʒiːəʊmæɡˈnetɪk/", cn: "地磁的" },
+      { w: "magnetosphere", pos: "n.", p: "/ˈmæɡnətəʊsfɪə(r)/", cn: "磁层" },
+      { w: "aurora", pos: "n.", p: "/ɔːˈrɔːrə/", cn: "极光" },
+      { w: "flux", pos: "n.", p: "/flʌks/", cn: "通量；磁通" }
     ]
   },
   words: [
-    { w: "transmitter", pos: "n.", p: "/trænzˈmɪtə(r)/", cn: "发射机；发射器", ex: "The transmitter sends a coded signal to the receiving station.", exCn: "发射机把编码信号送往接收站。" },
-    { w: "receiver", pos: "n.", p: "/rɪˈsiːvə(r)/", cn: "接收机；接收器", ex: "A cheap receiver can still pick up the weather forecast.", exCn: "一台便宜的接收机仍能收到天气预报。" },
-    { w: "antenna", pos: "n.", p: "/ænˈtenə/", cn: "天线", ex: "We adjusted the antenna until the picture became clear.", exCn: "我们调整天线，直到画面变清晰。" },
-    { w: "modulation", pos: "n.", p: "/ˌmɒdjuˈleɪʃn/", cn: "调制；调节", ex: "Modulation allows a single wave to carry a complex message.", exCn: "调制使单一电波能够承载复杂信息。" },
-    { w: "attenuation", pos: "n.", p: "/əˌtenjuˈeɪʃn/", cn: "衰减；减弱", ex: "Heavy rain causes noticeable attenuation over long distances.", exCn: "大雨在远距离上造成明显的信号衰减。" },
-    { w: "propagation", pos: "n.", p: "/ˌprɒpəˈɡeɪʃn/", cn: "传播；扩散", ex: "The propagation of radio waves is affected by the upper atmosphere.", exCn: "无线电波的传播受高层大气影响。" },
-    { w: "ionosphere", pos: "n.", p: "/aɪˈɒnəsfɪə(r)/", cn: "电离层", ex: "The ionosphere reflects some short waves back to Earth.", exCn: "电离层把某些短波反射回地面。" },
-    { w: "oscillator", pos: "n.", p: "/ˈɒsɪleɪtə(r)/", cn: "振荡器", ex: "The oscillator produces a steady wave at a fixed frequency.", exCn: "振荡器以固定频率产生稳定的波。" },
-    { w: "conductor", pos: "n.", p: "/kənˈdʌktə(r)/", cn: "导体", ex: "Copper is an excellent conductor of electricity.", exCn: "铜是极好的导电体。" },
-    { w: "diffraction", pos: "n.", p: "/dɪˈfrækʃn/", cn: "衍射；绕射", ex: "Diffraction allows the signal to bend around a hill.", exCn: "衍射使信号能够绕山丘弯曲传播。" },
-    { w: "polarisation", pos: "n.", p: "/ˌpəʊləraɪˈzeɪʃn/", cn: "极化；偏振", ex: "Polarisation reduces glare reflected from the water's surface.", exCn: "偏振减少了水面反射的眩光。" },
-    { w: "telemetry", pos: "n.", p: "/təˈlemətri/", cn: "遥测；遥测数据", ex: "Telemetry from the probe reached Earth after several minutes.", exCn: "探测器的遥测数据几分钟后抵达地球。" },
-    { w: "multiplex", pos: "v./n.", p: "/ˈmʌltɪpleks/", cn: "复用；多路传输", ex: "Engineers multiplex several channels onto a single cable.", exCn: "工程师把多个信道复用到同一根线缆上。" },
-    { w: "microwave", pos: "n.", p: "/ˈmaɪkrəweɪv/", cn: "微波", ex: "A microwave link needs a clear line of sight.", exCn: "微波链路需要无遮挡的视距。" },
-    { w: "transmission", pos: "n.", p: "/trænzˈmɪʃn/", cn: "传输；播送", ex: "Digital transmission preserves quality over long distances.", exCn: "数字传输能在远距离上保持质量。" },
-    { w: "decode", pos: "v.", p: "/ˌdiːˈkəʊd/", cn: "解码；译码", ex: "The software can decode the message in real time.", exCn: "该软件能实时解码这条信息。" },
-    { w: "wireless", pos: "adj.", p: "/ˈwaɪərləs/", cn: "无线的", ex: "Wireless networks have transformed how students access research.", exCn: "无线网络改变了学生获取研究资料的方式。" },
-    { w: "vacuum", pos: "n.", p: "/ˈvækjuːm/", cn: "真空", ex: "Light travels through a vacuum without losing speed.", exCn: "光穿过真空时不会减速。" },
-    { w: "hertz", pos: "n.", p: "/hɜːts/", cn: "赫兹（频率单位）", ex: "The station broadcasts at ninety-eight megahertz.", exCn: "该电台以九十八兆赫的频率广播。" },
-    { w: "analogue", pos: "adj.", p: "/ˈænəlɒɡ/", cn: "模拟的", ex: "An analogue recording degrades each time it is copied.", exCn: "模拟录音每复制一次就会退化一次。" },
-    { w: "digitise", pos: "v.", p: "/ˈdɪdʒɪtaɪz/", cn: "数字化", ex: "The archive will digitise thousands of old photographs.", exCn: "档案馆将把数千张老照片数字化。" },
-    { w: "intelligibility", pos: "n.", p: "/ɪnˌtelɪdʒɪˈbɪləti/", cn: "可理解度；清晰度", ex: "Background noise reduced the intelligibility of the speaker's voice.", exCn: "背景噪音降低了讲话者声音的清晰度。" },
-    { w: "crosstalk", pos: "n.", p: "/ˈkrɒstɔːk/", cn: "串音；串扰", ex: "Crosstalk from the next channel ruined the recording.", exCn: "相邻信道的串音毁掉了这段录音。" },
-    { w: "redundancy", pos: "n.", p: "/rɪˈdʌndənsi/", cn: "冗余；冗余度", ex: "Built-in redundancy keeps the network working after a failure.", exCn: "内置冗余使网络在故障后仍能运行。" },
-    { w: "credible", pos: "adj.", p: "/ˈkredəbl/", cn: "可信的；可靠的", ex: "The team offered a credible explanation for the error.", exCn: "团队为这一错误给出了可信的解释。" },
-    { w: "deviate", pos: "v.", p: "/ˈdiːvieɪt/", cn: "偏离；背离", ex: "The reading deviated slightly from the expected value.", exCn: "读数与预期值略有偏离。" },
-    { w: "discrete", pos: "adj.", p: "/dɪˈskriːt/", cn: "离散的；分离的", ex: "The data arrive in discrete packets rather than a continuous stream.", exCn: "数据以离散的数据包而非连续流的形式到达。" },
-    { w: "elicit", pos: "v.", p: "/iˈlɪsɪt/", cn: "引出；探出", ex: "The survey elicited responses from nearly all participants.", exCn: "这项调查引出了几乎所有参与者的回应。" },
-    { w: "formulate", pos: "v.", p: "/ˈfɔːmjuleɪt/", cn: "制定；表述", ex: "Researchers formulated a model of signal loss.", exCn: "研究者构建了一个信号损耗模型。" },
-    { w: "subsequent", pos: "adj.", p: "/ˈsʌbsɪkwənt/", cn: "随后的；后来的", ex: "Subsequent tests confirmed the earlier prediction.", exCn: "随后的测试证实了早先的预测。" }
+    { w: "magnet", pos: "n.", p: "/ˈmæɡnət/", cn: "磁铁；磁体", ex: "A simple magnet can pick up iron filings from a tabletop.", exCn: "一块简单的磁铁就能把桌上的铁屑吸起来。" },
+    { w: "magnetism", pos: "n.", p: "/ˈmæɡnətɪzəm/", cn: "磁性；磁力", ex: "The teacher explained magnetism using iron filings and a bar magnet.", exCn: "老师用铁屑和条形磁铁讲解磁性。" },
+    { w: "magnetic", pos: "adj.", p: "/mæɡˈnetɪk/", cn: "磁性的；有磁力的", ex: "The magnetic field is strongest near the two ends.", exCn: "磁场在两端附近最强。" },
+    { w: "magnetite", pos: "n.", p: "/ˈmæɡnətaɪt/", cn: "磁铁矿", ex: "Ancient sailors valued magnetite for its strange pulling power.", exCn: "古代水手因磁铁矿奇异的吸引力而珍视它。" },
+    { w: "lodestone", pos: "n.", p: "/ˈləʊdstəʊn/", cn: "天然磁石；磁石", ex: "A lodestone was once used as a primitive compass.", exCn: "天然磁石曾被用作原始的指南针。" },
+    { w: "electromagnet", pos: "n.", p: "/ɪˈlektrəʊmæɡnət/", cn: "电磁铁", ex: "An electromagnet loses its pull as soon as the current stops.", exCn: "电流一停，电磁铁就失去吸力。" },
+    { w: "ferromagnetic", pos: "adj.", p: "/ˌferrəʊmæɡˈnetɪk/", cn: "铁磁性的", ex: "Iron is ferromagnetic, so it is strongly drawn to a magnet.", exCn: "铁是铁磁性的，因此会被磁铁强烈吸引。" },
+    { w: "paramagnetic", pos: "adj.", p: "/ˌpærəmæɡˈnetɪk/", cn: "顺磁性的", ex: "A paramagnetic metal is only weakly attracted into the field.", exCn: "顺磁性金属只会被磁场微弱地吸引。" },
+    { w: "diamagnetic", pos: "adj.", p: "/ˌdaɪəmæɡˈnetɪk/", cn: "抗磁性的；反磁性的", ex: "Water is diamagnetic and is faintly repelled by a strong field.", exCn: "水是抗磁性的，会被强磁场轻微排斥。" },
+    { w: "ferrite", pos: "n.", p: "/ˈferaɪt/", cn: "铁氧体；铁素体", ex: "Ferrite cores are cheap and work well at high frequencies.", exCn: "铁氧体磁芯价格低廉，在高频下工作良好。" },
+    { w: "neodymium", pos: "n.", p: "/ˌniːəʊˈdɪmiəm/", cn: "钕", ex: "Neodymium magnets are small yet remarkably powerful.", exCn: "钕磁铁体积虽小，磁力却非常强劲。" },
+    { w: "solenoid", pos: "n.", p: "/ˈsəʊlənɔɪd/", cn: "螺线管；电磁线圈", ex: "A current in the solenoid produces a steady field inside it.", exCn: "螺线管中的电流会在其内部产生稳定的磁场。" },
+    { w: "coil", pos: "n.", p: "/kɔɪl/", cn: "线圈；卷", ex: "He wound the wire into a tight coil around the nail.", exCn: "他把导线紧紧地绕成线圈缠在钉子上。" },
+    { w: "pole", pos: "n.", p: "/pəʊl/", cn: "磁极；极", ex: "Every magnet has a north pole and a south pole.", exCn: "每块磁铁都有北极和南极。" },
+    { w: "dipole", pos: "n.", p: "/ˈdaɪpəʊl/", cn: "偶极子；双极", ex: "A compass needle behaves as a tiny dipole in the field.", exCn: "指南针的指针在磁场中就像一个微小的偶极子。" },
+    { w: "repulsion", pos: "n.", p: "/rɪˈpʌlʃn/", cn: "排斥；斥力", ex: "Repulsion between like poles keeps the two rings apart.", exCn: "同名磁极之间的斥力使两个圆环保持分离。" },
+    { w: "hysteresis", pos: "n.", p: "/ˌhɪstəˈriːsɪs/", cn: "磁滞；滞后现象", ex: "Hysteresis means the response lags behind the applied field.", exCn: "磁滞意味着响应落后于所施加的磁场。" },
+    { w: "susceptibility", pos: "n.", p: "/səˌseptəˈbɪləti/", cn: "磁化率；敏感性", ex: "The susceptibility of the alloy was measured at low temperature.", exCn: "这种合金的磁化率是在低温下测得的。" },
+    { w: "domain", pos: "n.", p: "/dəˈmeɪn/", cn: "磁畴；领域", ex: "Each magnetic domain acts like a tiny bar magnet.", exCn: "每个磁畴都像一块微小的条形磁铁。" },
+    { w: "remanence", pos: "n.", p: "/ˈremənəns/", cn: "剩磁；残余磁性", ex: "Remanence is the magnetism left after the field is removed.", exCn: "剩磁就是磁场撤去后留下来的磁性。" },
+    { w: "coercivity", pos: "n.", p: "/ˌkəʊɜːˈsɪvəti/", cn: "矫顽力", ex: "High coercivity means the magnet resists being demagnetised.", exCn: "高矫顽力意味着磁铁不易被退磁。" },
+    { w: "gyroscope", pos: "n.", p: "/ˈdʒaɪrəskəʊp/", cn: "陀螺仪；回转仪", ex: "A gyroscope helps the aircraft keep a steady course.", exCn: "陀螺仪帮助飞机保持稳定的航向。" },
+    { w: "levitation", pos: "n.", p: "/ˌlevɪˈteɪʃn/", cn: "悬浮；漂浮", ex: "Magnetic levitation allows the train to glide without touching the rails.", exCn: "磁悬浮使列车无需接触轨道便能滑行。" },
+    { w: "magnetosphere", pos: "n.", p: "/ˈmæɡnətəʊsfɪə(r)/", cn: "磁层", ex: "The magnetosphere shields the Earth from charged solar particles.", exCn: "磁层保护地球免受带电太阳粒子的侵袭。" },
+    { w: "aurora", pos: "n.", p: "/ɔːˈrɔːrə/", cn: "极光", ex: "The aurora lit the polar sky with green and violet curtains.", exCn: "极光以绿色和紫色的光幕照亮极地天空。" },
+    { w: "geomagnetic", pos: "adj.", p: "/ˌdʒiːəʊmæɡˈnetɪk/", cn: "地磁的", ex: "Scientists monitor geomagnetic changes to update navigation charts.", exCn: "科学家监测地磁变化以更新航海图。" },
+    { w: "magnetometer", pos: "n.", p: "/ˌmæɡnəˈtɒmɪtə(r)/", cn: "磁力计；磁强计", ex: "A magnetometer can detect very small changes in field strength.", exCn: "磁力计能探测到磁场强度中极微小的变化。" },
+    { w: "tesla", pos: "n.", p: "/ˈteslə/", cn: "特斯拉（磁通密度单位）", ex: "A strong laboratory magnet may reach several tesla.", exCn: "实验室里的强磁场磁铁可以达到数个特斯拉。" },
+    { w: "magnetize", pos: "v.", p: "/ˈmæɡnətaɪz/", cn: "使磁化；使有磁性", ex: "You can magnetize a nail by rubbing it with a magnet.", exCn: "你可以用磁铁摩擦钉子使它磁化。" },
+    { w: "flux", pos: "n.", p: "/flʌks/", cn: "通量；磁通", ex: "The flux through the loop increases as the magnet approaches.", exCn: "磁铁靠近时，穿过线圈的磁通量会增大。" }
   ],
   vocabArticle: {
-    title: "A Week in the Radio Lab（无线电实验室的一周）",
-    titleCn: "无线电实验室的一周",
+    title: "A Magnetism Exhibition（一场磁性展览）",
+    titleCn: "一场磁性展览",
     paras: [
       {
-        en: "Our laboratory begins with a modest transmitter: an oscillator whose steady frequency, measured in hertz, is shaped by a simple modulation to carry a message. Nothing visible leaves the antenna, yet the wireless propagation of that signal can be traced by a receiver that will decode it several rooms away. We record every reading on a chart and ask why the same apparatus behaves so differently in rain.",
-        cn: "我们的实验室从一台不起眼的发射机开始：一个振荡器产生稳定频率，以赫兹计量，再由简单的调制塑造成可承载信息的波。天线看不出任何东西离开，但那信号的无线传播可以被几间房外的接收机追踪并解码。我们把每次读数记在图表上，追问同一套装置为何在雨天表现迥异。"
+        en: "At the science museum, Mei stared at a black rock labelled lodestone. The guide said it was magnetite, and that its strange pull had once guided sailors. She learned that this property is called magnetism: every magnet has a north pole and a south pole, and a compass needle is really just a small dipole. When two north ends meet, repulsion pushes them apart. The guide measured the sample's strength in tesla and showed how a magnetic field bends iron filings into curves.",
+        cn: "在科学博物馆里，梅盯着一块标着天然磁石的黑色石头。导游说它是磁铁矿，它奇异的吸力曾为水手指引方向。她了解到这种特性叫作磁性：每块磁铁都有北极和南极，而指南针的指针其实只是一个小小的偶极子。当两个北极相遇时，斥力会把它们推开。导游用特斯拉测量了样品的强度，并展示磁场如何把铁屑弯成曲线。"
       },
       {
-        en: "A wave needs no conductor and crosses a vacuum easily, but a microwave link still loses power through attenuation. High in the atmosphere the ionosphere bends some frequencies back towards Earth, while diffraction around a ridge and the choice of polarisation determine what a distant station actually hears. To keep transmission reliable, engineers multiplex several telemetry streams and record how each one fades.",
-        cn: "波不需要导体，能轻易穿过真空，但微波链路仍会因衰减而损失功率。在高空，电离层把某些频率弯折回地面，而绕过山脊的衍射和极化的选择，决定了远处站点实际能收到什么。为使传输可靠，工程师把多条遥测流复用，并记录每一条如何减弱。"
+        en: "The next display explained why materials differ. In ferromagnetic iron, each domain acts like a miniature magnet, and the alignment left behind is remanence. A paramagnetic metal responds only faintly, while a diamagnetic one is gently pushed away. The guide wrote susceptibility on the board, then added coercivity and hysteresis to describe how a material keeps or loses its pull. She ended with two engineering choices: ferrite for cheap transformer cores, neodymium for the strongest permanent magnets.",
+        cn: "下一个展区解释了材料为何各不相同。在铁磁性铁中，每个磁畴都像一块微型磁铁，留下的排列方向就是剩磁。顺磁性金属只会微弱响应，而抗磁性金属则被轻轻推开。导游在黑板上写下磁化率，又添上矫顽力和磁滞，用来描述材料如何保持或失去吸力。她最后给出两种工程选择：用铁氧体做便宜的变压器磁芯，用钕制造最强的永磁体。"
       },
       {
-        en: "The older analogue recorder sounds warm but copies badly; once we digitise the signal, every repeated copy stays identical. Even then, crosstalk from a neighbouring cable and readings that deviate from the expected frequency damage intelligibility, so a credible system adds redundancy: discrete checks that let software spot an error without asking the speaker to repeat a word.",
-        cn: "老式模拟录音听起来温暖，却经不起复制；一旦我们把信号数字化，每次重复复制都完全一致。即便如此，相邻线缆的串音和偏离预期频率的读数仍会损害清晰度，因此可信的系统会加入冗余：用一项项彼此分离的检查让软件自行发现错误，而不必请说话者重复一个词。"
+        en: "In the workshop, a current ran through a copper coil, and winding it into a solenoid made the field much stronger. That electromagnet could be switched on and off at will. The demonstrator used it to magnetize a steel bar, then showed a magnetometer reading the field and a gyroscope holding its direction. Above the track, a small model demonstrated magnetic levitation: the train floated free of friction. Mei realised that the same invisible force could both lift a train and steer a ship.",
+        cn: "在工作室里，电流流过一根铜线圈，把它绕成螺线管后磁场强得多。那块电磁铁可以随意开关。演示员用它使钢条磁化，接着展示磁力计读取磁场、陀螺仪保持方向。轨道上方的一个小模型演示了磁悬浮：列车无摩擦地漂浮着。梅意识到，同一种看不见的力量既能托起列车，也能为轮船导航。"
       },
       {
-        en: "Field tests elicit a surprising result: the cheapest antenna often outperforms the elaborate one. We formulate a rule from the data and test it again in subsequent weeks, comparing attenuation, polarisation and receiver sensitivity under identical conditions. The lesson is plain: technology changes quickly, but every wireless transmission still obeys the same quiet physics.",
-        cn: "实地测试引出了一个令人意外的结果：最便宜的天线常常胜过精心制作的那根。我们根据数据表述出一条规则，并在随后几周反复检验，在相同条件下比较衰减、极化和接收机灵敏度。道理很朴素：技术更迭迅速，但每一次无线传输依然服从同样沉默的物理规律。"
+        en: "On the last screen, the Earth spun slowly. Its core drives a geomagnetic field that stretches into space as the magnetosphere, deflecting particles from the Sun. Where those particles enter the atmosphere near the poles, they ignite the aurora. The scientist warned that this flux changes over centuries, so old charts must be replaced. Walking home, Mei passed a fridge magnet and smiled: from a tiny clip to the planet's shield, the pattern was the same.",
+        cn: "在最后一块屏幕上，地球缓缓旋转。它的地核驱动地磁场，延伸至太空形成磁层，使来自太阳的粒子偏转。当这些粒子在两极附近进入大气层时，便点燃了极光。科学家提醒说，这种磁通量会在数百年间变化，因此旧海图必须更换。回家的路上，梅经过一块冰箱贴，会心一笑：从小小的夹子到这颗星球的屏障，规律都是一样的。"
       }
     ]
   },
   grammar: [
     {
-      q: "Never before ___ such a clear demonstration of how radio waves can circle the globe.",
+      q: "___ the remarkable progress in materials science, the basic principles of magnetism were grasped centuries ago.",
       options: [
-        "we had seen",
-        "had we seen",
-        "we saw",
-        "did we see"
+        "For all",
+        "Although",
+        "Even though",
+        "However"
       ],
-      answer: 1,
-      explain: "考点：否定副词置于句首引起的部分倒装，以及与 never before 搭配的过去完成时。当 never、seldom、rarely、little、nowhere 等含有否定意义的副词或短语放在句首时，主句必须用部分倒装，即把助动词、情态动词或 be 动词提到主语之前，实义动词仍留在主语后。本句 never before 表示「此前从未」，强调在过去某个时间点之前都没有过，因此用过去完成时 had done，倒装后为 had we seen，选 B。正常语序是 We had never before seen such a clear demonstration...。A（we had seen）时态正确但没有倒装，句首为否定副词时不成立；C（we saw）既未倒装，一般现在过去时也表达不出「在此之前从未」的完成含义；D（did we see）虽然倒装了，但一般过去时只描述过去某一次经历，无法与 never before 所要求的「截至当时为止」的时间范围相配。归纳：句首否定词 + 助动词 + 主语 + 动词原形，是雅思阅读中常见的强调性语序，识别标志就是句首的 never / seldom / rarely / not only 等词。"
+      answer: 0,
+      explain: "考点：for all + 名词短语引导让步状语从句，相当于 despite，意为「尽管」。本句空格后是名词短语 the remarkable progress in materials science，并不是完整的主谓结构，因此需要能直接接名词短语的让步表达，For all 正好符合，故选 A，句意为「尽管材料科学取得了显著进步，磁学的基本原理早在几百年前就已被掌握」。B（Although）与 C（Even though）都是引导让步状语从句的连词，后面必须接完整的主谓结构，例如 Although progress has been remarkable...，不能直接跟名词短语；D（However）是副词，意为「然而」，通常作插入语并需与句子用逗号隔开，也不能直接修饰名词短语。归纳辨析：for all + 名词/名词短语 = despite/in spite of + 名词，都可表让步；若其后是从句，则改用 although/though/even though。雅思阅读中 for all 常出现在句首，判断时要先看空格后是词还是句子。"
     },
     {
-      q: "___ the ionosphere will reflect the signal tonight remains uncertain, even though the forecast looks favourable.",
+      q: "With several key questions ___, the research team turned to a more sensitive magnetometer.",
       options: [
-        "If",
-        "Whether",
-        "That",
-        "What"
+        "to answer",
+        "answering",
+        "answered",
+        "answer"
       ],
-      answer: 1,
-      explain: "考点：whether 引导主语从句，以及 if 与 whether 的用法分工。本句空格处需要一个词引导主语从句，并在语义上表达「是否」——整句意为「电离层今晚是否会反射这个信号仍不确定」。当主语从句位于句首时，表示「是否」只能用 whether，不能用 if，因为 if 引导名词性从句通常只用于动词或介词之后的宾语从句，因此选 B。A（If）虽然也能译作「是否」，但不能置于句首引导主语从句，这是雅思语法的高频陷阱；C（That）引导主语从句时表达的是一个确定的陈述事实，如 That the ionosphere reflects the signal is known，与句末 remains uncertain「仍不确定」直接矛盾；D（What）引导名词性从句时必须在从句中充当主语、宾语或表语，而本句从句 the ionosphere will reflect the signal 主谓宾齐全、不缺成分，故不能用。补充辨析：whether 后可以紧跟 or not（whether or not the signal returns），if 一般不可；介词之后也只能用 whether（It depends on whether the layer is stable）。掌握这三条边界——句首、or not、介词后——基本就能判断该用 whether 还是 if。"
+      answer: 0,
+      explain: "考点：with 复合结构中动词不定式作宾语补足语，即 with + 宾语 + to do，表示「有……尚待（要）做」，强调动作尚未发生、指向将来。本句意思是「由于还有几个关键问题要解答，研究团队转而使用更灵敏的磁力计」，问题有待解决，故用不定式 to answer，选 A。B（answering）为现在分词，表示主动且正在进行的动作，questions 与 answer 之间是被动关系（问题被解答），且语义上不是「正在解答」，故排除；C（answered）为过去分词，表示被动且已经完成，即「问题已被解答」，这与后面「转而使用更灵敏的磁力计」相矛盾，因为若已解答就无需再测；D（answer）是动词原形，不能直接充当 with 复合结构中的宾语补足语。归纳公式：with + 宾语 + to do（待做，将来）/ doing（主动进行）/ done（被动完成），三者的区别取决于宾语与动词的主动被动关系以及动作发生的时间。"
     }
   ]
 };
