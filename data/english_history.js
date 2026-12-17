@@ -629,5 +629,11 @@ window.ENGLISH_HISTORY = [
     topic: "Magnetism, Magnetic Fields and the Science of Invisible Forces（磁性、磁场与看不见的力的科学）",
     articleTitle: "The Invisible Force: How Magnetism Shapes Our World",
     words: ["magnet","magnetism","magnetic","magnetite","lodestone","electromagnet","ferromagnetic","paramagnetic","diamagnetic","ferrite","neodymium","solenoid","coil","pole","dipole","repulsion","hysteresis","susceptibility","domain","remanence","coercivity","gyroscope","levitation","magnetosphere","aurora","geomagnetic","magnetometer","tesla","magnetize","flux"]
+  },
+  {
+    date: "2026-12-17",
+    topic: "Venom, Poison and the Chemistry of Animal Defence（毒液、毒物与动物防御的化学）",
+    articleTitle: "Nature's Chemical Weapons: The Science of Venom and Poison",
+    words: ["venom","venomous","poison","poisonous","fang","sting","bite","antivenom","neurotoxin","haemotoxin","cytotoxin","aposematic","warning","lethal","fatal","paralysis","paralyse","necrosis","haemolysis","coagulant","peptide","secretion","inject","puncture","swelling","inflammation","envenomation","serpent","cobra","scorpion"]
   }
 ];

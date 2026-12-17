@@ -1,137 +1,134 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-12-16",
-  topic: "Magnetism, Magnetic Fields and the Science of Invisible Forces（磁性、磁场与看不见的力的科学）",
+  date: "2026-12-17",
+  topic: "Venom, Poison and the Chemistry of Animal Defence（毒液、毒物与动物防御的化学）",
   article: {
-    title: "The Invisible Force: How Magnetism Shapes Our World",
-    titleCn: "看不见的力：磁性如何塑造我们的世界",
+    title: "Nature's Chemical Weapons: The Science of Venom and Poison",
+    titleCn: "自然界的化学武器：毒液与毒物的科学",
     paras: [
       {
-        en: "Sailors knew that a black stone called lodestone pulled iron towards it. That stone was magnetite, and we now name its behaviour magnetism. Every magnet has a north pole and a south pole. Bring one pole near its twin and repulsion pushes them apart; bring opposites close and they cling. A compass needle acts as a dipole, turning until it aligns with the planet's vast magnetic field. Such forces seemed magical, yet today a magnet's strength is measured in tesla.",
-        cn: "水手们早就知道，一种被称为天然磁石的黑色石头能把铁吸过来。那种石头就是磁铁矿，我们如今把它的这种特性称为磁性。每块磁铁都有北极和南极。把一极靠近相同的另一极，斥力就会把它们推开；把异极靠近，它们就会吸在一起。指南针的指针就像一个偶极子，会一直转动，直到与地球庞大的磁场对齐。这样的力过去看似神奇，如今磁铁的强度却可以用特斯拉精确计量。"
+        en: "Venom and poison are often confused, yet they reach the body in very different ways. A poison must be swallowed, inhaled or absorbed through the skin, whereas a venom is injected directly into the tissues by a bite or sting. This distinction determines how quickly the substance acts and what treatment is possible. A venomous snake delivers its secretion through a hollow fang, while a scorpion uses a sting. Scientists call this delivery envenomation, refined over many years.",
+        cn: "毒液与毒物常被混为一谈，然而它们进入人体的方式截然不同。毒物必须被吞下、吸入或经皮肤吸收，而毒液则是通过咬或螫直接注入组织。这一区别决定了该物质起效的速度以及可能的治疗方式。有毒液的蛇通过中空的毒牙输送分泌物，而蝎子则使用螫针。科学家把这种输送方式称为毒液注入，它经过了漫长岁月的完善。"
       },
       {
-        en: "Materials respond differently to a field. Ferromagnetic metals contain regions, each domain acting like a miniature magnet whose alignment survives removal of the field; this leftover pull is remanence. Paramagnetic substances enter a field weakly, whereas diamagnetic ones are pushed away. How readily a material responds is its susceptibility. Some alloys resist losing that pull, a quality called coercivity, while the lag between cause and effect is hysteresis. Engineers pick ferrite for cheap cores and neodymium for permanent magnets.",
-        cn: "不同材料对磁场的反应各不相同。铁磁性金属内部包含一些区域，每个磁畴都像一块微型磁铁，其排列方向在磁场撤去后仍能保持；这种残留的吸力就是剩磁。顺磁性物质会微弱地进入磁场，而抗磁性物质则被推离磁场。材料响应的难易程度就是它的磁化率。有些合金不易失去这种吸力，这一特性称为矫顽力，而原因与效果之间的滞后被称为磁滞。工程师选用铁氧体做廉价磁芯，选用钕来制造永磁体。"
+        en: "Once inside the body, a venom reveals a complex chemistry. A neurotoxin may paralyse the nerves, leading to rapid paralysis of the muscles. A haemotoxin destroys red blood cells, while a cytotoxin causes necrosis in the tissues it touches. Some venoms contain a peptide that acts as a coagulant, thickening the blood dangerously. Others produce haemolysis, swelling and inflammation around the wound. The lethal dose is small, and a fatal outcome can follow within hours if treatment is delayed.",
+        cn: "一旦进入体内，毒液便展现出复杂的化学机制。神经毒素可能使神经麻痹，导致肌肉迅速瘫痪。血液毒素破坏红细胞，而细胞毒素则在它所接触的组织中造成坏死。有些毒液含有一种充当凝血剂的肽，会危险地使血液变稠。另一些则引起溶血、肿胀和伤口周围的炎症。致死剂量很小，若延误治疗，数小时内便可能出现致命后果。"
       },
       {
-        en: "When current flows through a coil, a field appears; winding that coil into a solenoid concentrates the field inside. Such an electromagnet can be switched off as easily as on, which is why it drives motors. To magnetize a steel bar, place it inside a solenoid. Other devices exploit the same effect: a magnetometer detects changes in field strength, while a gyroscope uses a spinning rotor to keep its orientation. Magnetic levitation lets trains glide above the rails without friction.",
-        cn: "当电流流过线圈时，周围便出现磁场；把线圈绕成螺线管，磁场就会集中在其内部。这样的电磁铁可以像开启一样容易地关闭，这正是它驱动电动机的原因。要使钢条磁化，只需把它放进螺线管里。其他装置也利用同一效应：磁力计探测磁场强度的变化，而陀螺仪则依靠高速旋转的转子保持方向。磁悬浮让列车无需摩擦就能在轨道上方滑行。"
+        en: "Many venomous animals advertise their danger rather than hide it. A cobra spreads its hood, and a serpent may show aposematic colours that serve as a warning to predators. Such signals are honest: they tell an attacker that a bite will be painful and possibly lethal. This benefits both sides, because most predators prefer to avoid a fight that could prove fatal. Venom is costly to produce, so a warning display saves both the toxin and the energy.",
+        cn: "许多有毒液的动物宁可张扬危险，也不愿隐藏它。眼镜蛇展开颈部皮褶，蛇类可能展示警戒色，作为对捕食者的警告。这类信号是诚实的：它们告诉攻击者，被咬会很痛，甚至可能致命。这对双方都有利，因为大多数捕食者宁愿避免一场可能致命的争斗。毒液的制造代价高昂，因此一次警告性的展示既节省了毒素，也节省了能量。"
       },
       {
-        en: "The Earth behaves like a magnet. Its molten core generates a geomagnetic field that stretches into space, forming the magnetosphere, a shield that deflects charged particles from the Sun. Where field lines converge near the poles, those particles strike the atmosphere and kindle the aurora, curtains of green and violet light. This flux is not constant: it shifts over centuries, so navigators must update their charts. From a refrigerator magnet to the planet's invisible armour, that force shapes our world.",
-        cn: "地球本身就像一块磁铁。它熔融的地核产生地磁场，延伸到太空形成磁层，这层屏障使来自太阳的带电粒子偏转。在磁感线于两极附近汇聚的地方，这些粒子撞击大气层，点燃极光——绿色与紫色的光幕。这种磁通量并非恒定不变：它会在数百年间发生偏移，因此航海者必须更新他们的海图。从冰箱贴到这颗星球看不见的铠甲，同一种力量塑造着我们的世界。"
+        en: "A lethal venom, however, can also heal. An antivenom is made by injecting small doses of toxin into an animal, which then produces antibodies. These antibodies are collected and given to a victim to neutralise the poison before it causes damage. Because venoms act so precisely on the body, researchers study them to develop new painkillers and drugs for heart disease. What was once fatal may become a valuable medicine, showing that even the deadliest secretion can serve human health.",
+        cn: "然而，致命的毒液也能治病。抗毒血清的制备方法是：向动物注射小剂量毒素，使其产生抗体。这些抗体被收集起来，用于患者，在毒物造成损害之前将其抵消。由于毒液对身体的作用极为精准，研究人员据此开发新的止痛药和治疗心脏病的药物。曾经致命的东西可能成为宝贵的药物，这表明即便是最致命的分泌物也能服务于人类健康。"
       }
     ],
     glossary: [
-      { w: "lodestone", pos: "n.", p: "/ˈləʊdstəʊn/", cn: "天然磁石；磁石" },
-      { w: "magnetite", pos: "n.", p: "/ˈmæɡnətaɪt/", cn: "磁铁矿" },
-      { w: "magnetism", pos: "n.", p: "/ˈmæɡnətɪzəm/", cn: "磁性；磁力" },
-      { w: "magnet", pos: "n.", p: "/ˈmæɡnət/", cn: "磁铁；磁体" },
-      { w: "pole", pos: "n.", p: "/pəʊl/", cn: "磁极；极" },
-      { w: "repulsion", pos: "n.", p: "/rɪˈpʌlʃn/", cn: "排斥；斥力" },
-      { w: "dipole", pos: "n.", p: "/ˈdaɪpəʊl/", cn: "偶极子；双极" },
-      { w: "magnetic", pos: "adj.", p: "/mæɡˈnetɪk/", cn: "磁性的；有磁力的" },
-      { w: "tesla", pos: "n.", p: "/ˈteslə/", cn: "特斯拉（磁通密度单位）" },
-      { w: "ferromagnetic", pos: "adj.", p: "/ˌferrəʊmæɡˈnetɪk/", cn: "铁磁性的" },
-      { w: "domain", pos: "n.", p: "/dəˈmeɪn/", cn: "磁畴；领域" },
-      { w: "remanence", pos: "n.", p: "/ˈremənəns/", cn: "剩磁；残余磁性" },
-      { w: "paramagnetic", pos: "adj.", p: "/ˌpærəmæɡˈnetɪk/", cn: "顺磁性的" },
-      { w: "diamagnetic", pos: "adj.", p: "/ˌdaɪəmæɡˈnetɪk/", cn: "抗磁性的；反磁性的" },
-      { w: "susceptibility", pos: "n.", p: "/səˌseptəˈbɪləti/", cn: "磁化率；敏感性" },
-      { w: "coercivity", pos: "n.", p: "/ˌkəʊɜːˈsɪvəti/", cn: "矫顽力" },
-      { w: "hysteresis", pos: "n.", p: "/ˌhɪstəˈriːsɪs/", cn: "磁滞；滞后现象" },
-      { w: "ferrite", pos: "n.", p: "/ˈferaɪt/", cn: "铁氧体；铁素体" },
-      { w: "neodymium", pos: "n.", p: "/ˌniːəʊˈdɪmiəm/", cn: "钕" },
-      { w: "coil", pos: "n.", p: "/kɔɪl/", cn: "线圈；卷" },
-      { w: "solenoid", pos: "n.", p: "/ˈsəʊlənɔɪd/", cn: "螺线管；电磁线圈" },
-      { w: "electromagnet", pos: "n.", p: "/ɪˈlektrəʊmæɡnət/", cn: "电磁铁" },
-      { w: "magnetize", pos: "v.", p: "/ˈmæɡnətaɪz/", cn: "使磁化；使有磁性" },
-      { w: "magnetometer", pos: "n.", p: "/ˌmæɡnəˈtɒmɪtə(r)/", cn: "磁力计；磁强计" },
-      { w: "gyroscope", pos: "n.", p: "/ˈdʒaɪrəskəʊp/", cn: "陀螺仪；回转仪" },
-      { w: "levitation", pos: "n.", p: "/ˌlevɪˈteɪʃn/", cn: "悬浮；漂浮" },
-      { w: "geomagnetic", pos: "adj.", p: "/ˌdʒiːəʊmæɡˈnetɪk/", cn: "地磁的" },
-      { w: "magnetosphere", pos: "n.", p: "/ˈmæɡnətəʊsfɪə(r)/", cn: "磁层" },
-      { w: "aurora", pos: "n.", p: "/ɔːˈrɔːrə/", cn: "极光" },
-      { w: "flux", pos: "n.", p: "/flʌks/", cn: "通量；磁通" }
+      { w: "venom", pos: "n.", p: "/ˈvenəm/", cn: "毒液；恶意" },
+      { w: "poison", pos: "n.", p: "/ˈpɔɪzn/", cn: "毒物；毒药" },
+      { w: "envenomation", pos: "n.", p: "/ɪnˌvenəˈmeɪʃn/", cn: "毒液注入；中毒" },
+      { w: "venomous", pos: "adj.", p: "/ˈvenəməs/", cn: "有毒液的；恶毒的" },
+      { w: "secretion", pos: "n.", p: "/sɪˈkriːʃn/", cn: "分泌物；分泌" },
+      { w: "fang", pos: "n.", p: "/fæŋ/", cn: "毒牙；犬齿" },
+      { w: "sting", pos: "n./v.", p: "/stɪŋ/", cn: "螫针；刺痛；螫伤" },
+      { w: "bite", pos: "n./v.", p: "/baɪt/", cn: "咬；咬伤" },
+      { w: "neurotoxin", pos: "n.", p: "/ˌnjʊərəʊˈtɒksɪn/", cn: "神经毒素" },
+      { w: "paralyse", pos: "v.", p: "/ˈpærəlaɪz/", cn: "使麻痹；使瘫痪" },
+      { w: "paralysis", pos: "n.", p: "/pəˈræləsɪs/", cn: "麻痹；瘫痪" },
+      { w: "haemotoxin", pos: "n.", p: "/ˌhiːməʊˈtɒksɪn/", cn: "血液毒素" },
+      { w: "cytotoxin", pos: "n.", p: "/ˌsaɪtəʊˈtɒksɪn/", cn: "细胞毒素" },
+      { w: "necrosis", pos: "n.", p: "/neˈkrəʊsɪs/", cn: "坏死" },
+      { w: "peptide", pos: "n.", p: "/ˈpeptaɪd/", cn: "肽；缩氨酸" },
+      { w: "coagulant", pos: "n.", p: "/kəʊˈæɡjələnt/", cn: "凝血剂；凝结剂" },
+      { w: "haemolysis", pos: "n.", p: "/ˌhiːməʊˈlaɪsɪs/", cn: "溶血" },
+      { w: "swelling", pos: "n.", p: "/ˈswelɪŋ/", cn: "肿胀；肿大" },
+      { w: "inflammation", pos: "n.", p: "/ˌɪnfləˈmeɪʃn/", cn: "炎症；发炎" },
+      { w: "lethal", pos: "adj.", p: "/ˈliːθl/", cn: "致命的" },
+      { w: "fatal", pos: "adj.", p: "/ˈfeɪtl/", cn: "致命的；灾难性的" },
+      { w: "cobra", pos: "n.", p: "/ˈkəʊbrə/", cn: "眼镜蛇" },
+      { w: "serpent", pos: "n.", p: "/ˈsɜːpənt/", cn: "蛇（尤指大蛇）" },
+      { w: "aposematic", pos: "adj.", p: "/ˌæpəsɪˈmætɪk/", cn: "警戒色的；警示的" },
+      { w: "warning", pos: "n.", p: "/ˈwɔːnɪŋ/", cn: "警告；警示" },
+      { w: "scorpion", pos: "n.", p: "/ˈskɔːpiən/", cn: "蝎子" },
+      { w: "antivenom", pos: "n.", p: "/ˌæntiˈvenəm/", cn: "抗毒血清" }
     ]
   },
   words: [
-    { w: "magnet", pos: "n.", p: "/ˈmæɡnət/", cn: "磁铁；磁体", ex: "A simple magnet can pick up iron filings from a tabletop.", exCn: "一块简单的磁铁就能把桌上的铁屑吸起来。" },
-    { w: "magnetism", pos: "n.", p: "/ˈmæɡnətɪzəm/", cn: "磁性；磁力", ex: "The teacher explained magnetism using iron filings and a bar magnet.", exCn: "老师用铁屑和条形磁铁讲解磁性。" },
-    { w: "magnetic", pos: "adj.", p: "/mæɡˈnetɪk/", cn: "磁性的；有磁力的", ex: "The magnetic field is strongest near the two ends.", exCn: "磁场在两端附近最强。" },
-    { w: "magnetite", pos: "n.", p: "/ˈmæɡnətaɪt/", cn: "磁铁矿", ex: "Ancient sailors valued magnetite for its strange pulling power.", exCn: "古代水手因磁铁矿奇异的吸引力而珍视它。" },
-    { w: "lodestone", pos: "n.", p: "/ˈləʊdstəʊn/", cn: "天然磁石；磁石", ex: "A lodestone was once used as a primitive compass.", exCn: "天然磁石曾被用作原始的指南针。" },
-    { w: "electromagnet", pos: "n.", p: "/ɪˈlektrəʊmæɡnət/", cn: "电磁铁", ex: "An electromagnet loses its pull as soon as the current stops.", exCn: "电流一停，电磁铁就失去吸力。" },
-    { w: "ferromagnetic", pos: "adj.", p: "/ˌferrəʊmæɡˈnetɪk/", cn: "铁磁性的", ex: "Iron is ferromagnetic, so it is strongly drawn to a magnet.", exCn: "铁是铁磁性的，因此会被磁铁强烈吸引。" },
-    { w: "paramagnetic", pos: "adj.", p: "/ˌpærəmæɡˈnetɪk/", cn: "顺磁性的", ex: "A paramagnetic metal is only weakly attracted into the field.", exCn: "顺磁性金属只会被磁场微弱地吸引。" },
-    { w: "diamagnetic", pos: "adj.", p: "/ˌdaɪəmæɡˈnetɪk/", cn: "抗磁性的；反磁性的", ex: "Water is diamagnetic and is faintly repelled by a strong field.", exCn: "水是抗磁性的，会被强磁场轻微排斥。" },
-    { w: "ferrite", pos: "n.", p: "/ˈferaɪt/", cn: "铁氧体；铁素体", ex: "Ferrite cores are cheap and work well at high frequencies.", exCn: "铁氧体磁芯价格低廉，在高频下工作良好。" },
-    { w: "neodymium", pos: "n.", p: "/ˌniːəʊˈdɪmiəm/", cn: "钕", ex: "Neodymium magnets are small yet remarkably powerful.", exCn: "钕磁铁体积虽小，磁力却非常强劲。" },
-    { w: "solenoid", pos: "n.", p: "/ˈsəʊlənɔɪd/", cn: "螺线管；电磁线圈", ex: "A current in the solenoid produces a steady field inside it.", exCn: "螺线管中的电流会在其内部产生稳定的磁场。" },
-    { w: "coil", pos: "n.", p: "/kɔɪl/", cn: "线圈；卷", ex: "He wound the wire into a tight coil around the nail.", exCn: "他把导线紧紧地绕成线圈缠在钉子上。" },
-    { w: "pole", pos: "n.", p: "/pəʊl/", cn: "磁极；极", ex: "Every magnet has a north pole and a south pole.", exCn: "每块磁铁都有北极和南极。" },
-    { w: "dipole", pos: "n.", p: "/ˈdaɪpəʊl/", cn: "偶极子；双极", ex: "A compass needle behaves as a tiny dipole in the field.", exCn: "指南针的指针在磁场中就像一个微小的偶极子。" },
-    { w: "repulsion", pos: "n.", p: "/rɪˈpʌlʃn/", cn: "排斥；斥力", ex: "Repulsion between like poles keeps the two rings apart.", exCn: "同名磁极之间的斥力使两个圆环保持分离。" },
-    { w: "hysteresis", pos: "n.", p: "/ˌhɪstəˈriːsɪs/", cn: "磁滞；滞后现象", ex: "Hysteresis means the response lags behind the applied field.", exCn: "磁滞意味着响应落后于所施加的磁场。" },
-    { w: "susceptibility", pos: "n.", p: "/səˌseptəˈbɪləti/", cn: "磁化率；敏感性", ex: "The susceptibility of the alloy was measured at low temperature.", exCn: "这种合金的磁化率是在低温下测得的。" },
-    { w: "domain", pos: "n.", p: "/dəˈmeɪn/", cn: "磁畴；领域", ex: "Each magnetic domain acts like a tiny bar magnet.", exCn: "每个磁畴都像一块微小的条形磁铁。" },
-    { w: "remanence", pos: "n.", p: "/ˈremənəns/", cn: "剩磁；残余磁性", ex: "Remanence is the magnetism left after the field is removed.", exCn: "剩磁就是磁场撤去后留下来的磁性。" },
-    { w: "coercivity", pos: "n.", p: "/ˌkəʊɜːˈsɪvəti/", cn: "矫顽力", ex: "High coercivity means the magnet resists being demagnetised.", exCn: "高矫顽力意味着磁铁不易被退磁。" },
-    { w: "gyroscope", pos: "n.", p: "/ˈdʒaɪrəskəʊp/", cn: "陀螺仪；回转仪", ex: "A gyroscope helps the aircraft keep a steady course.", exCn: "陀螺仪帮助飞机保持稳定的航向。" },
-    { w: "levitation", pos: "n.", p: "/ˌlevɪˈteɪʃn/", cn: "悬浮；漂浮", ex: "Magnetic levitation allows the train to glide without touching the rails.", exCn: "磁悬浮使列车无需接触轨道便能滑行。" },
-    { w: "magnetosphere", pos: "n.", p: "/ˈmæɡnətəʊsfɪə(r)/", cn: "磁层", ex: "The magnetosphere shields the Earth from charged solar particles.", exCn: "磁层保护地球免受带电太阳粒子的侵袭。" },
-    { w: "aurora", pos: "n.", p: "/ɔːˈrɔːrə/", cn: "极光", ex: "The aurora lit the polar sky with green and violet curtains.", exCn: "极光以绿色和紫色的光幕照亮极地天空。" },
-    { w: "geomagnetic", pos: "adj.", p: "/ˌdʒiːəʊmæɡˈnetɪk/", cn: "地磁的", ex: "Scientists monitor geomagnetic changes to update navigation charts.", exCn: "科学家监测地磁变化以更新航海图。" },
-    { w: "magnetometer", pos: "n.", p: "/ˌmæɡnəˈtɒmɪtə(r)/", cn: "磁力计；磁强计", ex: "A magnetometer can detect very small changes in field strength.", exCn: "磁力计能探测到磁场强度中极微小的变化。" },
-    { w: "tesla", pos: "n.", p: "/ˈteslə/", cn: "特斯拉（磁通密度单位）", ex: "A strong laboratory magnet may reach several tesla.", exCn: "实验室里的强磁场磁铁可以达到数个特斯拉。" },
-    { w: "magnetize", pos: "v.", p: "/ˈmæɡnətaɪz/", cn: "使磁化；使有磁性", ex: "You can magnetize a nail by rubbing it with a magnet.", exCn: "你可以用磁铁摩擦钉子使它磁化。" },
-    { w: "flux", pos: "n.", p: "/flʌks/", cn: "通量；磁通", ex: "The flux through the loop increases as the magnet approaches.", exCn: "磁铁靠近时，穿过线圈的磁通量会增大。" }
+    { w: "venom", pos: "n.", p: "/ˈvenəm/", cn: "毒液；恶意", ex: "The doctor studied the chemical makeup of the snake's venom.", exCn: "医生研究了这种蛇毒液的化学成分。" },
+    { w: "venomous", pos: "adj.", p: "/ˈvenəməs/", cn: "有毒液的；恶毒的", ex: "The venomous serpent was kept safely behind thick glass.", exCn: "那条有毒液的蛇被安全地养在厚玻璃后面。" },
+    { w: "poison", pos: "n.", p: "/ˈpɔɪzn/", cn: "毒物；毒药", ex: "The poison was absorbed quickly through the skin.", exCn: "这种毒物很快经皮肤被吸收。" },
+    { w: "poisonous", pos: "adj.", p: "/ˈpɔɪznəs/", cn: "有毒的", ex: "Brightly coloured frogs are often poisonous to eat.", exCn: "颜色鲜艳的青蛙常常有毒，不能食用。" },
+    { w: "fang", pos: "n.", p: "/fæŋ/", cn: "毒牙；犬齿", ex: "The snake drove its hollow fang into the victim's leg.", exCn: "那条蛇把中空的毒牙刺进受害者的腿。" },
+    { w: "sting", pos: "n./v.", p: "/stɪŋ/", cn: "螫针；刺痛；螫伤", ex: "A bee's sting can cause intense pain and swelling.", exCn: "蜜蜂的螫针会引起剧痛和肿胀。" },
+    { w: "bite", pos: "n./v.", p: "/baɪt/", cn: "咬；咬伤", ex: "The bite broke the skin but caused little damage.", exCn: "这一咬刺破了皮肤，但没造成多大伤害。" },
+    { w: "antivenom", pos: "n.", p: "/ˌæntiˈvenəm/", cn: "抗毒血清", ex: "Doctors gave the antivenom within an hour of the bite.", exCn: "医生在被咬后一小时内注射了抗毒血清。" },
+    { w: "neurotoxin", pos: "n.", p: "/ˌnjʊərəʊˈtɒksɪn/", cn: "神经毒素", ex: "The neurotoxin interfered with the victim's nerve signals.", exCn: "这种神经毒素干扰了受害者的神经信号。" },
+    { w: "haemotoxin", pos: "n.", p: "/ˌhiːməʊˈtɒksɪn/", cn: "血液毒素", ex: "A haemotoxin destroyed the patient's red blood cells.", exCn: "血液毒素破坏了病人的红细胞。" },
+    { w: "cytotoxin", pos: "n.", p: "/ˌsaɪtəʊˈtɒksɪn/", cn: "细胞毒素", ex: "The cytotoxin caused necrosis around the wound.", exCn: "这种细胞毒素在伤口周围造成了坏死。" },
+    { w: "aposematic", pos: "adj.", p: "/ˌæpəsɪˈmætɪk/", cn: "警戒色的；警示的", ex: "Aposematic colours warn predators that the animal is dangerous.", exCn: "警戒色警告捕食者这种动物很危险。" },
+    { w: "warning", pos: "n.", p: "/ˈwɔːnɪŋ/", cn: "警告；警示", ex: "The rattlesnake's sound served as a clear warning.", exCn: "响尾蛇的声音是一个明确的警告。" },
+    { w: "lethal", pos: "adj.", p: "/ˈliːθl/", cn: "致命的", ex: "Even a small dose of the toxin can be lethal.", exCn: "即使小剂量的这种毒素也可能致命。" },
+    { w: "fatal", pos: "adj.", p: "/ˈfeɪtl/", cn: "致命的；灾难性的", ex: "The injury was fatal because treatment arrived too late.", exCn: "由于救治来得太晚，这处伤是致命的。" },
+    { w: "paralysis", pos: "n.", p: "/pəˈræləsɪs/", cn: "麻痹；瘫痪", ex: "Paralysis spread from the bite to the whole arm.", exCn: "麻痹从咬伤处蔓延到整条手臂。" },
+    { w: "paralyse", pos: "v.", p: "/ˈpærəlaɪz/", cn: "使麻痹；使瘫痪", ex: "The disease can paralyse the muscles of the chest.", exCn: "这种病会使胸部肌肉麻痹。" },
+    { w: "necrosis", pos: "n.", p: "/neˈkrəʊsɪs/", cn: "坏死", ex: "Necrosis set in where the tissue had been deprived of blood.", exCn: "组织缺血的部位出现了坏死。" },
+    { w: "haemolysis", pos: "n.", p: "/ˌhiːməʊˈlaɪsɪs/", cn: "溶血", ex: "Haemolysis reduced the number of healthy red cells.", exCn: "溶血减少了健康红细胞的数量。" },
+    { w: "coagulant", pos: "n.", p: "/kəʊˈæɡjələnt/", cn: "凝血剂；凝结剂", ex: "The venom acts as a coagulant and thickens the blood.", exCn: "这种毒液起凝血剂的作用，使血液变稠。" },
+    { w: "peptide", pos: "n.", p: "/ˈpeptaɪd/", cn: "肽；缩氨酸", ex: "Researchers isolated a small peptide from the venom.", exCn: "研究人员从毒液中分离出一种小分子肽。" },
+    { w: "secretion", pos: "n.", p: "/sɪˈkriːʃn/", cn: "分泌物；分泌", ex: "The gland produces a secretion rich in proteins.", exCn: "这个腺体分泌一种富含蛋白质的分泌物。" },
+    { w: "inject", pos: "v.", p: "/ɪnˈdʒekt/", cn: "注射；注入", ex: "The nurse will inject the medicine into his arm.", exCn: "护士会把药物注射到他的手臂上。" },
+    { w: "puncture", pos: "v./n.", p: "/ˈpʌŋktʃə(r)/", cn: "刺穿；刺破", ex: "The sharp thorn can puncture the skin easily.", exCn: "尖刺很容易刺破皮肤。" },
+    { w: "swelling", pos: "n.", p: "/ˈswelɪŋ/", cn: "肿胀；肿大", ex: "Swelling around the ankle gradually went down.", exCn: "脚踝周围的肿胀渐渐消退了。" },
+    { w: "inflammation", pos: "n.", p: "/ˌɪnfləˈmeɪʃn/", cn: "炎症；发炎", ex: "The inflammation was treated with ice and rest.", exCn: "炎症通过冰敷和休息得到治疗。" },
+    { w: "envenomation", pos: "n.", p: "/ɪnˌvenəˈmeɪʃn/", cn: "毒液注入；中毒", ex: "Envenomation occurred as soon as the fang pierced the skin.", exCn: "毒牙一刺破皮肤就发生了毒液注入。" },
+    { w: "serpent", pos: "n.", p: "/ˈsɜːpənt/", cn: "蛇（尤指大蛇）", ex: "The serpent slid silently into the tall grass.", exCn: "那条蛇悄无声息地滑进高草丛。" },
+    { w: "cobra", pos: "n.", p: "/ˈkəʊbrə/", cn: "眼镜蛇", ex: "A cobra can spread its hood when it feels threatened.", exCn: "眼镜蛇受到威胁时会展开颈部皮褶。" },
+    { w: "scorpion", pos: "n.", p: "/ˈskɔːpiən/", cn: "蝎子", ex: "A scorpion stung the camper on the hand.", exCn: "一只蝎子螫了露营者的手。" }
   ],
   vocabArticle: {
-    title: "A Magnetism Exhibition（一场磁性展览）",
-    titleCn: "一场磁性展览",
+    title: "A Visit to the Venom Lab（参观毒液实验室）",
+    titleCn: "参观毒液实验室",
     paras: [
       {
-        en: "At the science museum, Mei stared at a black rock labelled lodestone. The guide said it was magnetite, and that its strange pull had once guided sailors. She learned that this property is called magnetism: every magnet has a north pole and a south pole, and a compass needle is really just a small dipole. When two north ends meet, repulsion pushes them apart. The guide measured the sample's strength in tesla and showed how a magnetic field bends iron filings into curves.",
-        cn: "在科学博物馆里，梅盯着一块标着天然磁石的黑色石头。导游说它是磁铁矿，它奇异的吸力曾为水手指引方向。她了解到这种特性叫作磁性：每块磁铁都有北极和南极，而指南针的指针其实只是一个小小的偶极子。当两个北极相遇时，斥力会把它们推开。导游用特斯拉测量了样品的强度，并展示磁场如何把铁屑弯成曲线。"
+        en: "At the wildlife centre, Dr Rao explained that a poison and a venom are not the same thing. A poisonous frog may carry toxin on its skin, but a venomous cobra must inject its secretion through a hollow fang. One careless bite or sting can puncture the skin and cause envenomation within seconds. A serpent such as the cobra, and a scorpion with its tail, both rely on this method to defend themselves.",
+        cn: "在野生动物中心，拉奥博士解释说，毒物与毒液并不是一回事。有毒的青蛙可能皮肤上带有毒素，但有毒液的眼镜蛇必须通过中空的毒牙注入其分泌物。一次不小心被咬或被螫就可能刺破皮肤，并在几秒内造成毒液注入。像眼镜蛇这样的蛇，以及用尾巴作武器的蝎子，都依靠这种方式保护自己。"
       },
       {
-        en: "The next display explained why materials differ. In ferromagnetic iron, each domain acts like a miniature magnet, and the alignment left behind is remanence. A paramagnetic metal responds only faintly, while a diamagnetic one is gently pushed away. The guide wrote susceptibility on the board, then added coercivity and hysteresis to describe how a material keeps or loses its pull. She ended with two engineering choices: ferrite for cheap transformer cores, neodymium for the strongest permanent magnets.",
-        cn: "下一个展区解释了材料为何各不相同。在铁磁性铁中，每个磁畴都像一块微型磁铁，留下的排列方向就是剩磁。顺磁性金属只会微弱响应，而抗磁性金属则被轻轻推开。导游在黑板上写下磁化率，又添上矫顽力和磁滞，用来描述材料如何保持或失去吸力。她最后给出两种工程选择：用铁氧体做便宜的变压器磁芯，用钕制造最强的永磁体。"
+        en: "The chemical mixture is complex. A neurotoxin may paralyse the nerves and lead to paralysis, while a haemotoxin breaks red cells and a cytotoxin causes necrosis. Some venoms include a peptide that acts as a coagulant, and others trigger haemolysis, swelling and inflammation. Such a lethal blend can prove fatal if the victim receives no treatment.",
+        cn: "这种化学混合物十分复杂。神经毒素可能使神经麻痹并导致瘫痪，血液毒素破坏红细胞，细胞毒素则造成坏死。有些毒液含有起凝血剂作用的肽，另一些则引发溶血、肿胀和炎症。如果受害者得不到治疗，这种致命的混合物可能被证明是致命的。"
       },
       {
-        en: "In the workshop, a current ran through a copper coil, and winding it into a solenoid made the field much stronger. That electromagnet could be switched on and off at will. The demonstrator used it to magnetize a steel bar, then showed a magnetometer reading the field and a gyroscope holding its direction. Above the track, a small model demonstrated magnetic levitation: the train floated free of friction. Mei realised that the same invisible force could both lift a train and steer a ship.",
-        cn: "在工作室里，电流流过一根铜线圈，把它绕成螺线管后磁场强得多。那块电磁铁可以随意开关。演示员用它使钢条磁化，接着展示磁力计读取磁场、陀螺仪保持方向。轨道上方的一个小模型演示了磁悬浮：列车无摩擦地漂浮着。梅意识到，同一种看不见的力量既能托起列车，也能为轮船导航。"
+        en: "Many dangerous species give a clear warning before they strike. Some snakes display aposematic colours to warn predators away, and a cobra raises its hood. This honest signal saves energy, because producing venom is costly and no animal wants a fight that could be fatal.",
+        cn: "许多危险物种在出击前会给出明确的警告。有些蛇展示警戒色把捕食者吓走，眼镜蛇则竖起颈部皮褶。这种诚实的信号节省了能量，因为制造毒液代价高昂，而没有动物愿意打一场可能致命的架。"
       },
       {
-        en: "On the last screen, the Earth spun slowly. Its core drives a geomagnetic field that stretches into space as the magnetosphere, deflecting particles from the Sun. Where those particles enter the atmosphere near the poles, they ignite the aurora. The scientist warned that this flux changes over centuries, so old charts must be replaced. Walking home, Mei passed a fridge magnet and smiled: from a tiny clip to the planet's shield, the pattern was the same.",
-        cn: "在最后一块屏幕上，地球缓缓旋转。它的地核驱动地磁场，延伸至太空形成磁层，使来自太阳的粒子偏转。当这些粒子在两极附近进入大气层时，便点燃了极光。科学家提醒说，这种磁通量会在数百年间变化，因此旧海图必须更换。回家的路上，梅经过一块冰箱贴，会心一笑：从小小的夹子到这颗星球的屏障，规律都是一样的。"
+        en: "Fortunately, an antivenom can save a life. Doctors inject a small dose into a patient so that antibodies neutralise the poison before swelling or paralysis spreads. Thanks to such treatment, a bite that was once fatal need not be fatal today.",
+        cn: "幸运的是，抗毒血清可以拯救生命。医生给病人注射小剂量血清，使抗体在肿胀或麻痹扩散之前将毒物抵消。多亏这种疗法，曾经致命的咬伤如今未必致命。"
       }
     ]
   },
   grammar: [
     {
-      q: "___ the remarkable progress in materials science, the basic principles of magnetism were grasped centuries ago.",
+      q: "The students were shown ___ the venom safely without harming the snake.",
       options: [
-        "For all",
-        "Although",
-        "Even though",
-        "However"
+        "how to extract",
+        "how extract",
+        "to how extract",
+        "how extracting"
       ],
       answer: 0,
-      explain: "考点：for all + 名词短语引导让步状语从句，相当于 despite，意为「尽管」。本句空格后是名词短语 the remarkable progress in materials science，并不是完整的主谓结构，因此需要能直接接名词短语的让步表达，For all 正好符合，故选 A，句意为「尽管材料科学取得了显著进步，磁学的基本原理早在几百年前就已被掌握」。B（Although）与 C（Even though）都是引导让步状语从句的连词，后面必须接完整的主谓结构，例如 Although progress has been remarkable...，不能直接跟名词短语；D（However）是副词，意为「然而」，通常作插入语并需与句子用逗号隔开，也不能直接修饰名词短语。归纳辨析：for all + 名词/名词短语 = despite/in spite of + 名词，都可表让步；若其后是从句，则改用 although/though/even though。雅思阅读中 for all 常出现在句首，判断时要先看空格后是词还是句子。"
+      explain: "考点：『疑问词 + 动词不定式』（wh-word + to do）作宾语。动词 show 可接『疑问词 + to do』结构作宾语，how to extract the venom safely 意为『如何安全地提取毒液』，用陈述式的不定式结构，故选 A。B（how extract）缺少不定式符号 to，不符合该结构；C（to how extract）词序颠倒，疑问词必须置于 to 之前；D（how extracting）用动名词，不能与 how 构成这种宾语结构。归纳公式：what / how / when / where / whether + to do 可在句中作主语、宾语或表语，相当于一个名词性从句，如 I don't know what to do 等于 I don't know what I should do。本句为被动语态 sb was shown sth，how to extract... 作保留的直接宾语。"
     },
     {
-      q: "With several key questions ___, the research team turned to a more sensitive magnetometer.",
+      q: "___ snakes are venomous — this one, however, certainly is.",
       options: [
-        "to answer",
-        "answering",
-        "answered",
-        "answer"
+        "Not all",
+        "All",
+        "No",
+        "None"
       ],
       answer: 0,
-      explain: "考点：with 复合结构中动词不定式作宾语补足语，即 with + 宾语 + to do，表示「有……尚待（要）做」，强调动作尚未发生、指向将来。本句意思是「由于还有几个关键问题要解答，研究团队转而使用更灵敏的磁力计」，问题有待解决，故用不定式 to answer，选 A。B（answering）为现在分词，表示主动且正在进行的动作，questions 与 answer 之间是被动关系（问题被解答），且语义上不是「正在解答」，故排除；C（answered）为过去分词，表示被动且已经完成，即「问题已被解答」，这与后面「转而使用更灵敏的磁力计」相矛盾，因为若已解答就无需再测；D（answer）是动词原形，不能直接充当 with 复合结构中的宾语补足语。归纳公式：with + 宾语 + to do（待做，将来）/ doing（主动进行）/ done（被动完成），三者的区别取决于宾语与动词的主动被动关系以及动作发生的时间。"
+      explain: "考点：部分否定。not all / not every / not both 表示『并非全部 / 并非每个 / 并非两者都』，属于部分否定。本句意为『并非所有的蛇都有毒——然而这一条确实有毒』，破折号后的 however 形成转折对比，说明前面应为部分否定，故选 A（Not all）。B（All）表示『所有的蛇都有毒』，与 however 的转折语义相矛盾；C（No snakes are venomous）表示『没有蛇有毒』，与后半句『这一条确实有毒』直接冲突；D（None）作代词时须用 none of the snakes，不能直接修饰名词 snakes。归纳：not 与 all / every / both / each 等连用构成部分否定，意为『并非都……』；完全否定则用 no / none / nobody / nothing，做题时要结合 however、but 等转折词判断是部分否定还是完全否定。"
     }
   ]
 };
