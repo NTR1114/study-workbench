@@ -635,5 +635,11 @@ window.ENGLISH_HISTORY = [
     topic: "Venom, Poison and the Chemistry of Animal Defence（毒液、毒物与动物防御的化学）",
     articleTitle: "Nature's Chemical Weapons: The Science of Venom and Poison",
     words: ["venom","venomous","poison","poisonous","fang","sting","bite","antivenom","neurotoxin","haemotoxin","cytotoxin","aposematic","warning","lethal","fatal","paralysis","paralyse","necrosis","haemolysis","coagulant","peptide","secretion","inject","puncture","swelling","inflammation","envenomation","serpent","cobra","scorpion"]
+  },
+  {
+    date: "2026-12-18",
+    topic: "Electricity, Circuits and the Science of Electrical Power（电、电路与电力科学）",
+    articleTitle: "The Invisible Force That Powers Modern Life",
+    words: ["electricity","electron","charge","voltage","circuit","series","parallel","insulator","resistor","capacitor","silicon","diode","transistor","electrode","anode","cathode","electrolyte","transformer","generator","motor","watt","volt","fuse","switch","wire","cable","alternating","rectify","superconductor","electrostatic"]
   }
 ];
