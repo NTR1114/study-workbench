@@ -641,5 +641,11 @@ window.ENGLISH_HISTORY = [
     topic: "Electricity, Circuits and the Science of Electrical Power（电、电路与电力科学）",
     articleTitle: "The Invisible Force That Powers Modern Life",
     words: ["electricity","electron","charge","voltage","circuit","series","parallel","insulator","resistor","capacitor","silicon","diode","transistor","electrode","anode","cathode","electrolyte","transformer","generator","motor","watt","volt","fuse","switch","wire","cable","alternating","rectify","superconductor","electrostatic"]
+  },
+  {
+    date: "2026-12-19",
+    topic: "Metals, Smelting and the Science of Metallurgy（金属、冶炼与冶金科学）",
+    articleTitle: "Shaped by Fire: The Science of Metals and Metallurgy",
+    words: ["metallurgy","smelt","smelting","iron","steel","copper","bronze","brass","tin","zinc","chromium","nickel","titanium","aluminium","temper","quench","anneal","crucible","ingot","billet","slag","rust","corrosion","oxidize","electroplate","galvanize","ductile","tensile","hardness","molten"]
   }
 ];

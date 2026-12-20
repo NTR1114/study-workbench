@@ -1,137 +1,133 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-12-18",
-  topic: "Electricity, Circuits and the Science of Electrical Power（电、电路与电力科学）",
+  date: "2026-12-19",
+  topic: "Metals, Smelting and the Science of Metallurgy（金属、冶炼与冶金科学）",
   article: {
-    title: "The Invisible Force That Powers Modern Life",
-    titleCn: "驱动现代生活的无形力量",
+    title: "Shaped by Fire: The Science of Metals and Metallurgy",
+    titleCn: "火焰塑造的世界：金属与冶金科学",
     paras: [
       {
-        en: "Electricity is the movement of charge, usually carried by the electron, a particle orbiting an atom. When electrons gather on a surface without flowing, the result is electrostatic force, which can make hair stand on end. A steady flow requires a difference in electrical potential, called voltage and measured in volt. This pressure pushes electrons along a path, as water flows through a pipe. Grasping this invisible flow allowed scientists to design the first practical circuit and transform daily life.",
-        cn: "电是电荷的移动，通常由电子——一种围绕原子运行的粒子——承载。当电子聚集在物体表面而不流动时，就会产生静电作用力，使头发竖立起来。稳定的电流需要电势差，即电压，以伏特计量。这种压力推动电子沿路径运动，就像水流经管道一样。掌握这种不可见的流动，使科学家得以设计出第一个实用的电路，并改变了日常生活。"
+        en: "Human civilisation changed when early smiths learned to smelt copper from rock. Before that, metal was rare, shaped only by patient hammering. Heating ore in a crucible produced a molten liquid that could be poured into a mould and cooled into a useful ingot. Adding tin created bronze, harder than either parent material, and later zinc gave brass its bright colour. Archaeologists call these discoveries metallurgy, a craft that joined chemistry, fire and careful observation.",
+        cn: "当早期铁匠学会从岩石中冶炼铜时，人类文明发生了改变。在此之前，金属十分稀有，只能靠耐心锤打成形。在坩埚中加热矿石会得到一种熔融的液体，它可以浇入模具，冷却后成为有用的铸锭。加入锡便制成了青铜，比两种原料都更坚硬；后来加入锌又赋予了黄铜明亮的颜色。考古学家把这些发现称为冶金术——一门把化学、火与细致观察结合起来的技艺。"
       },
       {
-        en: "A circuit is a closed loop for electrons. A metal wire, bundled into a cable, carries the flow, while an insulator such as rubber prevents leakage. Components may be arranged in series, where charge passes through each in turn, or in parallel, where the flow divides among branches. A resistor limits the flow and a capacitor stores charge for release. A switch opens or closes the path, and a fuse melts if the flow grows too strong, protecting the system.",
-        cn: "电路是电子运行的闭合回路。金属导线（常捆成电缆）输送电流，而橡胶等绝缘体防止漏电。元件可以串联，电荷依次通过每个元件；也可以并联，电流在支路中分流。电阻器限制电流，电容器储存电荷以备释放。开关断开或闭合通路，若电流过强，保险丝会熔断，从而保护整个系统。"
+        en: "Iron transformed tools and weapons because it was abundant, yet early iron was soft and unreliable. Smelting in a furnace removed slag, the waste that floated above the hot liquid. Workers cast the output into a billet, then reheated and hammered it to remove impurities. Steel emerged when carbon was controlled with precision. Quench the heated steel in water and it becomes hard but brittle; temper it gently and toughness returns. Anneal a sheet slowly and its internal strains disappear.",
+        cn: "铁改变了工具和武器，因为它储量丰富，然而早期的铁柔软而不可靠。在熔炉中冶炼除去了熔渣，即漂浮在热液面上的废料。工人把产物铸成钢坯，再加热锤打以去除杂质。当碳得到精确控制时，钢便出现了。把烧红的钢在水中淬火，它会变硬但易碎；温和回火后，韧性又回来了。把薄板缓慢退火，其内部应力就会消失。"
       },
       {
-        en: "Most electricity comes from a generator, which converts mechanical energy into electrical energy. A simple dynamo spins a coil in a magnetic field, inducing a flow of charge. For long journeys, a transformer raises the voltage so less energy is lost as heat, and another lowers it before the power enters homes. Alternating current, which reverses direction many times a second, travels efficiently over distance. Appliances are rated in watt, and a motor turns the flow back into motion.",
-        cn: "大多数电力来自发电机，发电机把机械能转化为电能。简单的发电机在磁场中旋转线圈，感应出电荷流动。远距离输送时，变压器升高电压以减少以热形式损耗的能量，另一台变压器在电力进入家庭前将其降低。交流电每秒多次改变方向，能高效地远距离传输。电器的额定功率以瓦特计，电动机则把电流重新转化为机械运动。"
+        en: "Modern metallurgy engineers design alloys for exact demands. Chromium added to steel resists stains, while nickel improves toughness at low temperatures. Titanium offers remarkable strength, and aluminium keeps aircraft light because it is easy to shape. A material's hardness measures resistance to scratching, whereas tensile strength describes the pull it can bear before breaking. A ductile metal bends rather than snaps. Yet most metals oxidize when exposed to air; iron develops rust, a flaking layer that slowly destroys the surface.",
+        cn: "现代冶金工程师为精确的需求设计合金。加入铬的钢能抗污，镍则提高低温下的韧性。钛具有惊人的强度，而铝使飞行器保持轻盈，因为它易于成形。材料的硬度衡量其抗刮擦能力，抗拉强度描述它在断裂前能承受的拉力。延展性好的金属会弯曲而非折断。然而大多数金属暴露在空气中都会氧化；铁会生锈，那层剥落的锈蚀物会慢慢破坏表面。"
       },
       {
-        en: "Modern electronics rely on silicon, which controls the flow with precision. A diode permits charge in one direction only, so it can rectify alternating current into a steady flow. A transistor acts as a switch, making computers possible. In a cell, reactions at each electrode create a voltage: the anode releases electrons and the cathode accepts them, while an electrolyte carries charge between them. Researchers dream of a superconductor that conducts with no resistance at low temperatures, promising lossless power.",
-        cn: "现代电子学依赖硅，它能精准地控制电流。二极管只允许电荷朝一个方向通过，因此可把交流电整流为稳定的电流。晶体管充当开关，使计算机成为可能。在电池中，各电极上的反应产生电压：阳极释放电子，阴极接受电子，而电解质在两者之间输送电荷。研究人员梦想有一种超导体，在低温下导电毫无损耗，从而实现无损耗的电力传输。"
+        en: "Protecting a surface is as important as shaping it. Galvanize a sheet by dipping it in zinc, and electroplate a component with a thin film of chromium; both block corrosion before it starts. In the foundry, refined metal is poured again, while the blacksmith still relies on hammer and eye. Forging remains vital where safety matters most. Researchers now refine scrap into new stock, cutting waste and energy use. The old craft has become a precise science.",
+        cn: "保护表面与塑造形状同样重要。把板材浸入锌中镀锌，或给零件电镀一层薄铬膜，都能在腐蚀开始之前加以阻断。在铸造厂，精炼后的金属被再次浇铸，而铁匠依然依靠锤子与眼力。在安全至关重要的地方，锻造仍然不可或缺。研究人员如今把废金属提炼成新原料，减少浪费与能源消耗。古老的手艺已经成为一门精确的科学。"
       }
     ],
     glossary: [
-      { w: "electricity", pos: "n.", p: "/ɪˌlekˈtrɪsəti/", cn: "电；电力" },
-      { w: "charge", pos: "n./v.", p: "/tʃɑːdʒ/", cn: "电荷；充电；收费" },
-      { w: "electron", pos: "n.", p: "/ɪˈlektrɒn/", cn: "电子" },
-      { w: "electrostatic", pos: "adj.", p: "/ɪˌlektrəʊˈstætɪk/", cn: "静电的" },
-      { w: "voltage", pos: "n.", p: "/ˈvəʊltɪdʒ/", cn: "电压" },
-      { w: "volt", pos: "n.", p: "/vəʊlt/", cn: "伏特（电压单位）" },
-      { w: "circuit", pos: "n.", p: "/ˈsɜːkɪt/", cn: "电路；回路" },
-      { w: "wire", pos: "n.", p: "/ˈwaɪə(r)/", cn: "导线；金属丝" },
-      { w: "cable", pos: "n.", p: "/ˈkeɪbl/", cn: "电缆；缆线" },
-      { w: "insulator", pos: "n.", p: "/ˈɪnsjuleɪtə(r)/", cn: "绝缘体" },
-      { w: "series", pos: "n.", p: "/ˈsɪəriːz/", cn: "串联；系列" },
-      { w: "parallel", pos: "adj./n.", p: "/ˈpærəlel/", cn: "并联的；平行的" },
-      { w: "resistor", pos: "n.", p: "/rɪˈzɪstə(r)/", cn: "电阻器" },
-      { w: "capacitor", pos: "n.", p: "/kəˈpæsɪtə(r)/", cn: "电容器" },
-      { w: "switch", pos: "n./v.", p: "/swɪtʃ/", cn: "开关；切换" },
-      { w: "fuse", pos: "n.", p: "/fjuːz/", cn: "保险丝；熔丝" },
-      { w: "generator", pos: "n.", p: "/ˈdʒenəreɪtə(r)/", cn: "发电机" },
-      { w: "transformer", pos: "n.", p: "/trænsˈfɔːmə(r)/", cn: "变压器" },
-      { w: "alternating", pos: "adj.", p: "/ɔːlˈtɜːnətɪŋ/", cn: "交流电的；交替的" },
-      { w: "watt", pos: "n.", p: "/wɒt/", cn: "瓦特（功率单位）" },
-      { w: "motor", pos: "n.", p: "/ˈməʊtə(r)/", cn: "电动机；马达" },
-      { w: "silicon", pos: "n.", p: "/ˈsɪlɪkən/", cn: "硅" },
-      { w: "diode", pos: "n.", p: "/ˈdaɪəʊd/", cn: "二极管" },
-      { w: "rectify", pos: "v.", p: "/ˈrektɪfaɪ/", cn: "整流；纠正" },
-      { w: "transistor", pos: "n.", p: "/trænˈzɪstə(r)/", cn: "晶体管" },
-      { w: "electrode", pos: "n.", p: "/ɪˈlektrəʊd/", cn: "电极" },
-      { w: "anode", pos: "n.", p: "/ˈænəʊd/", cn: "阳极；正极" },
-      { w: "cathode", pos: "n.", p: "/ˈkæθəʊd/", cn: "阴极；负极" },
-      { w: "electrolyte", pos: "n.", p: "/ɪˈlektrəlaɪt/", cn: "电解质" },
-      { w: "superconductor", pos: "n.", p: "/ˌsuːpəkənˈdʌktə(r)/", cn: "超导体" }
+      { w: "metallurgy", pos: "n.", p: "/ˈmetəlɜːdʒi/", cn: "冶金学；冶金术" },
+      { w: "smelt", pos: "v.", p: "/smelt/", cn: "冶炼；熔炼" },
+      { w: "smelting", pos: "n.", p: "/ˈsmeltɪŋ/", cn: "冶炼；熔炼过程" },
+      { w: "steel", pos: "n.", p: "/stiːl/", cn: "钢；钢铁" },
+      { w: "bronze", pos: "n.", p: "/brɒnz/", cn: "青铜" },
+      { w: "brass", pos: "n.", p: "/brɑːs/", cn: "黄铜" },
+      { w: "chromium", pos: "n.", p: "/ˈkrəʊmiəm/", cn: "铬" },
+      { w: "nickel", pos: "n.", p: "/ˈnɪkl/", cn: "镍" },
+      { w: "titanium", pos: "n.", p: "/tɪˈteɪniəm/", cn: "钛" },
+      { w: "aluminium", pos: "n.", p: "/ˌæljuːˈmɪniəm/", cn: "铝" },
+      { w: "temper", pos: "v.", p: "/ˈtempə(r)/", cn: "回火；使缓和" },
+      { w: "quench", pos: "v.", p: "/kwentʃ/", cn: "淬火；熄灭" },
+      { w: "anneal", pos: "v.", p: "/əˈniːl/", cn: "退火" },
+      { w: "crucible", pos: "n.", p: "/ˈkruːsɪbl/", cn: "坩埚" },
+      { w: "ingot", pos: "n.", p: "/ˈɪŋɡət/", cn: "铸锭；锭块" },
+      { w: "billet", pos: "n.", p: "/ˈbɪlɪt/", cn: "钢坯；坯料" },
+      { w: "slag", pos: "n.", p: "/slæɡ/", cn: "熔渣；矿渣" },
+      { w: "rust", pos: "n./v.", p: "/rʌst/", cn: "铁锈；生锈" },
+      { w: "corrosion", pos: "n.", p: "/kəˈrəʊʒn/", cn: "腐蚀；侵蚀" },
+      { w: "oxidize", pos: "v.", p: "/ˈɒksɪdaɪz/", cn: "氧化" },
+      { w: "electroplate", pos: "v.", p: "/ɪˈlektrəpleɪt/", cn: "电镀" },
+      { w: "galvanize", pos: "v.", p: "/ˈɡælvənaɪz/", cn: "镀锌；激励" },
+      { w: "ductile", pos: "adj.", p: "/ˈdʌktaɪl/", cn: "有延展性的；可锻的" },
+      { w: "tensile", pos: "adj.", p: "/ˈtensail/", cn: "拉伸的；抗张的" },
+      { w: "hardness", pos: "n.", p: "/ˈhɑːdnəs/", cn: "硬度" },
+      { w: "molten", pos: "adj.", p: "/ˈməʊltən/", cn: "熔融的；熔化的" }
     ]
   },
   words: [
-    { w: "electricity", pos: "n.", p: "/ɪˌlekˈtrɪsəti/", cn: "电；电力", ex: "We cannot imagine modern life without electricity.", exCn: "我们无法想象没有电的现代生活。" },
-    { w: "electron", pos: "n.", p: "/ɪˈlektrɒn/", cn: "电子", ex: "Each electron carries a tiny negative charge.", exCn: "每个电子都带有一个微小的负电荷。" },
-    { w: "charge", pos: "n./v.", p: "/tʃɑːdʒ/", cn: "电荷；充电；收费", ex: "The charge flows through the metal wire.", exCn: "电荷流经金属导线。" },
-    { w: "voltage", pos: "n.", p: "/ˈvəʊltɪdʒ/", cn: "电压", ex: "A transformer changes the voltage before the power enters a house.", exCn: "变压器在电力进入住宅之前改变电压。" },
-    { w: "circuit", pos: "n.", p: "/ˈsɜːkɪt/", cn: "电路；回路", ex: "The circuit was broken when the switch was opened.", exCn: "开关断开时，电路就中断了。" },
-    { w: "series", pos: "n.", p: "/ˈsɪəriːz/", cn: "串联；系列", ex: "The bulbs were connected in series along the wire.", exCn: "这些灯泡沿导线串联连接。" },
-    { w: "parallel", pos: "adj./n.", p: "/ˈpærəlel/", cn: "并联的；平行的", ex: "The two lamps were wired in parallel.", exCn: "这两盏灯是并联接线的。" },
-    { w: "insulator", pos: "n.", p: "/ˈɪnsjuleɪtə(r)/", cn: "绝缘体", ex: "Rubber acts as an insulator around the copper wire.", exCn: "橡胶在铜导线外充当绝缘体。" },
-    { w: "resistor", pos: "n.", p: "/rɪˈzɪstə(r)/", cn: "电阻器", ex: "A resistor limits the amount of charge that passes.", exCn: "电阻器限制通过的电荷量。" },
-    { w: "capacitor", pos: "n.", p: "/kəˈpæsɪtə(r)/", cn: "电容器", ex: "The capacitor released its stored charge slowly.", exCn: "电容器缓慢释放其储存的电荷。" },
-    { w: "silicon", pos: "n.", p: "/ˈsɪlɪkən/", cn: "硅", ex: "Most computer chips are made from silicon.", exCn: "大多数计算机芯片由硅制成。" },
-    { w: "diode", pos: "n.", p: "/ˈdaɪəʊd/", cn: "二极管", ex: "A diode allows charge to travel in only one direction.", exCn: "二极管只允许电荷朝一个方向流动。" },
-    { w: "transistor", pos: "n.", p: "/trænˈzɪstə(r)/", cn: "晶体管", ex: "A tiny transistor can switch a current many times a second.", exCn: "一个微小的晶体管每秒能多次切换电流。" },
-    { w: "electrode", pos: "n.", p: "/ɪˈlektrəʊd/", cn: "电极", ex: "Each electrode was dipped into the liquid.", exCn: "每个电极都浸入液体中。" },
-    { w: "anode", pos: "n.", p: "/ˈænəʊd/", cn: "阳极；正极", ex: "The anode releases electrons during the reaction.", exCn: "反应过程中阳极释放电子。" },
-    { w: "cathode", pos: "n.", p: "/ˈkæθəʊd/", cn: "阴极；负极", ex: "The cathode attracts positive particles.", exCn: "阴极吸引带正电的粒子。" },
-    { w: "electrolyte", pos: "n.", p: "/ɪˈlektrəlaɪt/", cn: "电解质", ex: "The electrolyte carries charge between the two electrodes.", exCn: "电解质在两个电极之间输送电荷。" },
-    { w: "transformer", pos: "n.", p: "/trænsˈfɔːmə(r)/", cn: "变压器", ex: "A transformer raises the voltage for long-distance transmission.", exCn: "变压器为远距离输送提高电压。" },
-    { w: "generator", pos: "n.", p: "/ˈdʒenəreɪtə(r)/", cn: "发电机", ex: "The generator converts mechanical energy into electricity.", exCn: "这台发电机把机械能转化为电能。" },
-    { w: "motor", pos: "n.", p: "/ˈməʊtə(r)/", cn: "电动机；马达", ex: "The motor turns electrical energy into movement.", exCn: "电动机把电能转化为运动。" },
-    { w: "watt", pos: "n.", p: "/wɒt/", cn: "瓦特（功率单位）", ex: "One watt is the standard unit of power.", exCn: "一瓦特是功率的标准单位。" },
-    { w: "volt", pos: "n.", p: "/vəʊlt/", cn: "伏特（电压单位）", ex: "One volt drives a small current through the wire.", exCn: "一伏特驱动一股小电流通过导线。" },
-    { w: "fuse", pos: "n.", p: "/fjuːz/", cn: "保险丝；熔丝", ex: "The fuse melted before the wire could overheat.", exCn: "在导线过热之前，保险丝熔断了。" },
-    { w: "switch", pos: "n./v.", p: "/swɪtʃ/", cn: "开关；切换", ex: "He flipped the switch to turn the machine on.", exCn: "他拨动开关把机器打开。" },
-    { w: "wire", pos: "n.", p: "/ˈwaɪə(r)/", cn: "导线；金属丝", ex: "A thin copper wire carried the charge.", exCn: "一根细铜导线输送着电荷。" },
-    { w: "cable", pos: "n.", p: "/ˈkeɪbl/", cn: "电缆；缆线", ex: "The thick cable connects the generator to the town.", exCn: "粗电缆把发电机与城镇连接起来。" },
-    { w: "alternating", pos: "adj.", p: "/ɔːlˈtɜːnətɪŋ/", cn: "交流电的；交替的", ex: "The alternating supply reverses direction repeatedly.", exCn: "交流电源反复改变方向。" },
-    { w: "rectify", pos: "v.", p: "/ˈrektɪfaɪ/", cn: "整流；纠正", ex: "A diode can rectify an alternating flow.", exCn: "二极管可以把交变的电流整流。" },
-    { w: "superconductor", pos: "n.", p: "/ˌsuːpəkənˈdʌktə(r)/", cn: "超导体", ex: "A superconductor loses no energy as heat.", exCn: "超导体不会以热的形式损耗能量。" },
-    { w: "electrostatic", pos: "adj.", p: "/ɪˌlektrəʊˈstætɪk/", cn: "静电的", ex: "The electrostatic force made the hairs stand up.", exCn: "静电力使毛发竖了起来。" }
+    { w: "metallurgy", pos: "n.", p: "/ˈmetəlɜːdʒi/", cn: "冶金学；冶金术", ex: "The museum has a hall devoted to the history of metallurgy.", exCn: "博物馆里有一个专门展示冶金史的展厅。" },
+    { w: "smelt", pos: "v.", p: "/smelt/", cn: "冶炼；熔炼", ex: "Workers smelt the rock to extract the useful metal.", exCn: "工人们熔炼矿石以提取有用的金属。" },
+    { w: "smelting", pos: "n.", p: "/ˈsmeltɪŋ/", cn: "冶炼；熔炼过程", ex: "The smelting of iron changed ancient warfare.", exCn: "铁的冶炼改变了古代的战争方式。" },
+    { w: "iron", pos: "n.", p: "/ˈaɪən/", cn: "铁", ex: "The blacksmith hammered the iron while it was still hot.", exCn: "铁匠趁铁还热时把它锤打成形。" },
+    { w: "steel", pos: "n.", p: "/stiːl/", cn: "钢；钢铁", ex: "Workers cool the steel slowly to avoid cracks.", exCn: "工人们缓慢冷却钢以避免裂纹。" },
+    { w: "copper", pos: "n.", p: "/ˈkɒpə(r)/", cn: "铜", ex: "Ancient tools were often made of copper.", exCn: "古代工具常由铜制成。" },
+    { w: "bronze", pos: "n.", p: "/brɒnz/", cn: "青铜", ex: "A bronze statue stood in the centre of the square.", exCn: "广场中央矗立着一尊青铜雕像。" },
+    { w: "brass", pos: "n.", p: "/brɑːs/", cn: "黄铜", ex: "The old door handles were polished brass.", exCn: "那些旧门把手是擦亮的黄铜做的。" },
+    { w: "tin", pos: "n.", p: "/tɪn/", cn: "锡", ex: "A little tin makes copper much harder.", exCn: "加一点锡能使铜坚硬得多。" },
+    { w: "zinc", pos: "n.", p: "/zɪŋk/", cn: "锌", ex: "A coating of zinc protects the sheet from rain.", exCn: "一层锌涂层保护板材免受雨水侵蚀。" },
+    { w: "chromium", pos: "n.", p: "/ˈkrəʊmiəm/", cn: "铬", ex: "The finish contains chromium to prevent stains.", exCn: "这层镀层含铬，可以防污。" },
+    { w: "nickel", pos: "n.", p: "/ˈnɪkl/", cn: "镍", ex: "Engineers add nickel to improve low-temperature strength.", exCn: "工程师加入镍以提高低温强度。" },
+    { w: "titanium", pos: "n.", p: "/tɪˈteɪniəm/", cn: "钛", ex: "Aircraft makers prize titanium for its light strength.", exCn: "飞机制造商看重钛的轻质高强。" },
+    { w: "aluminium", pos: "n.", p: "/ˌæljuːˈmɪniəm/", cn: "铝", ex: "Cans are made from aluminium because it is light.", exCn: "易拉罐由铝制成，因为它很轻。" },
+    { w: "temper", pos: "v.", p: "/ˈtempə(r)/", cn: "回火；使缓和", ex: "They temper the heated steel to restore its toughness.", exCn: "他们对加热后的钢进行回火以恢复韧性。" },
+    { w: "quench", pos: "v.", p: "/kwentʃ/", cn: "淬火；熄灭", ex: "Smiths quench the red metal in cold water.", exCn: "铁匠把烧红的金属浸入冷水中淬火。" },
+    { w: "anneal", pos: "v.", p: "/əˈniːl/", cn: "退火", ex: "Technicians anneal the glass to release internal stress.", exCn: "技术人员对玻璃进行退火以消除内应力。" },
+    { w: "crucible", pos: "n.", p: "/ˈkruːsɪbl/", cn: "坩埚", ex: "The molten copper was poured from a clay crucible.", exCn: "熔化的铜从陶制坩埚中倒出。" },
+    { w: "ingot", pos: "n.", p: "/ˈɪŋɡət/", cn: "铸锭；锭块", ex: "Each ingot was cooled before it left the foundry.", exCn: "每块铸锭在离开铸造厂前都要冷却。" },
+    { w: "billet", pos: "n.", p: "/ˈbɪlɪt/", cn: "钢坯；坯料", ex: "A heated billet was rolled into a thin sheet.", exCn: "加热的钢坯被轧成薄板。" },
+    { w: "slag", pos: "n.", p: "/slæɡ/", cn: "熔渣；矿渣", ex: "The slag was skimmed from the surface of the melt.", exCn: "熔渣从熔融物的表面被撇去。" },
+    { w: "rust", pos: "n./v.", p: "/rʌst/", cn: "铁锈；生锈", ex: "Rain caused rust to spread across the old gate.", exCn: "雨水使铁锈在旧门上蔓延。" },
+    { w: "corrosion", pos: "n.", p: "/kəˈrəʊʒn/", cn: "腐蚀；侵蚀", ex: "A thin coating can prevent corrosion for years.", exCn: "一层薄薄的涂层可以防腐蚀多年。" },
+    { w: "oxidize", pos: "v.", p: "/ˈɒksɪdaɪz/", cn: "氧化", ex: "Iron will oxidize quickly in a damp climate.", exCn: "铁在潮湿气候中会很快氧化。" },
+    { w: "electroplate", pos: "v.", p: "/ɪˈlektrəpleɪt/", cn: "电镀", ex: "They electroplate the part with a thin layer of chromium.", exCn: "他们给零件镀上一层薄薄的铬。" },
+    { w: "galvanize", pos: "v.", p: "/ˈɡælvənaɪz/", cn: "镀锌；激励", ex: "Factory workers galvanize the sheets before painting them.", exCn: "工厂工人在喷漆前给板材镀锌。" },
+    { w: "ductile", pos: "adj.", p: "/ˈdʌktaɪl/", cn: "有延展性的；可锻的", ex: "A ductile wire can be bent without breaking.", exCn: "有延展性的金属丝可以弯曲而不断裂。" },
+    { w: "tensile", pos: "adj.", p: "/ˈtensail/", cn: "拉伸的；抗张的", ex: "Engineers measure the tensile strength of each sample.", exCn: "工程师测量每个样本的抗拉强度。" },
+    { w: "hardness", pos: "n.", p: "/ˈhɑːdnəs/", cn: "硬度", ex: "The hardness of a metal determines its everyday use.", exCn: "金属的硬度决定它的日常用途。" },
+    { w: "molten", pos: "adj.", p: "/ˈməʊltən/", cn: "熔融的；熔化的", ex: "The molten alloy glowed inside the dark furnace.", exCn: "熔融的合金在黑暗的熔炉内发出光芒。" }
   ],
   vocabArticle: {
-    title: "A Day at the Electricity Lab（参观电力实验室）",
-    titleCn: "参观电力实验室",
+    title: "Lin Visits the Metal Museum（林参观金属博物馆）",
+    titleCn: "林参观金属博物馆",
     paras: [
       {
-        en: "At the science museum, Mei learned that electricity is the flow of charge. The guide explained that a single electron circles an atom, and when many gather on a surface, electrostatic force can lift a strand of hair. She watched a meter measure voltage in volt and saw how a simple circuit lights a bulb.",
-        cn: "在科学馆里，梅了解到电就是电荷的流动。讲解员解释说，单个电子围绕原子运行，当许多电子聚集在物体表面时，静电力就能把一缕头发吸起来。她看着仪表以伏特为单位测量电压，并观察到简单电路如何点亮灯泡。"
+        en: "At the museum, Lin watched an old smith work. The guide explained that metallurgy began when someone put copper into a crucible and made it molten. A little tin turned the copper into bronze; zinc turned it into brass. Later, workers learned to smelt iron in a larger fire. The smelting process separated useful metal from waste rock, and the hot liquid was poured into a mould to form an ingot.",
+        cn: "在博物馆里，林望着一位老铁匠干活。讲解员说，冶金术始于某人把铜放进坩埚，使其成为熔融状态。加一点锡，铜就变成了青铜；加锌则变成黄铜。后来，人们学会了在更大的火中冶炼铁。冶炼过程把有用的金属从废石中分离出来，热液被倒入模具，形成铸锭。"
       },
       {
-        en: "Next came the workshop. A copper wire ran through a plastic cable, and an insulator kept the flow safely inside. The tutor showed a resistor that slows the current, a capacitor that holds charge, and a switch that breaks the path. Two lamps in series glowed dimly, while others in parallel stayed bright until a fuse melted.",
-        cn: "接下来是工作坊。一根铜导线穿在塑料电缆中，绝缘体把电流安全地限制在内部。导师展示了一个减慢电流的电阻器、一个储存电荷的电容器，以及一个切断通路的开关。串联的两盏灯发出暗淡的光，而并联的灯一直明亮，直到保险丝熔断。"
+        en: "In the next room, a heavy billet lay beside the furnace. The tutor said that steel begins as iron with carefully controlled carbon. To harden it, workers quench the red bar in cold water, then temper it over a gentle flame. If a sheet becomes too stressed, they anneal it slowly. The result is a material whose hardness can be measured, whose tensile strength can be tested, and whose ductile nature lets it bend without breaking.",
+        cn: "隔壁房间里，一块沉重的钢坯放在熔炉旁。导师说，钢始于含有精确控制碳量的铁。为了硬化，工人在冷水中淬火烧红的钢条，然后在文火上回火。如果薄板应力过大，就缓慢退火。这样得到的材料，其硬度可以测量，抗拉强度可以测试，而延展性使它弯曲而不折断。"
       },
       {
-        en: "In the power hall, a generator turned motion into energy. A transformer raised the voltage for the long trip across fields, carrying alternating power to the town. A label read sixty watt on a small motor. The guide pointed to a chip of silicon, where a diode and a transistor control the flow with amazing speed.",
-        cn: "在电力大厅里，一台发电机把运动转化为能量。变压器为跨越田野的长途输送升高电压，把交流电力送往城镇。一台小电动机的标签上写着六十瓦。讲解员指向一块硅芯片，其中的二极管和晶体管以惊人的速度控制着电流。"
+        en: "Chromium, nickel and titanium were displayed like treasures. Chromium keeps steel bright; nickel helps it survive cold; titanium gives aircraft strength without much weight. Aluminium, light and easy to shape, is used in everything from cans to trains. Yet even these materials react with air. When iron begins to oxidize, rust appears, and corrosion spreads until the surface is weakened.",
+        cn: "铬、镍和钛像珍宝一样陈列着。铬使钢保持光亮，镍帮助它在寒冷中坚韧，钛为飞行器提供强度却不增加太多重量。铝轻便易成形，从易拉罐到火车都有应用。然而，就连这些材料也会与空气反应。铁一旦开始氧化，锈就会出现，腐蚀蔓延，直至表面被削弱。"
       },
       {
-        en: "Finally, Mei saw a battery cut open. At each electrode a reaction occurred: the anode gave up electrons and the cathode took them in, with an electrolyte carrying charge between them. A small bridge can rectify an alternating flow into a steady one. Beyond the glass stood a sample superconductor, cooled until it conducted without loss. Mei left convinced that the invisible force could be understood, measured and mastered.",
-        cn: "最后，梅看到了一个剖开的电池。每个电极上都发生反应：阳极放出电子，阴极吸收电子，电解质在两者之间输送电荷。一座小型电桥可以把交变电流整流成稳定电流。玻璃柜里陈列着一段超导体样品，它被冷却到导电毫无损耗。梅离开时坚信，这种看不见的力量能够被理解、测量和掌控。"
+        en: "The final exhibit showed how protection works. To galvanize a sheet, it is dipped in zinc; to electroplate a small part, a thin layer of chromium is added electrically. Slag, once treated as useless, is now reused in roads. Lin realized that metallurgy is not only about furnaces and fire: it is about understanding change, measuring hardness, and choosing the right material for a safer world.",
+        cn: "最后的展品展示了保护的方法。要给板材镀锌，就把它浸入锌中；要给小零件电镀，就用通电的方法镀上一层铬。曾经被视为无用的熔渣，如今被重新用于道路建设。林意识到，冶金术不只是熔炉与火：它关乎理解变化、测量硬度，以及为更安全的世界选择合适的材料。"
       }
     ]
   },
   grammar: [
     {
-      q: "The engineer packed a spare fuse in his toolkit ___ the circuit should fail during the test.",
+      q: "The longer the alloy is heated, ___ it becomes.",
       options: [
-        "in case",
-        "even though",
-        "as though",
-        "provided that"
+        "the softer",
+        "the more soft",
+        "softer",
+        "the softest"
       ],
       answer: 0,
-      explain: "考点：in case 引导目的状语从句，表示『以防、万一』。in case 后的从句常用一般现在时表示将来，在英式英语中也常用 should + 动词原形（should 可译为『万一』），本题 the circuit should fail 正是这一用法，意为『带上备用保险丝，以防测试中电路出故障』，故选 A（in case）。B（even though）引导让步状语从句，意为『即使』，放入句中变成『即使电路出故障就带上保险丝』，逻辑不通；C（as though）意为『仿佛、好像』，通常接虚拟语气表示与主句事实相反的比较，此处并无比喻含义；D（provided that）意为『只要』，引导真实条件从句，一般接现在时，且语义与『预先防备』相反。归纳：in case + 主语 + (should) do / 一般现在时，强调为某种可能性提前做准备；注意与 lest（也表『以防』，从句用 (should) do，语气更正式）及 so that（以便／以至于）在语义和结构上的区别。"
+      explain: "考点：the + 比较级..., the + 比较级... 关联结构，表示『越……，就越……』。前半句 The longer the alloy is heated 是条件部分，后半句必须用 the + 比较级 与之呼应，说明随之产生的结果，故选 A（the softer），意为『合金加热时间越长，它就变得越软』。B（the more soft）错误：soft 是单音节形容词，比较级是 softer，不能借用 more 构成；只有多音节形容词（如 more durable）才用 more，而且该结构两个分句通常都要带 the。C（softer）虽是比较级，但缺少与之配对的定冠词 the，无法构成『越……越……』的固定结构；若理解成普通比较句，则与前面的条件失去呼应。D（the softest）是最高级，用于三者及以上的比较，而题干表达的是程度随条件递增的联动关系，并非在群体中挑出最软的一个。归纳：The + 比较级 + 主语 + 谓语, the + 比较级 + 主语 + 谓语；若主句为将来时，从句常用一般现在时表将来，例如 The more you practise, the more confident you will become."
     },
     {
-      q: "Of the two circuits, the parallel one is ___ and safer to repair.",
+      q: "The alloy ___ composition includes chromium is widely used in surgical instruments.",
       options: [
-        "the more reliable",
-        "more reliable",
-        "the most reliable",
-        "most reliable"
+        "whose",
+        "which",
+        "that",
+        "what"
       ],
       answer: 0,
-      explain: "考点：两者比较用『the + 比较级 + of the two』结构。题干中 Of the two circuits 明确限定为两者之间的比较，因此必须用比较级而非最高级，据此排除 C（the most reliable）和 D（most reliable），最高级用于三者及以上的比较。当比较级后带有 of the two / of the two + 复数名词这类表示范围的状语时，比较级前须加定冠词 the，表示『两者中较……的那一个』，故选 A（the more reliable）。B（more reliable）虽有比较级但缺少定冠词 the，在 of the two 结构中不完整。句中并列的 safer 也是比较级，进一步印证此处是比较级语境：the more reliable and safer to repair 意为『更可靠、也更便于维修的那一个』。归纳：(1) 三者及以上比较用 the most + 形容词原级；(2) 两者比较用 the + 比较级，若有 of the two 范围状语，the 不可省略；(3) much / far / by far / a little 等可用于修饰比较级程度，但不能替代该结构中的定冠词。"
+      explain: "考点：定语从句中关系代词 whose 表示所属关系，在从句中作定语修饰后面的名词。先行词 The alloy 与 composition（成分）之间是『合金的成分』这一所属关系，因此须用 whose composition includes chromium 来修饰 The alloy，意为『那种成分含铬的合金』，故选 A（whose）。B（which）和 C（that）在定语从句中只能充当主语或宾语，指代先行词本身；若填入本题，从句会变成 which/that composition includes chromium，其中 composition 没有归属，语法不成立（若改写为 the composition of which 则可以，但选项中没有这一形式）。D（what）不能引导定语从句，它自身已包含先行词，只用于名词性从句，如 what I mean；本题已有明确先行词 The alloy，故不可用。归纳：(1) whose + 名词 = the + 名词 + of which / of whom，既可指人也可指物；(2) 判断方法是看从句中是否缺少『……的』这一所属修饰语；(3) whose 后的名词前不能再加冠词重复所属关系，不可说 whose the composition。"
     }
   ]
 };
