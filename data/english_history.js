@@ -647,5 +647,11 @@ window.ENGLISH_HISTORY = [
     topic: "Metals, Smelting and the Science of Metallurgy（金属、冶炼与冶金科学）",
     articleTitle: "Shaped by Fire: The Science of Metals and Metallurgy",
     words: ["metallurgy","smelt","smelting","iron","steel","copper","bronze","brass","tin","zinc","chromium","nickel","titanium","aluminium","temper","quench","anneal","crucible","ingot","billet","slag","rust","corrosion","oxidize","electroplate","galvanize","ductile","tensile","hardness","molten"]
+  },
+  {
+    date: "2026-12-20",
+    topic: "The Endocrine System: Hormones and the Chemistry of Balance（内分泌系统：激素与平衡的化学）",
+    articleTitle: "The Body's Chemical Messengers: Inside the Endocrine System",
+    words: ["endocrine","hormone","homeostasis","hypothalamus","pituitary","adrenal","adrenaline","insulin","glucagon","glucose","glycogen","gonad","puberty","oestrogen","progesterone","testosterone","ovulation","uterus","placenta","oxytocin","prolactin","thyroxine","aldosterone","vasopressin","steroid","leptin","erythropoietin","metabolic","thermostat","pregnancy"]
   }
 ];

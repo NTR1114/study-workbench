@@ -345,3 +345,20 @@
 - 信号：黄金=观望，恒指=持有，纳指=持有。四类各5 hot/5 picks、orderflow四维度+dir，sources 21。
 - 校验：node --check 与 vm 结构脚本(_validate_finance.js，已清理)通过，结构完整(focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / metrics 16 / sources 21)，date/updatedAt正确、signal/dir/rating/probability 枚举合法、buy列表均带代码，以 `};` 结尾，无 Markdown 围栏/无 `</script>`。
 - 提交：本地 commit `62fdef7` 成功（`chore: 金融分析每日三段更新 2026-12-19`，1 file changed 119+/118-）。推送失败——`git push origin main` 无法连接 github.com:443（超时 21072ms，curl 28）。按规则未重试，文件已落盘、本地已提交，待网络恢复后手动 `git push origin main`。本次仅 add 金融文件。
+
+## 2026-12-20 10:50 (周日) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2026-12-20，updatedAt=2026-12-20T10:50:21+08:00；周末版，行情基准为12-18 A股/港股/美股收盘、黄金外汇为12-18结算至12-19/20周末，三段窗口为下周一12-21预案。
+- 取数路径：加载 workbuddy-finance-skill 读红线/路由与 daily-briefing/market-state/macro-transmission/fund-flow；list_installed_plugins 显示无 connector（No connectors installed）；WebSearch deep 5 次（全球周末要闻、A股资金与券商策略、港股南向、期指ETF汇率结售汇、黄金持仓目标价）+ lite 1 次（核实个股代码）完成取数，未用旧模板编造。
+- 核心行情：超级央行周落地后偏鹰+圣诞周前PCE观望。CME 1月加息25bp约85%/3月约60%，美元106.29八周连涨创2023-07来最长、10Y美债4.98%；纳指12-18 +1.92%报24888.18（周+5.51%）、VIX 17.39，Anthropic+12.78%市值破2万亿、12-21纳入纳指100（约187亿美元被动买盘），美光-6.22%、高盛警告1月初四大支撑退场；现货金3657.33（-1.00%、周-1.96%）两连阴，SPDR 12-18回补14.245吨至1039.205吨、CFTC净多108566(-993)，德商行2027末目标4100；恒指22006.64(+0.61%)周-0.99%三连跌，南向净卖126.49亿中ETF占九成、全周仍净买超114亿；A股沪指3619.74(+0.10%)/创业板-1.19%、成交1.35万亿地量、主力连6日净流出（口径-281.48亿/-316.4亿），海南自贸+4.77%与电力逆势；期指2703全贴水年化-7.8%~-9.8%、前20全净空；ETF净流入54.15亿（510300+112.65亿）；人民币中间价6.7060、11月结售汇顺差532亿美元；WTI 81.25周+5.25%/Brent 90.02周+6.19%（霍尔木兹4艘油轮遇袭）。
+- 信号：黄金=观望，恒指=持有，纳指=持有。四类各5 hot/5 picks、orderflow四维度+dir，sources 28。
+- 修正：旧稿两处错误代码已据实修正——长鑫科技 688981→688825、海汽集团 603109→603069；华电辽能 600396 经中国华电/上交所公告核实无误。
+- 校验：node --check 与 vm 结构脚本（_validate_finance.js，已清理）通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / metrics 16 / sources 28），signal/dir/rating/probability 枚举合法、buy列表均带代码，以 `};` 结尾，无 Markdown 围栏/无 `</script>`。
+- 提交：本地 commit `2f8a905` 成功（`chore: 金融分析每日三段更新 2026-12-20`，1 file changed 116+/109-）。推送失败——`git push origin main` 无法连接 github.com:443（curl 28，21100ms，git-credential-manager 缺失仅警告）。按规则未重试，文件已落盘、本地已提交，待网络恢复后手动 `git push origin main`。本次仅 add 金融文件。
+
+## 2026-12-21 09:15 (周一) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2026-12-21，updatedAt=2026-12-21T09:15:04+08:00；09:15 A股集合竞价、港股未开盘，行情基准为12-18收盘+12-21亚盘早间。
+- 取数路径：加载 workbuddy-finance-skill 读红线/路由与 daily-briefing/market-state/macro-transmission/fund-flow；list_installed_plugins 显示无 connector（No connectors installed）；WebSearch deep 7 次（全球晨报、A股盘前资金、港股南向、期指ETF汇率、黄金CFTC/SPDR、A股盘前策略、期指持仓细节）完成取数，未用旧模板编造。
+- 核心行情：鹰派定价+圣诞周观望+LPR不变。今晨12月LPR 1Y 3.0%/5Y 3.5%连续18个月不变；CME 1月加息25bp约83.8%-85%，美元106.44八周连涨创2023-07来最长、10Y美债4.979%；纳指12-18 +1.92%报24888.18（周+5.51%）、VIX 17.39，Anthropic+12.78%市值破2万亿、今日纳入纳指100（约187亿美元被动买盘），美光-6.22%；现货金3657两连阴、12-21亚盘受霍尔木兹两艘油轮遇袭反弹至3665-3668；恒指22006.64(+0.61%)周-0.99%三连跌，高低切换、南向净卖126.49亿中ETF占九成；A股沪指3619.74(+0.10%)/创业板-1.19%、成交1.35万亿地量、3726跌、主力-194.86亿（另一口径-316.4亿），海南自贸+旅游涨停潮、CPO退潮；期指2703前20全净空约4.8万手（IM-20854）、年化贴水-7.8%~-9.8%；ETF净流入54.15亿（510300 +112.65亿、尾盘30分钟成交117.06亿）；人民币中间价6.7060、离岸6.7121、11月结售汇顺差532亿美元。
+- 信号：黄金=观望，恒指=持有，纳指=持有。四类各5 hot/5 picks、orderflow四维度+dir，sources 36。
+- 校验：node --check 与 vm 结构脚本（_validate_finance.js，已清理）通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / metrics 16 / sources 36），signal/dir/rating/probability 枚举合法、buy列表均带代码，以 `};` 结尾，无 Markdown 围栏/无 `</script>`。
+- 提交：本地 commit `1d9f946` 成功（`chore: 金融分析每日三段更新 2026-12-21`，1 file changed 126+/118-）。推送成功——`git push origin main` 465d8ff..1d9f946（git-credential-manager 缺失仅警告，不影响上传）。本次仅 add 金融文件。
