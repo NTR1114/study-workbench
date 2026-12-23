@@ -1,125 +1,126 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-12-20",
-  topic: "The Endocrine System: Hormones and the Chemistry of Balance（内分泌系统：激素与平衡的化学）",
+  date: "2026-12-21",
+  topic: "The Kidneys, Urine and the Science of Filtration（肾脏、尿液与过滤的科学）",
   article: {
-    title: "The Body's Chemical Messengers: Inside the Endocrine System",
-    titleCn: "身体的化学信使：走进内分泌系统",
+    title: "The Body's Quiet Filters: Inside the Kidneys",
+    titleCn: "身体沉默的过滤器：走进肾脏",
     paras: [
       {
-        en: "Scientists once believed the body was controlled entirely by nerves. Today we know that a second network, the endocrine system, works alongside them. Instead of electrical impulses, it uses chemical messengers called hormones, secreted by specialised glands into the bloodstream. These molecules travel throughout the body, yet influence only cells with matching receptors. Because hormones act slowly but persist for hours, they govern long-term processes such as growth, metabolism and reproduction, keeping the internal environment steady, a state called homeostasis.",
-        cn: "科学家曾认为身体完全由神经控制。如今我们知道，第二个网络——内分泌系统——与神经协同工作。它不使用电信号，而是使用称为激素的化学信使，由专门的腺体分泌进入血流。这些分子在体内循环，但只影响带有匹配受体的细胞。由于激素作用缓慢但可持续数小时，它们掌管生长、代谢和生殖等长期过程，使内部环境保持稳定，这种状态称为体内平衡。"
+        en: "Most people notice their kidneys only when something goes wrong. Yet these two fist-sized organs work without pause, filtering the blood sixty times a day. Each kidney holds about a million nephrons, tiny units that turn blood into filtrate. The process is selective: useful water and salts return to the body, while waste such as urea is kept for removal. This filtration keeps the internal environment stable, allowing cells to function even when diet or exercise changes the load.",
+        cn: "大多数人只有在肾脏出问题时才会注意到它。然而，这两个拳头大小的器官一刻不停地工作，每天过滤血液六十次。每个肾脏约有百万个肾单位，这些微小单元把血液变成滤液。这个过程极具选择性：有用的水和盐分回到体内，而尿素等废物则被留下等待清除。这种过滤维持了内环境的稳定，使细胞即使在饮食或运动改变负荷时也能正常运转。"
       },
       {
-        en: "Several glands form this system. Deep in the brain, the hypothalamus links the nervous and endocrine systems, issuing instructions to the pituitary, a pea-sized gland often called the master gland. The pituitary releases hormones that govern growth and signal other glands to act. In the neck, the thyroid produces thyroxine, which sets the body's metabolic rate. Above the kidneys sit the adrenal glands, releasing adrenaline during stress. The pancreas releases insulin and glucagon to keep glucose within narrow limits.",
-        cn: "数个腺体构成这个系统的核心。在大脑深处，下丘脑连接神经系统与内分泌系统，向垂体发出指令——垂体是一个豌豆大小、常被称为「主腺」的腺体。垂体释放掌管生长并指挥其他腺体工作的激素。颈部的甲状腺产生甲状腺素，设定身体的代谢率。肾脏上方是肾上腺，在压力状态下释放肾上腺素。胰腺释放胰岛素和胰高血糖素，使葡萄糖维持在狭窄的范围内。"
+        en: "Inside each nephron, blood enters a knot of capillaries called the glomerulus, wrapped in a capsule. Pressure pushes water and small molecules out, leaving cells and large proteins behind. The resulting filtrate then passes through a long tubule, where reabsorption returns almost everything the body still needs. The surrounding medulla helps concentrate the fluid when water is scarce. By the time the journey ends, only a small fraction of the original liquid remains for excretion.",
+        cn: "在每个肾单位内部，血液进入一个叫做肾小球的毛细血管团，外部包裹着一层囊。压力把水和微小分子挤压出去，留下细胞和大分子蛋白质。由此产生的滤液随后流经一条长长的肾小管，在那里重吸收把身体仍需要的一切几乎全部送回。周围的髓质在水分稀缺时帮助浓缩液体。当这段旅程结束时，原始液体只剩一小部分等待排出。"
       },
       {
-        en: "Hormones direct the changes that turn a child into an adult. At puberty, the gonads begin producing oestrogen, progesterone and testosterone, the steroid hormones that drive physical development and reproduction. In women, a monthly cycle of ovulation prepares the uterus for a possible pregnancy; if fertilisation occurs, the placenta later nourishes the developing fetus. After birth, oxytocin encourages bonding and milk release, while prolactin sustains milk production. These chemical signals shape not only the body but behaviour and mood.",
-        cn: "激素还主导着孩子长成成人的变化。到了青春期，性腺开始产生雌激素、孕酮和睾酮等类固醇激素，推动身体发育与生殖。在女性体内，每月一次的排卵周期为可能的怀孕做好准备；如果受精发生，胎盘随后滋养发育中的胎儿。产后，催产素促进亲子联结与乳汁排出，而催乳素维持乳汁分泌。这些化学信号不仅塑造身体，也塑造行为与情绪。"
+        en: "The kidneys also act as chemists. They release renin, a hormone that helps control blood pressure, and they adjust salts and fluid to keep hydration steady. Doctors assess renal function by measuring creatinine in the blood, since this waste product is cleared at a fairly constant rate. When filtration fails, urea builds up and oedema may develop. Some patients need dialysis, a treatment that washes the blood through a machine, because the organs can no longer clean it themselves.",
+        cn: "肾脏还像化学家一样工作。它们释放肾素——一种帮助控制血压的激素——并调节盐分和体液以保持水合稳定。医生通过测量血液中的肌酐来评估肾功能，因为这种废物的清除速率相当恒定。当过滤失败时，尿素会积聚，水肿可能出现。有些患者需要透析，即用机器清洗血液的治疗，因为器官已无法自行完成清洁。"
       },
       {
-        en: "When the system falters, the consequences can be severe. Too little insulin leads to diabetes, whereas an overactive thyroid accelerates the body and causes weight loss. Researchers study leptin, which signals energy reserves, to understand obesity, and erythropoietin, which prompts the making of red blood cells. Aldosterone regulates salt and water, while vasopressin conserves fluid. Because hormones interact in delicate feedback loops, a fault in one gland can disturb the network. Understanding these messages has produced treatments that save lives.",
-        cn: "当系统失灵时，后果可能很严重。胰岛素过少会导致糖尿病，而甲状腺过度活跃会加速身体运转并造成体重下降。研究者研究瘦素——一种传递能量储备信号的激素——以理解肥胖，并研究促红细胞生成素，它促使身体制造红细胞。醛固酮帮助调节盐和水的平衡，血管加压素帮助保存体液。由于激素在精妙的反馈回路中相互作用，一个腺体的故障就可能扰乱整个网络。理解这些化学信息已经带来了拯救生命的疗法。"
+        en: "After filtration, urine leaves each kidney through a ureter and collects in the bladder, a stretchy sac that can hold several hundred millilitres. A ring of muscle, the sphincter, controls its release through the urethra. Infection can cause cystitis, while inflammation of the filtering units is called nephritis. A calculus, or stone, may block the flow and produce severe pain. Some patients report incontinence and dysuria, and a catheter may be required when normal micturition is impossible.",
+        cn: "过滤之后，尿液经输尿管离开每个肾脏，汇集到膀胱——一个有弹性的囊，可容纳数百毫升。一圈名为括约肌的肌肉控制尿液经尿道排出。感染可引起膀胱炎，而过滤单位的炎症则称为肾炎。结石可能堵塞通道并造成剧痛。有些患者会出现尿失禁和尿痛，当正常排尿无法进行时，可能需要插入导尿管。"
       }
     ],
     glossary: [
-      { w: "endocrine", pos: "adj.", p: "/ˈendəʊkrɪn/", cn: "内分泌的" },
-      { w: "hormones", pos: "n.", p: "/ˈhɔːməʊnz/", cn: "激素（复数）" },
-      { w: "specialised", pos: "adj.", p: "/ˈspeʃəlaɪzd/", cn: "专门的；特化的" },
-      { w: "bloodstream", pos: "n.", p: "/ˈblʌdstriːm/", cn: "血流；血液" },
-      { w: "reproduction", pos: "n.", p: "/ˌriːprəˈdʌkʃn/", cn: "生殖；繁殖" },
-      { w: "homeostasis", pos: "n.", p: "/ˌhəʊmiəʊˈsteɪsɪs/", cn: "体内平衡；稳态" },
-      { w: "hypothalamus", pos: "n.", p: "/ˌhaɪpəʊˈθæləməs/", cn: "下丘脑" },
-      { w: "pituitary", pos: "n.", p: "/pɪˈtjuːɪtəri/", cn: "垂体" },
-      { w: "thyroxine", pos: "n.", p: "/θaɪˈrɒksɪn/", cn: "甲状腺素" },
-      { w: "metabolic", pos: "adj.", p: "/ˌmetəˈbɒlɪk/", cn: "代谢的" },
-      { w: "adrenal", pos: "adj.", p: "/əˈdriːnl/", cn: "肾上腺的" },
-      { w: "adrenaline", pos: "n.", p: "/əˈdrenəlɪn/", cn: "肾上腺素" },
-      { w: "insulin", pos: "n.", p: "/ˈɪnsjəlɪn/", cn: "胰岛素" },
-      { w: "glucagon", pos: "n.", p: "/ˈɡluːkəɡɒn/", cn: "胰高血糖素" },
-      { w: "glucose", pos: "n.", p: "/ˈɡluːkəʊs/", cn: "葡萄糖" },
-      { w: "puberty", pos: "n.", p: "/ˈpjuːbəti/", cn: "青春期" },
-      { w: "oestrogen", pos: "n.", p: "/ˈiːstrədʒən/", cn: "雌激素" },
-      { w: "progesterone", pos: "n.", p: "/prəˈdʒestərəʊn/", cn: "孕酮；黄体酮" },
-      { w: "testosterone", pos: "n.", p: "/teˈstɒstərəʊn/", cn: "睾酮" },
-      { w: "steroid", pos: "n.", p: "/ˈsterɔɪd/", cn: "类固醇" },
-      { w: "ovulation", pos: "n.", p: "/ˌɒvjuˈleɪʃn/", cn: "排卵" },
-      { w: "uterus", pos: "n.", p: "/ˈjuːtərəs/", cn: "子宫" },
-      { w: "pregnancy", pos: "n.", p: "/ˈpreɡnənsi/", cn: "怀孕；妊娠" },
-      { w: "placenta", pos: "n.", p: "/pləˈsentə/", cn: "胎盘" },
-      { w: "oxytocin", pos: "n.", p: "/ˌɒksɪˈtəʊsɪn/", cn: "催产素" },
-      { w: "prolactin", pos: "n.", p: "/prəˈlæktɪn/", cn: "催乳素" },
-      { w: "leptin", pos: "n.", p: "/ˈleptɪn/", cn: "瘦素" },
-      { w: "erythropoietin", pos: "n.", p: "/ɪˌrɪθrəˈpɔɪətɪn/", cn: "促红细胞生成素" }
+      { w: "kidney", pos: "n.", p: "/ˈkɪdni/", cn: "肾；肾脏" },
+      { w: "nephron", pos: "n.", p: "/ˈnefrɒn/", cn: "肾单位" },
+      { w: "filtrate", pos: "n.", p: "/ˈfɪltreɪt/", cn: "滤液" },
+      { w: "urea", pos: "n.", p: "/jʊˈriːə/", cn: "尿素" },
+      { w: "filtration", pos: "n.", p: "/ˌfɪlˈtreɪʃn/", cn: "过滤；滤过" },
+      { w: "glomerulus", pos: "n.", p: "/ɡləˈmerələs/", cn: "肾小球" },
+      { w: "capsule", pos: "n.", p: "/ˈkæpsjuːl/", cn: "囊；被膜" },
+      { w: "tubule", pos: "n.", p: "/ˈtjuːbjuːl/", cn: "小管；细管" },
+      { w: "reabsorption", pos: "n.", p: "/ˌriːəbˈsɔːpʃn/", cn: "重吸收" },
+      { w: "medulla", pos: "n.", p: "/məˈdʌlə/", cn: "髓质" },
+      { w: "excretion", pos: "n.", p: "/ɪkˈskriːʃn/", cn: "排泄；排出物" },
+      { w: "renin", pos: "n.", p: "/ˈriːnɪn/", cn: "肾素" },
+      { w: "hydration", pos: "n.", p: "/haɪˈdreɪʃn/", cn: "水合作用；补水" },
+      { w: "renal", pos: "adj.", p: "/ˈriːnl/", cn: "肾脏的" },
+      { w: "creatinine", pos: "n.", p: "/kriˈætɪnɪn/", cn: "肌酐" },
+      { w: "oedema", pos: "n.", p: "/ɪˈdiːmə/", cn: "水肿" },
+      { w: "dialysis", pos: "n.", p: "/daɪˈæləsɪs/", cn: "透析" },
+      { w: "urine", pos: "n.", p: "/ˈjʊərɪn/", cn: "尿液" },
+      { w: "ureter", pos: "n.", p: "/juˈriːtə(r)/", cn: "输尿管" },
+      { w: "bladder", pos: "n.", p: "/ˈblædə(r)/", cn: "膀胱" },
+      { w: "sphincter", pos: "n.", p: "/ˈsfɪŋktə(r)/", cn: "括约肌" },
+      { w: "urethra", pos: "n.", p: "/juˈriːθrə/", cn: "尿道" },
+      { w: "cystitis", pos: "n.", p: "/sɪˈstaɪtɪs/", cn: "膀胱炎" },
+      { w: "nephritis", pos: "n.", p: "/neˈfraɪtɪs/", cn: "肾炎" },
+      { w: "calculus", pos: "n.", p: "/ˈkælkjələs/", cn: "结石" },
+      { w: "incontinence", pos: "n.", p: "/ɪnˈkɒntɪnəns/", cn: "失禁；不能自禁" },
+      { w: "dysuria", pos: "n.", p: "/dɪsˈjʊəriə/", cn: "尿痛；排尿困难" },
+      { w: "catheter", pos: "n.", p: "/ˈkæθɪtə(r)/", cn: "导尿管；导管" },
+      { w: "micturition", pos: "n.", p: "/ˌmɪktʃʊˈrɪʃn/", cn: "排尿" }
     ]
   },
   words: [
-    { w: "endocrine", pos: "adj.", p: "/ˈendəʊkrɪn/", cn: "内分泌的", ex: "The endocrine system uses hormones to regulate growth and mood.", exCn: "内分泌系统利用激素来调节生长和情绪。" },
-    { w: "hormone", pos: "n.", p: "/ˈhɔːməʊn/", cn: "激素；荷尔蒙", ex: "A single hormone can influence many organs far from its source.", exCn: "一种激素就能影响远离其来源的许多器官。" },
-    { w: "homeostasis", pos: "n.", p: "/ˌhəʊmiəʊˈsteɪsɪs/", cn: "体内平衡；稳态", ex: "Sweating helps the body maintain homeostasis on a hot day.", exCn: "出汗有助于身体在炎热的日子里维持体内平衡。" },
-    { w: "hypothalamus", pos: "n.", p: "/ˌhaɪpəʊˈθæləməs/", cn: "下丘脑", ex: "The hypothalamus links the brain to the endocrine system.", exCn: "下丘脑把大脑与内分泌系统连接起来。" },
-    { w: "pituitary", pos: "n.", p: "/pɪˈtjuːɪtəri/", cn: "垂体", ex: "The pituitary is often called the master gland of the body.", exCn: "垂体常被称为身体的「主腺」。" },
-    { w: "adrenal", pos: "adj.", p: "/əˈdriːnl/", cn: "肾上腺的", ex: "The adrenal glands release chemicals that prepare us for danger.", exCn: "肾上腺释放使我们为危险做好准备的化学物质。" },
-    { w: "adrenaline", pos: "n.", p: "/əˈdrenəlɪn/", cn: "肾上腺素", ex: "Her heart raced as adrenaline surged through her body.", exCn: "肾上腺素涌遍全身时，她的心跳加速。" },
-    { w: "insulin", pos: "n.", p: "/ˈɪnsjəlɪn/", cn: "胰岛素", ex: "The hormone insulin helps cells absorb glucose from the bloodstream.", exCn: "胰岛素这种激素帮助细胞从血流中吸收葡萄糖。" },
-    { w: "glucagon", pos: "n.", p: "/ˈɡluːkəɡɒn/", cn: "胰高血糖素", ex: "The hormone glucagon raises blood sugar when energy is low.", exCn: "当能量不足时，胰高血糖素这种激素会升高血糖。" },
-    { w: "glucose", pos: "n.", p: "/ˈɡluːkəʊs/", cn: "葡萄糖", ex: "Your body needs glucose to fuel every cell.", exCn: "你的身体需要葡萄糖为每个细胞提供能量。" },
-    { w: "glycogen", pos: "n.", p: "/ˈɡlaɪkədʒən/", cn: "糖原", ex: "The liver stores glycogen for use between meals.", exCn: "肝脏储存糖原，供两餐之间使用。" },
-    { w: "gonad", pos: "n.", p: "/ˈɡəʊnæd/", cn: "性腺", ex: "Each gonad produces the hormones needed for reproduction.", exCn: "每个性腺都产生生殖所需的激素。" },
-    { w: "puberty", pos: "n.", p: "/ˈpjuːbəti/", cn: "青春期", ex: "During puberty, children undergo rapid physical changes.", exCn: "在青春期，儿童会经历快速的身体变化。" },
-    { w: "oestrogen", pos: "n.", p: "/ˈiːstrədʒən/", cn: "雌激素", ex: "Rising oestrogen levels shape the development of female characteristics.", exCn: "不断上升的雌激素水平影响女性特征的发育。" },
-    { w: "progesterone", pos: "n.", p: "/prəˈdʒestərəʊn/", cn: "孕酮；黄体酮", ex: "The hormone progesterone prepares the uterus for pregnancy.", exCn: "孕酮这种激素为怀孕做好子宫准备。" },
-    { w: "testosterone", pos: "n.", p: "/teˈstɒstərəʊn/", cn: "睾酮", ex: "High testosterone levels can influence behaviour and muscle growth.", exCn: "较高的睾酮水平会影响行为和肌肉生长。" },
-    { w: "ovulation", pos: "n.", p: "/ˌɒvjuˈleɪʃn/", cn: "排卵", ex: "A process called ovulation occurs about once a month.", exCn: "一个称为排卵的过程每月大约发生一次。" },
-    { w: "uterus", pos: "n.", p: "/ˈjuːtərəs/", cn: "子宫", ex: "The uterus nourishes a developing fetus during pregnancy.", exCn: "子宫在怀孕期间滋养发育中的胎儿。" },
-    { w: "placenta", pos: "n.", p: "/pləˈsentə/", cn: "胎盘", ex: "The placenta passes nutrients from mother to fetus.", exCn: "胎盘把营养从母体传给胎儿。" },
-    { w: "oxytocin", pos: "n.", p: "/ˌɒksɪˈtəʊsɪn/", cn: "催产素", ex: "The hormone oxytocin encourages bonding after birth.", exCn: "催产素这种激素促进产后的亲子联结。" },
-    { w: "prolactin", pos: "n.", p: "/prəˈlæktɪn/", cn: "催乳素", ex: "High prolactin stimulates the production of breast milk.", exCn: "较高的催乳素刺激乳汁的分泌。" },
-    { w: "thyroxine", pos: "n.", p: "/θaɪˈrɒksɪn/", cn: "甲状腺素", ex: "The thyroid produces thyroxine to control metabolic rate.", exCn: "甲状腺产生甲状腺素以控制代谢率。" },
-    { w: "aldosterone", pos: "n.", p: "/ˌældəˈstɪərəʊn/", cn: "醛固酮", ex: "The hormone aldosterone helps the kidneys balance salt and water.", exCn: "醛固酮这种激素帮助肾脏平衡盐和水的水平。" },
-    { w: "vasopressin", pos: "n.", p: "/ˌvæsəʊˈpresɪn/", cn: "血管加压素；抗利尿激素", ex: "The hormone vasopressin helps the body conserve water.", exCn: "血管加压素这种激素帮助身体保存水分。" },
-    { w: "steroid", pos: "n.", p: "/ˈsterɔɪd/", cn: "类固醇", ex: "Many sex hormones are steroid compounds.", exCn: "许多性激素都是类固醇化合物。" },
-    { w: "leptin", pos: "n.", p: "/ˈleptɪn/", cn: "瘦素", ex: "The hormone leptin signals that the body has enough fat.", exCn: "瘦素这种激素向大脑发出身体脂肪充足的信号。" },
-    { w: "erythropoietin", pos: "n.", p: "/ɪˌrɪθrəˈpɔɪətɪn/", cn: "促红细胞生成素", ex: "The kidneys release erythropoietin to make red blood cells.", exCn: "肾脏释放促红细胞生成素以生成红细胞。" },
-    { w: "metabolic", pos: "adj.", p: "/ˌmetəˈbɒlɪk/", cn: "代谢的", ex: "A slow metabolic rate can make people feel tired.", exCn: "缓慢的代谢率会让人感到疲倦。" },
-    { w: "thermostat", pos: "n.", p: "/ˈθɜːməstæt/", cn: "恒温器；温度调节器", ex: "A home thermostat keeps the temperature steady.", exCn: "家用恒温器使温度保持稳定。" },
-    { w: "pregnancy", pos: "n.", p: "/ˈpreɡnənsi/", cn: "怀孕；妊娠", ex: "A normal pregnancy lasts about nine months in humans.", exCn: "人类的正常妊娠期约为九个月。" }
+    { w: "kidney", pos: "n.", p: "/ˈkɪdni/", cn: "肾；肾脏", ex: "Each kidney filters about a hundred litres of blood every day.", exCn: "每个肾脏每天过滤大约一百升血液。" },
+    { w: "renal", pos: "adj.", p: "/ˈriːnl/", cn: "肾脏的", ex: "Doctors use a blood test to assess renal function.", exCn: "医生用血液检查来评估肾功能。" },
+    { w: "nephron", pos: "n.", p: "/ˈnefrɒn/", cn: "肾单位", ex: "A single nephron is small, yet millions of them clean the blood.", exCn: "单个肾单位很小，但数百万个肾单位能清洁血液。" },
+    { w: "glomerulus", pos: "n.", p: "/ɡləˈmerələs/", cn: "肾小球", ex: "The glomerulus pushes water out of the blood under pressure.", exCn: "肾小球在压力下把水从血液中挤压出来。" },
+    { w: "filtrate", pos: "n.", p: "/ˈfɪltreɪt/", cn: "滤液", ex: "The filtrate passes along a tubule before it becomes urine.", exCn: "滤液沿着肾小管流动，之后变成尿液。" },
+    { w: "reabsorption", pos: "n.", p: "/ˌriːəbˈsɔːpʃn/", cn: "重吸收", ex: "The process of reabsorption returns most of the water to the bloodstream.", exCn: "重吸收过程把大部分水分送回血流。" },
+    { w: "filtration", pos: "n.", p: "/ˌfɪlˈtreɪʃn/", cn: "过滤；滤过", ex: "Kidney filtration depends on a steady blood pressure.", exCn: "肾脏的过滤依赖稳定的血压。" },
+    { w: "tubule", pos: "n.", p: "/ˈtjuːbjuːl/", cn: "小管；细管", ex: "A long tubule carries the filtrate towards the collection duct.", exCn: "一条长长的肾小管把滤液输送到集合管。" },
+    { w: "medulla", pos: "n.", p: "/məˈdʌlə/", cn: "髓质", ex: "The medulla helps the kidney concentrate urine when water is scarce.", exCn: "当水分不足时，肾髓质帮助肾脏浓缩尿液。" },
+    { w: "capsule", pos: "n.", p: "/ˈkæpsjuːl/", cn: "囊；被膜", ex: "A thin capsule surrounds each glomerulus like a cup.", exCn: "一层薄囊像杯子一样包裹着每个肾小球。" },
+    { w: "ureter", pos: "n.", p: "/juˈriːtə(r)/", cn: "输尿管", ex: "A narrow ureter carries urine down to the bladder.", exCn: "一条细窄的输尿管把尿液输送到膀胱。" },
+    { w: "bladder", pos: "n.", p: "/ˈblædə(r)/", cn: "膀胱", ex: "The bladder can expand as it fills with urine.", exCn: "膀胱随着尿液充盈而扩张。" },
+    { w: "urethra", pos: "n.", p: "/juˈriːθrə/", cn: "尿道", ex: "Muscles around the urethra control the release of urine.", exCn: "尿道周围的肌肉控制尿液的排出。" },
+    { w: "sphincter", pos: "n.", p: "/ˈsfɪŋktə(r)/", cn: "括约肌", ex: "A sphincter at the bladder outlet opens and closes voluntarily.", exCn: "膀胱出口处的括约肌可以随意开合。" },
+    { w: "micturition", pos: "n.", p: "/ˌmɪktʃʊˈrɪʃn/", cn: "排尿", ex: "Normal micturition depends on both muscles and nerves.", exCn: "正常排尿依赖肌肉和神经的共同作用。" },
+    { w: "urine", pos: "n.", p: "/ˈjʊərɪn/", cn: "尿液", ex: "Dark urine may signal that the body needs more water.", exCn: "深色的尿液可能表示身体需要更多水分。" },
+    { w: "urea", pos: "n.", p: "/jʊˈriːə/", cn: "尿素", ex: "The liver makes urea, which the kidneys later remove.", exCn: "肝脏产生尿素，之后由肾脏清除。" },
+    { w: "creatinine", pos: "n.", p: "/kriˈætɪnɪn/", cn: "肌酐", ex: "A high creatinine level can suggest reduced kidney function.", exCn: "肌酐水平偏高可能提示肾功能下降。" },
+    { w: "renin", pos: "n.", p: "/ˈriːnɪn/", cn: "肾素", ex: "The kidneys release renin when blood pressure falls.", exCn: "血压下降时，肾脏会释放肾素。" },
+    { w: "excretion", pos: "n.", p: "/ɪkˈskriːʃn/", cn: "排泄；排出物", ex: "The excretion of waste keeps the blood clean.", exCn: "废物的排泄使血液保持清洁。" },
+    { w: "hydration", pos: "n.", p: "/haɪˈdreɪʃn/", cn: "水合作用；补水", ex: "Good hydration helps the kidneys work efficiently.", exCn: "良好的水合状态有助于肾脏高效工作。" },
+    { w: "dialysis", pos: "n.", p: "/daɪˈæləsɪs/", cn: "透析", ex: "Many patients rely on dialysis when the kidneys can no longer filter blood.", exCn: "当肾脏无法再过滤血液时，许多患者依赖透析。" },
+    { w: "catheter", pos: "n.", p: "/ˈkæθɪtə(r)/", cn: "导尿管；导管", ex: "A nurse inserted a catheter to drain the bladder.", exCn: "护士插入导尿管以排空膀胱。" },
+    { w: "cystitis", pos: "n.", p: "/sɪˈstaɪtɪs/", cn: "膀胱炎", ex: "A painful infection called cystitis often requires treatment.", exCn: "膀胱炎这种令人疼痛的感染通常需要治疗。" },
+    { w: "nephritis", pos: "n.", p: "/neˈfraɪtɪs/", cn: "肾炎", ex: "Doctors diagnose nephritis when the filtering units become inflamed.", exCn: "当过滤单位发生炎症时，医生会诊断为肾炎。" },
+    { w: "incontinence", pos: "n.", p: "/ɪnˈkɒntɪnəns/", cn: "失禁；不能自禁", ex: "Some patients experience incontinence after the surgery.", exCn: "有些患者在手术后会出现尿失禁。" },
+    { w: "dysuria", pos: "n.", p: "/dɪsˈjʊəriə/", cn: "尿痛；排尿困难", ex: "A burning feeling of dysuria can make visits to the toilet unpleasant.", exCn: "尿痛的灼烧感会让如厕变得难受。" },
+    { w: "hematuria", pos: "n.", p: "/ˌheməˈtjʊəriə/", cn: "血尿", ex: "Doctors may order tests if hematuria appears in a sample.", exCn: "如果尿样中出现血尿，医生可能会安排检查。" },
+    { w: "oedema", pos: "n.", p: "/ɪˈdiːmə/", cn: "水肿", ex: "Fluid retention can cause oedema around the ankles.", exCn: "体液滞留会导致脚踝周围水肿。" },
+    { w: "calculus", pos: "n.", p: "/ˈkælkjələs/", cn: "结石", ex: "A calculus can block the ureter and cause sharp pain.", exCn: "结石可能堵塞输尿管并引起剧痛。" }
   ],
   vocabArticle: {
-    title: "Maya Learns About Hormones（玛雅学习激素知识）",
-    titleCn: "玛雅学习激素知识",
+    title: "Lin Builds a Model of the Kidneys（林制作肾脏模型）",
+    titleCn: "林制作肾脏模型",
     paras: [
       {
-        en: "Maya visited an exhibition about the endocrine system. A guide explained that the hypothalamus in the brain sends signals to the pituitary, the body's master gland. She learned that every hormone acts like a chemical message, and that the adrenal glands release adrenaline when we feel fear. The guide compared the system to a thermostat that keeps the body in homeostasis, just as a heater keeps a room warm. Maya wrote down each new word carefully.",
-        cn: "玛雅参观了一个关于内分泌系统的展览。向导解释说，大脑中的下丘脑向垂体——身体的「主腺」——发送信号。她了解到，每一种激素都像一条化学信息，当我们感到恐惧时，肾上腺会释放肾上腺素。向导把这个系统比作维持体内平衡的恒温器，就像暖气让房间保持温暖一样。玛雅认真地记下每一个新词。"
+        en: "At a school science fair, Lin built a model of a kidney to explain renal filtration. She showed a million tiny units: each nephron had a glomerulus wrapped in a capsule. In her model, water and salts left the blood as filtrate, while cells stayed behind. A long coloured string stood for the tubule, and a sponge beneath it represented the medulla. Her teacher asked why the organ worked so quietly. Lin smiled: because the filtration never stops, even during sleep.",
+        cn: "在学校科学展上，林制作了一个肾脏模型来解释肾脏过滤。她展示了一百万个微小单元：每个肾单位都有一个被囊包裹的肾小球。在她的模型中，水和盐分以滤液的形式离开血液，而细胞被留下。一根长长的彩色细绳代表肾小管，下面的海绵代表髓质。老师问这个器官为何如此安静地工作。林笑着说：因为过滤从不停止，即使在睡眠时也是如此。"
       },
       {
-        en: "In the next room, Maya saw how the body handles fuel. The pancreas releases insulin and glucagon to control glucose in the blood. When glucose rises, insulin helps cells store the extra sugar as glycogen in the liver. When it falls, glucagon releases that store again. She also learned that thyroxine from the thyroid sets the metabolic rate, and that leptin tells the brain when we have eaten enough. These messages keep our energy balanced throughout the day.",
-        cn: "在下一个展厅，玛雅看到了身体如何处理燃料。胰腺释放胰岛素和胰高血糖素来控制血液中的葡萄糖。当葡萄糖升高时，胰岛素帮助细胞把多余的糖以糖原形式储存在肝脏里。当它下降时，胰高血糖素再次释放储备。她还了解到，甲状腺产生的甲状腺素设定代谢率，而瘦素会在我们吃饱时告诉大脑。这些信息让我们的能量在全天保持平衡。"
+        en: "The next board showed how the body saves what it needs: reabsorption returns water to the blood, so the final urine is small in volume but rich in urea. Lin explained that good hydration makes this easier, because the body need not hoard every drop. A narrow tube named the ureter carried the fluid to a plastic bladder, and a small ring, the sphincter, guarded the urethra. When the ring relaxed, micturition could begin. The class watched the water flow into a cup.",
+        cn: "下一块展板展示了身体如何保存所需之物：重吸收把水分送回血液，因此最终尿液量少却富含尿素。林解释说，良好的水合状态让这一过程更轻松，因为身体不必囤积每一滴水。一根名为输尿管的细管把液体送到塑料膀胱，一个小环——括约肌——守着尿道。当小环放松时，排尿就可以开始。同学们看着水流进杯子。"
       },
       {
-        en: "The final display was about growing up. At puberty, each gonad begins to make steroid hormones such as oestrogen, progesterone and testosterone. In women, ovulation releases an egg from the ovary, and the uterus prepares for a possible pregnancy. If a baby begins to grow, the placenta feeds it, and later oxytocin and prolactin help the mother care for it. Maya was amazed that one tiny gland could shape so much of human life.",
-        cn: "最后的展品是关于成长的。到了青春期，每个性腺开始制造雌激素、孕酮和睾酮等类固醇激素。在女性体内，排卵把卵子从卵巢释放出来，子宫为可能的怀孕做好准备。如果胎儿开始发育，胎盘为它提供营养，之后催产素和催乳素帮助母亲照料它。玛雅惊讶于一个微小的腺体竟能塑造如此多的人类生活。"
+        en: "Lin then described what doctors look for. When blood pressure falls, the organ releases renin, and a blood test measures creatinine to judge how well filtering works. Failed excretion lets wastes accumulate, and oedema can swell the ankles. Some patients need dialysis, in which a machine cleans the blood for them. She also listed warning signs: hematuria, or blood in the urine, and nephritis, an inflammation of the filters. An infection called cystitis is common too, especially in cold weather.",
+        cn: "接着林介绍了医生会关注什么。当血压下降时，这个器官会释放肾素，而血液检查测量肌酐来判断过滤功能的好坏。排泄失败会让废物积聚，水肿可能使脚踝肿胀。有些患者需要透析，即由机器替他们清洁血液。她还列出了警示信号：血尿，也就是尿中带血，以及肾炎，即过滤单位的炎症。一种叫膀胱炎的感染也很常见，尤其是在寒冷天气。"
       },
       {
-        en: "Before leaving, Maya read about hormones that protect us in other ways. One hormone, erythropoietin, tells the body to make red blood cells, while aldosterone and vasopressin help the kidneys control salt and water. Even when we sleep or exercise, these chemicals work quietly. She realised that homeostasis depends on dozens of messages working together, and that understanding them could one day help doctors design better treatments.",
-        cn: "离开前，玛雅读到一些在其他方面保护我们的激素。促红细胞生成素告诉身体制造红细胞，而醛固酮和血管加压素帮助肾脏控制盐和水的平衡。即使在我们睡觉或运动时，这些化学物质也在悄然工作。她意识到，体内平衡依赖数十条信息协同运作，而理解它们或许有一天能帮助医生设计出更好的疗法。"
+        en: "The final panel was about problems that bring people to hospital. Incontinence can make a patient anxious, while dysuria makes every visit to the toilet painful. A stone, or calculus, may lodge in the narrow tube and block the flow completely. In severe cases a doctor passes a catheter to drain the bladder. Lin ended her talk with a reminder: these organs rarely complain, so paying attention to small changes can protect them for life.",
+        cn: "最后一块展板讲的是让人们就医的问题。尿失禁会让患者焦虑，而尿痛让每次如厕都痛苦不堪。结石可能卡在狭窄的管道里，完全堵住液流。严重情况下，医生会插入导尿管来排空膀胱。林以一句提醒结束演讲：这些器官很少「抱怨」，所以留意细微变化能终身保护它们。"
       }
     ]
   },
   grammar: [
     {
-      q: "The hormone level rises sharply ___ the body detects a drop in blood glucose.",
-      options: ["at the moment", "the moment", "in the moment", "by the moment"],
-      answer: 1,
-      explain: "考点：the moment 可用作连词，引导时间状语从句，意为『一……就……』，相当于 as soon as。空后 the body detects... 是一个完整的主谓结构，需要一个连词把前后两个分句连接起来，故选 B（the moment），整句意为『当身体察觉到血糖下降时，激素水平会迅速上升』。A（at the moment）是介词短语『此刻』，不能在句中作连词连接两个分句；C（in the moment）意为『在当时』，同样是介词短语，无连词功能；D（by the moment）为错误搭配，英语中没有这种用法。归纳：可引导时间状语从句的名词短语还有 the minute、the instant、the second、every time、the first time 等，均相当于 as soon as；注意区分 at the moment（此刻，作时间状语）与 the moment（一……就……，作连词）。"
+      q: "Equally important ___ the kidney's ability to conserve water when food is scarce.",
+      options: ["is", "are", "does", "it is"],
+      answer: 0,
+      explain: "考点：表语置于句首引起的完全倒装。当句首是表语（如 Equally important、Particularly crucial、Most valuable 等），且主语较长时，为保持句子平衡，常把表语提前，后接「系动词 + 主语」的完全倒装语序。本句真正的主语是 the kidney's ability to conserve water（单数名词 ability），故系动词用 is，选 A。正常语序为 The kidney's ability to conserve water is equally important when food is scarce.。B（are）与单数主语不一致；C（does）是助动词，需要实义动词且构成部分倒装，不能用于「系动词 + 主语」结构；D（it is）多出形式主语 it，造成双主语。类似例句：Equally impressive was the team's response. / Most valuable is the advice he offered."
     },
     {
-      q: "___ the gland is overactive or underactive, the body's chemistry is thrown off balance.",
-      options: ["If", "Whether", "Either", "Unless"],
-      answer: 1,
-      explain: "考点：whether ... or ... 引导让步状语从句，意为『无论是……还是……』，相当于 no matter whether ... or ...。句中有 or 连接两个相反的情况 overactive 与 underactive，需要 whether 与之呼应构成让步结构，故选 B（Whether），整句意为『无论腺体是过度活跃还是活动不足，身体的化学平衡都会被打破』。A（If）引导条件状语从句『如果』，不能与 or 构成『无论……还是……』的让步含义；C（Either）须与 or 搭配成 either ... or ... 表示『或者……或者……』，是并列结构，不能引导让步状语从句；D（Unless）意为『除非』，表否定条件，语义不通。归纳：whether ... or ... 引导让步状语从句时，从句用陈述语序，主句前不能再加 but；类似结构还有 whether ... or not 以及 no matter whether ... or ...。"
+      q: "The sample ___ contaminated — the results matched the control group perfectly.",
+      options: ["can't have been", "mustn't have been", "needn't have been", "shouldn't have been"],
+      answer: 0,
+      explain: "考点：情态动词 + have done 表对过去的推测与评价的辨析。can't / couldn't have done 表示对过去情况的否定推测，意为「不可能曾经……」，语气很强。破折号后的证据「结果与对照组完全吻合」表明样本不可能被污染，故选 A（can't have been），整句意为「样本不可能被污染——结果与对照组完全吻合」。B（mustn't have been）不是否定推测：mustn't 表「禁止」，且 must 表推测时一般不用于否定式；C（needn't have been）意为「本不必……（但实际上发生了）」，强调多余；D（shouldn't have been）意为「本不该……（但实际上发生了）」，侧重责备或评价，均不表示否定推测。归纳：对过去的肯定推测用 must have done，否定推测用 can't / couldn't have done，可能性较小的推测用 may / might have done。"
     }
   ]
 };

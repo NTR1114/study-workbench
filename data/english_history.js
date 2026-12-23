@@ -653,5 +653,11 @@ window.ENGLISH_HISTORY = [
     topic: "The Endocrine System: Hormones and the Chemistry of Balance（内分泌系统：激素与平衡的化学）",
     articleTitle: "The Body's Chemical Messengers: Inside the Endocrine System",
     words: ["endocrine","hormone","homeostasis","hypothalamus","pituitary","adrenal","adrenaline","insulin","glucagon","glucose","glycogen","gonad","puberty","oestrogen","progesterone","testosterone","ovulation","uterus","placenta","oxytocin","prolactin","thyroxine","aldosterone","vasopressin","steroid","leptin","erythropoietin","metabolic","thermostat","pregnancy"]
+  },
+  {
+    date: "2026-12-21",
+    topic: "The Kidneys, Urine and the Science of Filtration（肾脏、尿液与过滤的科学）",
+    articleTitle: "The Body's Quiet Filters: Inside the Kidneys",
+    words: ["kidney","renal","nephron","glomerulus","filtrate","reabsorption","filtration","tubule","medulla","capsule","ureter","bladder","urethra","sphincter","micturition","urine","urea","creatinine","renin","excretion","hydration","dialysis","catheter","cystitis","nephritis","incontinence","dysuria","hematuria","oedema","calculus"]
   }
 ];
