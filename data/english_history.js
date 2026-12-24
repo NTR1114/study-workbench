@@ -659,5 +659,11 @@ window.ENGLISH_HISTORY = [
     topic: "The Kidneys, Urine and the Science of Filtration（肾脏、尿液与过滤的科学）",
     articleTitle: "The Body's Quiet Filters: Inside the Kidneys",
     words: ["kidney","renal","nephron","glomerulus","filtrate","reabsorption","filtration","tubule","medulla","capsule","ureter","bladder","urethra","sphincter","micturition","urine","urea","creatinine","renin","excretion","hydration","dialysis","catheter","cystitis","nephritis","incontinence","dysuria","hematuria","oedema","calculus"]
+  },
+  {
+    date: "2026-12-23",
+    topic: "Bread, Baking and the Science of Leavened Dough（面包、烘焙与发酵面团的科学）",
+    articleTitle: "From Grain to Loaf: The Science of Bread",
+    words: ["dough","flour","gluten","knead","leaven","leavening","sourdough","starter","loaf","crumb","oven","bake","baking","batter","pastry","wheat","rye","barley","bran","starch","malt","elastic","chewy","airy","flaky","stale","bakery","mill","proofing","sift"]
   }
 ];

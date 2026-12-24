@@ -1,126 +1,127 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-12-21",
-  topic: "The Kidneys, Urine and the Science of Filtration（肾脏、尿液与过滤的科学）",
+  date: "2026-12-23",
+  topic: "Bread, Baking and the Science of Leavened Dough（面包、烘焙与发酵面团的科学）",
   article: {
-    title: "The Body's Quiet Filters: Inside the Kidneys",
-    titleCn: "身体沉默的过滤器：走进肾脏",
+    title: "From Grain to Loaf: The Science of Bread",
+    titleCn: "从谷物到面包：烘焙背后的科学",
     paras: [
       {
-        en: "Most people notice their kidneys only when something goes wrong. Yet these two fist-sized organs work without pause, filtering the blood sixty times a day. Each kidney holds about a million nephrons, tiny units that turn blood into filtrate. The process is selective: useful water and salts return to the body, while waste such as urea is kept for removal. This filtration keeps the internal environment stable, allowing cells to function even when diet or exercise changes the load.",
-        cn: "大多数人只有在肾脏出问题时才会注意到它。然而，这两个拳头大小的器官一刻不停地工作，每天过滤血液六十次。每个肾脏约有百万个肾单位，这些微小单元把血液变成滤液。这个过程极具选择性：有用的水和盐分回到体内，而尿素等废物则被留下等待清除。这种过滤维持了内环境的稳定，使细胞即使在饮食或运动改变负荷时也能正常运转。"
+        en: "For thousands of years, bread has been more than food; it has shaped each settlement and its ritual. Early flatbread was baked on stones, but the oven allowed a thicker loaf to rise evenly. Grain was ground at a mill, and the resulting flour was mixed with water into dough. Wheat became dominant because its proteins formed a stretchy network, whereas rye and barley made a denser cake. Today, the grain determines whether bread is airy or robust.",
+        cn: "数千年来，面包不只是食物，它还塑造着每一处聚落及其日常礼仪。早期的扁面包在石板上烤制，而烤炉让更厚的面包得以均匀膨胀。谷物在磨坊磨成粉，磨出的面粉再与水混合成面团。小麦因蛋白质能形成富有延展性的网络而占据主导，黑麦和大麦则做出更紧实的糕点。如今，谷物的选择决定面包是松软透气还是厚实耐嚼。"
       },
       {
-        en: "Inside each nephron, blood enters a knot of capillaries called the glomerulus, wrapped in a capsule. Pressure pushes water and small molecules out, leaving cells and large proteins behind. The resulting filtrate then passes through a long tubule, where reabsorption returns almost everything the body still needs. The surrounding medulla helps concentrate the fluid when water is scarce. By the time the journey ends, only a small fraction of the original liquid remains for excretion.",
-        cn: "在每个肾单位内部，血液进入一个叫做肾小球的毛细血管团，外部包裹着一层囊。压力把水和微小分子挤压出去，留下细胞和大分子蛋白质。由此产生的滤液随后流经一条长长的肾小管，在那里重吸收把身体仍需要的一切几乎全部送回。周围的髓质在水分稀缺时帮助浓缩液体。当这段旅程结束时，原始液体只剩一小部分等待排出。"
+        en: "The strength of that network comes from gluten, which develops when flour is moistened. Bakers knead the dough to align protein strands and trap tiny bubbles of gas, giving it an elastic quality that can stretch without tearing. During proofing, the dough rests while leavening agents inflate those bubbles. Bakers may sift the flour to remove lumps and introduce air, or add bran and malt for texture and a deeper colour. A well-handled dough feels smooth and springs back.",
+        cn: "这种网络的韧性来自面筋，它在面粉遇水时形成。面包师揉搓面团，使蛋白质纤维排列整齐并锁住微小气泡，赋予面团可拉伸而不断裂的弹性。在静置发酵阶段，面团得到休息，膨松剂则让气泡不断胀大。面粉可先过筛以去除结块、带入空气，或加入麸皮增添口感、加入麦芽加深色泽。揉到位的面团摸起来光滑，按压后会缓缓回弹。"
       },
       {
-        en: "The kidneys also act as chemists. They release renin, a hormone that helps control blood pressure, and they adjust salts and fluid to keep hydration steady. Doctors assess renal function by measuring creatinine in the blood, since this waste product is cleared at a fairly constant rate. When filtration fails, urea builds up and oedema may develop. Some patients need dialysis, a treatment that washes the blood through a machine, because the organs can no longer clean it themselves.",
-        cn: "肾脏还像化学家一样工作。它们释放肾素——一种帮助控制血压的激素——并调节盐分和体液以保持水合稳定。医生通过测量血液中的肌酐来评估肾功能，因为这种废物的清除速率相当恒定。当过滤失败时，尿素会积聚，水肿可能出现。有些患者需要透析，即用机器清洗血液的治疗，因为器官已无法自行完成清洁。"
+        en: "Leaven is what turns a heavy paste into a light crumb. Commercial baking often relies on cultivated yeast, while sourdough depends on a starter of wild organisms kept alive from one batch to the next. As they feed on starch and sugar, they release gas and mild acids that sharpen the taste and slow spoilage. Heat in the oven sets the structure, dries the crust and produces golden browning. The result is crisp outside yet tender and chewy within.",
+        cn: "发酵剂是把厚重面糊变成轻盈面包心的关键。工业化烘焙常使用人工培育的酵母，而酸面包依靠一桶传一桶、持续养活的野生微生物发酵种。这些微生物以淀粉和糖为食，释放气体与温和的酸，既让味道更鲜明，也延缓变质。烤炉中的高温使结构定型、表皮脱水，并形成金黄的褐变。成品外脆内嫩，富有嚼劲。"
       },
       {
-        en: "After filtration, urine leaves each kidney through a ureter and collects in the bladder, a stretchy sac that can hold several hundred millilitres. A ring of muscle, the sphincter, controls its release through the urethra. Infection can cause cystitis, while inflammation of the filtering units is called nephritis. A calculus, or stone, may block the flow and produce severe pain. Some patients report incontinence and dysuria, and a catheter may be required when normal micturition is impossible.",
-        cn: "过滤之后，尿液经输尿管离开每个肾脏，汇集到膀胱——一个有弹性的囊，可容纳数百毫升。一圈名为括约肌的肌肉控制尿液经尿道排出。感染可引起膀胱炎，而过滤单位的炎症则称为肾炎。结石可能堵塞通道并造成剧痛。有些患者会出现尿失禁和尿痛，当正常排尿无法进行时，可能需要插入导尿管。"
+        en: "Modern bakeries range from village bakehouses to industrial lines turning out thousands of loaves an hour. Pastry, batter-based cakes, biscuits and flatbreads all apply the same principles in different proportions: extra butter yields flaky layers, while more liquid produces a soft crumb. Fresh bread is prized for its aroma and texture, yet it stales quickly as starch molecules reorganise and moisture migrates. Wrapping or freezing slows this process, which is why even a humble loaf demands careful timing and skill.",
+        cn: "现代烘焙坊既包括乡村小作坊，也包括每小时产出上千条面包的工业生产线。酥皮点心、面糊蛋糕、饼干与扁面包都以不同比例运用着同样的原理：黄油更多会形成分层的酥皮，液体更多则带来柔软的面包心。新鲜面包因香气和口感而受珍视，但随着淀粉分子重新排列、水分迁移，它很快就会变陈。包裹或冷冻可减缓这一过程，这也正是一条寻常面包仍需要精准时机与手艺的原因。"
       }
     ],
     glossary: [
-      { w: "kidney", pos: "n.", p: "/ˈkɪdni/", cn: "肾；肾脏" },
-      { w: "nephron", pos: "n.", p: "/ˈnefrɒn/", cn: "肾单位" },
-      { w: "filtrate", pos: "n.", p: "/ˈfɪltreɪt/", cn: "滤液" },
-      { w: "urea", pos: "n.", p: "/jʊˈriːə/", cn: "尿素" },
-      { w: "filtration", pos: "n.", p: "/ˌfɪlˈtreɪʃn/", cn: "过滤；滤过" },
-      { w: "glomerulus", pos: "n.", p: "/ɡləˈmerələs/", cn: "肾小球" },
-      { w: "capsule", pos: "n.", p: "/ˈkæpsjuːl/", cn: "囊；被膜" },
-      { w: "tubule", pos: "n.", p: "/ˈtjuːbjuːl/", cn: "小管；细管" },
-      { w: "reabsorption", pos: "n.", p: "/ˌriːəbˈsɔːpʃn/", cn: "重吸收" },
-      { w: "medulla", pos: "n.", p: "/məˈdʌlə/", cn: "髓质" },
-      { w: "excretion", pos: "n.", p: "/ɪkˈskriːʃn/", cn: "排泄；排出物" },
-      { w: "renin", pos: "n.", p: "/ˈriːnɪn/", cn: "肾素" },
-      { w: "hydration", pos: "n.", p: "/haɪˈdreɪʃn/", cn: "水合作用；补水" },
-      { w: "renal", pos: "adj.", p: "/ˈriːnl/", cn: "肾脏的" },
-      { w: "creatinine", pos: "n.", p: "/kriˈætɪnɪn/", cn: "肌酐" },
-      { w: "oedema", pos: "n.", p: "/ɪˈdiːmə/", cn: "水肿" },
-      { w: "dialysis", pos: "n.", p: "/daɪˈæləsɪs/", cn: "透析" },
-      { w: "urine", pos: "n.", p: "/ˈjʊərɪn/", cn: "尿液" },
-      { w: "ureter", pos: "n.", p: "/juˈriːtə(r)/", cn: "输尿管" },
-      { w: "bladder", pos: "n.", p: "/ˈblædə(r)/", cn: "膀胱" },
-      { w: "sphincter", pos: "n.", p: "/ˈsfɪŋktə(r)/", cn: "括约肌" },
-      { w: "urethra", pos: "n.", p: "/juˈriːθrə/", cn: "尿道" },
-      { w: "cystitis", pos: "n.", p: "/sɪˈstaɪtɪs/", cn: "膀胱炎" },
-      { w: "nephritis", pos: "n.", p: "/neˈfraɪtɪs/", cn: "肾炎" },
-      { w: "calculus", pos: "n.", p: "/ˈkælkjələs/", cn: "结石" },
-      { w: "incontinence", pos: "n.", p: "/ɪnˈkɒntɪnəns/", cn: "失禁；不能自禁" },
-      { w: "dysuria", pos: "n.", p: "/dɪsˈjʊəriə/", cn: "尿痛；排尿困难" },
-      { w: "catheter", pos: "n.", p: "/ˈkæθɪtə(r)/", cn: "导尿管；导管" },
-      { w: "micturition", pos: "n.", p: "/ˌmɪktʃʊˈrɪʃn/", cn: "排尿" }
+      { w: "bread", pos: "n.", p: "/bred/", cn: "面包" },
+      { w: "flaky", pos: "adj.", p: "/ˈfleɪki/", cn: "酥脆分层的" },
+      { w: "flatbread", pos: "n.", p: "/ˈflætbred/", cn: "扁面包；薄饼" },
+      { w: "oven", pos: "n.", p: "/ˈʌvn/", cn: "烤炉；烤箱" },
+      { w: "loaf", pos: "n.", p: "/ləʊf/", cn: "一条（面包）" },
+      { w: "mill", pos: "n.", p: "/mɪl/", cn: "磨坊；研磨机" },
+      { w: "flour", pos: "n.", p: "/ˈflaʊə(r)/", cn: "面粉" },
+      { w: "dough", pos: "n.", p: "/dəʊ/", cn: "面团" },
+      { w: "wheat", pos: "n.", p: "/wiːt/", cn: "小麦" },
+      { w: "stretchy", pos: "adj.", p: "/ˈstretʃi/", cn: "有延展性的；可拉伸的" },
+      { w: "rye", pos: "n.", p: "/raɪ/", cn: "黑麦" },
+      { w: "barley", pos: "n.", p: "/ˈbɑːli/", cn: "大麦" },
+      { w: "airy", pos: "adj.", p: "/ˈeəri/", cn: "松软透气的" },
+      { w: "gluten", pos: "n.", p: "/ˈɡluːtən/", cn: "面筋；麸质" },
+      { w: "knead", pos: "v.", p: "/niːd/", cn: "揉；揉面" },
+      { w: "align", pos: "v.", p: "/əˈlaɪn/", cn: "使排成一线；使对齐" },
+      { w: "elastic", pos: "adj.", p: "/ɪˈlæstɪk/", cn: "有弹性的" },
+      { w: "proofing", pos: "n.", p: "/ˈpruːfɪŋ/", cn: "静置发酵" },
+      { w: "leavening", pos: "n.", p: "/ˈlevənɪŋ/", cn: "发酵；膨松" },
+      { w: "sift", pos: "v.", p: "/sɪft/", cn: "筛；过筛" },
+      { w: "bran", pos: "n.", p: "/bræn/", cn: "麸皮" },
+      { w: "malt", pos: "n.", p: "/mɔːlt/", cn: "麦芽" },
+      { w: "leaven", pos: "n.", p: "/ˈlevn/", cn: "发酵剂；酵母" },
+      { w: "crumb", pos: "n.", p: "/krʌm/", cn: "面包心；碎屑" },
+      { w: "sourdough", pos: "n.", p: "/ˈsaʊədəʊ/", cn: "酸面包；老面发酵面团" },
+      { w: "starter", pos: "n.", p: "/ˈstɑːtə(r)/", cn: "发酵种；引子" },
+      { w: "starch", pos: "n.", p: "/stɑːtʃ/", cn: "淀粉" },
+      { w: "spoilage", pos: "n.", p: "/ˈspɔɪlɪdʒ/", cn: "变质；腐败" },
+      { w: "browning", pos: "n.", p: "/ˈbraʊnɪŋ/", cn: "褐变；上色" },
+      { w: "tender", pos: "adj.", p: "/ˈtendə(r)/", cn: "嫩的；柔软的" }
     ]
   },
   words: [
-    { w: "kidney", pos: "n.", p: "/ˈkɪdni/", cn: "肾；肾脏", ex: "Each kidney filters about a hundred litres of blood every day.", exCn: "每个肾脏每天过滤大约一百升血液。" },
-    { w: "renal", pos: "adj.", p: "/ˈriːnl/", cn: "肾脏的", ex: "Doctors use a blood test to assess renal function.", exCn: "医生用血液检查来评估肾功能。" },
-    { w: "nephron", pos: "n.", p: "/ˈnefrɒn/", cn: "肾单位", ex: "A single nephron is small, yet millions of them clean the blood.", exCn: "单个肾单位很小，但数百万个肾单位能清洁血液。" },
-    { w: "glomerulus", pos: "n.", p: "/ɡləˈmerələs/", cn: "肾小球", ex: "The glomerulus pushes water out of the blood under pressure.", exCn: "肾小球在压力下把水从血液中挤压出来。" },
-    { w: "filtrate", pos: "n.", p: "/ˈfɪltreɪt/", cn: "滤液", ex: "The filtrate passes along a tubule before it becomes urine.", exCn: "滤液沿着肾小管流动，之后变成尿液。" },
-    { w: "reabsorption", pos: "n.", p: "/ˌriːəbˈsɔːpʃn/", cn: "重吸收", ex: "The process of reabsorption returns most of the water to the bloodstream.", exCn: "重吸收过程把大部分水分送回血流。" },
-    { w: "filtration", pos: "n.", p: "/ˌfɪlˈtreɪʃn/", cn: "过滤；滤过", ex: "Kidney filtration depends on a steady blood pressure.", exCn: "肾脏的过滤依赖稳定的血压。" },
-    { w: "tubule", pos: "n.", p: "/ˈtjuːbjuːl/", cn: "小管；细管", ex: "A long tubule carries the filtrate towards the collection duct.", exCn: "一条长长的肾小管把滤液输送到集合管。" },
-    { w: "medulla", pos: "n.", p: "/məˈdʌlə/", cn: "髓质", ex: "The medulla helps the kidney concentrate urine when water is scarce.", exCn: "当水分不足时，肾髓质帮助肾脏浓缩尿液。" },
-    { w: "capsule", pos: "n.", p: "/ˈkæpsjuːl/", cn: "囊；被膜", ex: "A thin capsule surrounds each glomerulus like a cup.", exCn: "一层薄囊像杯子一样包裹着每个肾小球。" },
-    { w: "ureter", pos: "n.", p: "/juˈriːtə(r)/", cn: "输尿管", ex: "A narrow ureter carries urine down to the bladder.", exCn: "一条细窄的输尿管把尿液输送到膀胱。" },
-    { w: "bladder", pos: "n.", p: "/ˈblædə(r)/", cn: "膀胱", ex: "The bladder can expand as it fills with urine.", exCn: "膀胱随着尿液充盈而扩张。" },
-    { w: "urethra", pos: "n.", p: "/juˈriːθrə/", cn: "尿道", ex: "Muscles around the urethra control the release of urine.", exCn: "尿道周围的肌肉控制尿液的排出。" },
-    { w: "sphincter", pos: "n.", p: "/ˈsfɪŋktə(r)/", cn: "括约肌", ex: "A sphincter at the bladder outlet opens and closes voluntarily.", exCn: "膀胱出口处的括约肌可以随意开合。" },
-    { w: "micturition", pos: "n.", p: "/ˌmɪktʃʊˈrɪʃn/", cn: "排尿", ex: "Normal micturition depends on both muscles and nerves.", exCn: "正常排尿依赖肌肉和神经的共同作用。" },
-    { w: "urine", pos: "n.", p: "/ˈjʊərɪn/", cn: "尿液", ex: "Dark urine may signal that the body needs more water.", exCn: "深色的尿液可能表示身体需要更多水分。" },
-    { w: "urea", pos: "n.", p: "/jʊˈriːə/", cn: "尿素", ex: "The liver makes urea, which the kidneys later remove.", exCn: "肝脏产生尿素，之后由肾脏清除。" },
-    { w: "creatinine", pos: "n.", p: "/kriˈætɪnɪn/", cn: "肌酐", ex: "A high creatinine level can suggest reduced kidney function.", exCn: "肌酐水平偏高可能提示肾功能下降。" },
-    { w: "renin", pos: "n.", p: "/ˈriːnɪn/", cn: "肾素", ex: "The kidneys release renin when blood pressure falls.", exCn: "血压下降时，肾脏会释放肾素。" },
-    { w: "excretion", pos: "n.", p: "/ɪkˈskriːʃn/", cn: "排泄；排出物", ex: "The excretion of waste keeps the blood clean.", exCn: "废物的排泄使血液保持清洁。" },
-    { w: "hydration", pos: "n.", p: "/haɪˈdreɪʃn/", cn: "水合作用；补水", ex: "Good hydration helps the kidneys work efficiently.", exCn: "良好的水合状态有助于肾脏高效工作。" },
-    { w: "dialysis", pos: "n.", p: "/daɪˈæləsɪs/", cn: "透析", ex: "Many patients rely on dialysis when the kidneys can no longer filter blood.", exCn: "当肾脏无法再过滤血液时，许多患者依赖透析。" },
-    { w: "catheter", pos: "n.", p: "/ˈkæθɪtə(r)/", cn: "导尿管；导管", ex: "A nurse inserted a catheter to drain the bladder.", exCn: "护士插入导尿管以排空膀胱。" },
-    { w: "cystitis", pos: "n.", p: "/sɪˈstaɪtɪs/", cn: "膀胱炎", ex: "A painful infection called cystitis often requires treatment.", exCn: "膀胱炎这种令人疼痛的感染通常需要治疗。" },
-    { w: "nephritis", pos: "n.", p: "/neˈfraɪtɪs/", cn: "肾炎", ex: "Doctors diagnose nephritis when the filtering units become inflamed.", exCn: "当过滤单位发生炎症时，医生会诊断为肾炎。" },
-    { w: "incontinence", pos: "n.", p: "/ɪnˈkɒntɪnəns/", cn: "失禁；不能自禁", ex: "Some patients experience incontinence after the surgery.", exCn: "有些患者在手术后会出现尿失禁。" },
-    { w: "dysuria", pos: "n.", p: "/dɪsˈjʊəriə/", cn: "尿痛；排尿困难", ex: "A burning feeling of dysuria can make visits to the toilet unpleasant.", exCn: "尿痛的灼烧感会让如厕变得难受。" },
-    { w: "hematuria", pos: "n.", p: "/ˌheməˈtjʊəriə/", cn: "血尿", ex: "Doctors may order tests if hematuria appears in a sample.", exCn: "如果尿样中出现血尿，医生可能会安排检查。" },
-    { w: "oedema", pos: "n.", p: "/ɪˈdiːmə/", cn: "水肿", ex: "Fluid retention can cause oedema around the ankles.", exCn: "体液滞留会导致脚踝周围水肿。" },
-    { w: "calculus", pos: "n.", p: "/ˈkælkjələs/", cn: "结石", ex: "A calculus can block the ureter and cause sharp pain.", exCn: "结石可能堵塞输尿管并引起剧痛。" }
+    { w: "dough", pos: "n.", p: "/dəʊ/", cn: "面团", ex: "The baker left the dough to rest in a warm room.", exCn: "面包师把面团放在温暖的房间里静置。" },
+    { w: "flour", pos: "n.", p: "/ˈflaʊə(r)/", cn: "面粉", ex: "Fine flour absorbs water more evenly than coarse grain.", exCn: "细面粉比粗谷物粉更均匀地吸水。" },
+    { w: "gluten", pos: "n.", p: "/ˈɡluːtən/", cn: "面筋；麸质", ex: "The gluten in wheat flour forms an elastic network.", exCn: "小麦粉中的面筋形成有弹性的网络。" },
+    { w: "knead", pos: "v.", p: "/niːd/", cn: "揉；揉面", ex: "You must knead the mixture until it becomes smooth.", exCn: "你必须把混合物揉到光滑为止。" },
+    { w: "leaven", pos: "n.", p: "/ˈlevn/", cn: "发酵剂；酵母", ex: "A small amount of leaven can transform dense dough.", exCn: "少量发酵剂就能改变紧实的面团。" },
+    { w: "leavening", pos: "n.", p: "/ˈlevənɪŋ/", cn: "发酵；膨松", ex: "Slow leavening gives the loaf a deeper taste.", exCn: "缓慢的发酵让面包滋味更醇厚。" },
+    { w: "sourdough", pos: "n.", p: "/ˈsaʊədəʊ/", cn: "酸面包；老面发酵面团", ex: "Many bakeries prize sourdough for its distinct taste and keeping quality.", exCn: "许多面包店看重酸面包独特的味道和耐放的特性。" },
+    { w: "starter", pos: "n.", p: "/ˈstɑːtə(r)/", cn: "发酵种；引子", ex: "A starter is fed with flour and water every day.", exCn: "发酵种每天都要喂以面粉和水。" },
+    { w: "loaf", pos: "n.", p: "/ləʊf/", cn: "一条（面包）", ex: "A freshly baked loaf is best eaten within two days.", exCn: "刚烤好的面包最好在两天内吃完。" },
+    { w: "crumb", pos: "n.", p: "/krʌm/", cn: "面包心；碎屑", ex: "A good crumb should be light and evenly filled with tiny holes.", exCn: "好的面包心应当轻盈，且均匀分布着细小气孔。" },
+    { w: "oven", pos: "n.", p: "/ˈʌvn/", cn: "烤炉；烤箱", ex: "The oven must reach a high heat before the tray goes in.", exCn: "烤盘放入前，烤箱必须先达到高温。" },
+    { w: "bake", pos: "v.", p: "/beɪk/", cn: "烘焙；烤", ex: "They bake their bread in a wood-fired brick oven.", exCn: "他们在砖砌的柴火炉里烤面包。" },
+    { w: "baking", pos: "n.", p: "/ˈbeɪkɪŋ/", cn: "烘焙（术）", ex: "Baking is part science and part patient craft.", exCn: "烘焙一半是科学，一半是需要耐心的手艺。" },
+    { w: "batter", pos: "n.", p: "/ˈbætə(r)/", cn: "面糊", ex: "Pour the batter into a greased pan before it thickens.", exCn: "在面糊变稠前把它倒入抹了油的烤盘。" },
+    { w: "pastry", pos: "n.", p: "/ˈpeɪstri/", cn: "酥皮点心；糕点", ex: "Flaky pastry requires cold butter and gentle handling.", exCn: "酥皮糕点需要冰冷的黄油和轻柔的操作。" },
+    { w: "wheat", pos: "n.", p: "/wiːt/", cn: "小麦", ex: "Most bread is made from wheat because of its strong proteins.", exCn: "大多数面包用小麦制作，因其蛋白质筋力强。" },
+    { w: "rye", pos: "n.", p: "/raɪ/", cn: "黑麦", ex: "Rye produces a darker loaf with a denser texture.", exCn: "黑麦做出的面包颜色更深、质地更紧实。" },
+    { w: "barley", pos: "n.", p: "/ˈbɑːli/", cn: "大麦", ex: "Barley was a staple grain in ancient baking.", exCn: "大麦是古代烘焙中的主要谷物。" },
+    { w: "bran", pos: "n.", p: "/bræn/", cn: "麸皮", ex: "Adding bran adds texture but makes the crumb heavier.", exCn: "加入麸皮会增添口感，但会让面包心更厚重。" },
+    { w: "starch", pos: "n.", p: "/stɑːtʃ/", cn: "淀粉", ex: "Starch absorbs water and later firms up as the bread cools.", exCn: "淀粉先吸水，随后在面包冷却时定型变硬。" },
+    { w: "malt", pos: "n.", p: "/mɔːlt/", cn: "麦芽", ex: "A spoonful of malt deepens the colour of the baked loaf.", exCn: "一勺麦芽能让烤好的面包颜色更深。" },
+    { w: "elastic", pos: "adj.", p: "/ɪˈlæstɪk/", cn: "有弹性的；可伸展的", ex: "The dough becomes elastic after several minutes of kneading.", exCn: "揉几分钟后，面团就变得有弹性。" },
+    { w: "chewy", pos: "adj.", p: "/ˈtʃuːi/", cn: "有嚼劲的", ex: "A chewy texture is typical of wholegrain bread.", exCn: "有嚼劲是全麦面包的典型口感。" },
+    { w: "airy", pos: "adj.", p: "/ˈeəri/", cn: "轻盈透气的；松软的", ex: "Slow proofing creates an airy interior with large holes.", exCn: "缓慢发酵能形成气孔较大的松软内部。" },
+    { w: "flaky", pos: "adj.", p: "/ˈfleɪki/", cn: "酥脆分层的", ex: "Each layer of flaky pastry separates as it bakes.", exCn: "酥皮点心的每一层在烘烤时都会分开。" },
+    { w: "stale", pos: "adj.", p: "/steɪl/", cn: "不新鲜的；变陈的", ex: "Bread goes stale when moisture moves out of the crumb.", exCn: "当水分从面包心流失时，面包就会变陈。" },
+    { w: "bakery", pos: "n.", p: "/ˈbeɪkəri/", cn: "面包店；烘焙坊", ex: "The village bakery opens at five every morning.", exCn: "村里的面包店每天清晨五点开门。" },
+    { w: "mill", pos: "n.", p: "/mɪl/", cn: "磨坊；研磨机", ex: "Grain was ground at the mill before it reached the baker.", exCn: "谷物先送到磨坊磨成粉，再交到面包师手中。" },
+    { w: "proofing", pos: "n.", p: "/ˈpruːfɪŋ/", cn: "静置发酵", ex: "Proofing allows the dough to expand before baking.", exCn: "静置发酵让面团在烘烤前充分膨胀。" },
+    { w: "sift", pos: "v.", p: "/sɪft/", cn: "筛；过筛", ex: "Bakers sift the flour to break up lumps and lighten the mixture.", exCn: "面包师把面粉过筛，以打散结块并使混合物更蓬松。" }
   ],
   vocabArticle: {
-    title: "Lin Builds a Model of the Kidneys（林制作肾脏模型）",
-    titleCn: "林制作肾脏模型",
+    title: "A Morning at the Village Bakery（乡村面包店的清晨）",
+    titleCn: "乡村面包店的清晨",
     paras: [
       {
-        en: "At a school science fair, Lin built a model of a kidney to explain renal filtration. She showed a million tiny units: each nephron had a glomerulus wrapped in a capsule. In her model, water and salts left the blood as filtrate, while cells stayed behind. A long coloured string stood for the tubule, and a sponge beneath it represented the medulla. Her teacher asked why the organ worked so quietly. Lin smiled: because the filtration never stops, even during sleep.",
-        cn: "在学校科学展上，林制作了一个肾脏模型来解释肾脏过滤。她展示了一百万个微小单元：每个肾单位都有一个被囊包裹的肾小球。在她的模型中，水和盐分以滤液的形式离开血液，而细胞被留下。一根长长的彩色细绳代表肾小管，下面的海绵代表髓质。老师问这个器官为何如此安静地工作。林笑着说：因为过滤从不停止，即使在睡眠时也是如此。"
+        en: "At dawn, the village bakery opens, and the baker checks the mill records. Wheat, rye and barley arrive from nearby fields, and a little bran is set aside for each darker loaf. After the grain is ground, the workers sift the flour twice to remove lumps. Warm water is stirred in, and soon a soft dough forms. Nothing enters the oven until the baker is sure the mixture has the right weight and feel.",
+        cn: "天刚亮，村里的面包店就开门了，面包师先核对磨坊的收成记录。小麦、黑麦和大麦从附近的田地运来，还会留出一点麸皮，用来制作颜色更深的面包。谷物磨碎后，面粉要过筛两遍以去除结块。温水和入其中，不一会儿便揉成柔软的面团。只有确认混合物的分量和手感合适，面包师才会把烤盘送进烤炉。"
       },
       {
-        en: "The next board showed how the body saves what it needs: reabsorption returns water to the blood, so the final urine is small in volume but rich in urea. Lin explained that good hydration makes this easier, because the body need not hoard every drop. A narrow tube named the ureter carried the fluid to a plastic bladder, and a small ring, the sphincter, guarded the urethra. When the ring relaxed, micturition could begin. The class watched the water flow into a cup.",
-        cn: "下一块展板展示了身体如何保存所需之物：重吸收把水分送回血液，因此最终尿液量少却富含尿素。林解释说，良好的水合状态让这一过程更轻松，因为身体不必囤积每一滴水。一根名为输尿管的细管把液体送到塑料膀胱，一个小环——括约肌——守着尿道。当小环放松时，排尿就可以开始。同学们看着水流进杯子。"
+        en: "The real work begins with gluten. The baker must knead the dough until the proteins form an elastic web that holds gas. Yet patience matters just as much: proofing gives the dough time to rest, and slow leavening lets tiny bubbles expand. A light dusting of flour prevents sticking, while a spoonful of malt adds colour and depth. The dough should spring back gently when pressed, neither stiff nor slack.",
+        cn: "真正的工作始于面筋。面包师必须揉搓面团，直到蛋白质形成能够锁住气体的弹性网络。然而耐心同样重要：静置发酵让面团得到休息，缓慢的膨松过程则让微小气泡逐渐胀大。薄薄撒上一层面粉可防粘连，一勺麦芽则增添色泽与醇厚感。按压时面团应轻柔回弹，既不过硬也不松垮。"
       },
       {
-        en: "Lin then described what doctors look for. When blood pressure falls, the organ releases renin, and a blood test measures creatinine to judge how well filtering works. Failed excretion lets wastes accumulate, and oedema can swell the ankles. Some patients need dialysis, in which a machine cleans the blood for them. She also listed warning signs: hematuria, or blood in the urine, and nephritis, an inflammation of the filters. An infection called cystitis is common too, especially in cold weather.",
-        cn: "接着林介绍了医生会关注什么。当血压下降时，这个器官会释放肾素，而血液检查测量肌酐来判断过滤功能的好坏。排泄失败会让废物积聚，水肿可能使脚踝肿胀。有些患者需要透析，即由机器替他们清洁血液。她还列出了警示信号：血尿，也就是尿中带血，以及肾炎，即过滤单位的炎症。一种叫膀胱炎的感染也很常见，尤其是在寒冷天气。"
+        en: "On the next bench sits a glass jar of starter, fed daily with flour and water. It is the heart of the sourdough, a wild form of leaven that gives the bread its sharp taste. As the organisms feed on starch, they release gas and mild acids. Elsewhere, a thinner batter is prepared for cakes, and cold butter is folded into pastry so that each flaky layer will separate in the heat.",
+        cn: "旁边的工作台上摆着一小罐发酵种，每天都要用面粉和水喂养。它是酸面包的灵魂，是一种野生发酵剂，赋予面包鲜明的酸香。微生物以淀粉为食，释放气体和温和的有机酸。另一边，更稀的面糊被调来制作蛋糕，冰冷的黄油则被叠入酥皮，好让每一层在受热时层层分离。"
       },
       {
-        en: "The final panel was about problems that bring people to hospital. Incontinence can make a patient anxious, while dysuria makes every visit to the toilet painful. A stone, or calculus, may lodge in the narrow tube and block the flow completely. In severe cases a doctor passes a catheter to drain the bladder. Lin ended her talk with a reminder: these organs rarely complain, so paying attention to small changes can protect them for life.",
-        cn: "最后一块展板讲的是让人们就医的问题。尿失禁会让患者焦虑，而尿痛让每次如厕都痛苦不堪。结石可能卡在狭窄的管道里，完全堵住液流。严重情况下，医生会插入导尿管来排空膀胱。林以一句提醒结束演讲：这些器官很少「抱怨」，所以留意细微变化能终身保护它们。"
+        en: "By noon, the trays go into the blazing oven. Careful baking turns a heavy mass into a golden loaf with a crisp surface and an airy crumb inside. Some customers prefer a chewy texture from a longer bake, while others want a soft slice for breakfast. By evening, any bread left on the shelf will taste stale, because starch slowly hardens as moisture escapes. That is why the baker plans each batch for a single day.",
+        cn: "到中午，烤盘便进入炽热的烤炉。细致烘焙把沉甸甸的面团变成金黄的面包：外皮酥脆，内里面包心松软透气。有些顾客偏爱久烤带来的嚼劲，另一些则想要一片柔软的面包当早餐。到了傍晚，货架上剩下的面包就会变陈，因为水分流失后淀粉会慢慢变硬。正因如此，面包师每天都按当日销量精心安排每一炉。"
       }
     ]
   },
   grammar: [
     {
-      q: "Equally important ___ the kidney's ability to conserve water when food is scarce.",
-      options: ["is", "are", "does", "it is"],
-      answer: 0,
-      explain: "考点：表语置于句首引起的完全倒装。当句首是表语（如 Equally important、Particularly crucial、Most valuable 等），且主语较长时，为保持句子平衡，常把表语提前，后接「系动词 + 主语」的完全倒装语序。本句真正的主语是 the kidney's ability to conserve water（单数名词 ability），故系动词用 is，选 A。正常语序为 The kidney's ability to conserve water is equally important when food is scarce.。B（are）与单数主语不一致；C（does）是助动词，需要实义动词且构成部分倒装，不能用于「系动词 + 主语」结构；D（it is）多出形式主语 it，造成双主语。类似例句：Equally impressive was the team's response. / Most valuable is the advice he offered."
+      q: "Neither the head baker nor the assistants ___ familiar with the new sourdough starter.",
+      options: ["is", "are", "has", "was"],
+      answer: 1,
+      explain: "考点：neither...nor 连接并列主语时的主谓一致（就近原则）。当 neither...nor、either...or、not only...but also 等成对连词连接两个主语时，谓语动词的单复数须与靠近它的那个主语保持一致。本句离谓语最近的主语是复数名词 the assistants，因此系动词用 are，选 B。A（is）和 D（was）误与较远的单数主语 the head baker 一致；C（has）既与复数主语不搭配，也不能与形容词 familiar 构成系表结构（应为 have been familiar，但同样违反就近原则）。对比：Neither the assistants nor the head baker is familiar with it.（靠近的是单数 the head baker，故用 is）。注意与 together with / as well as 的「就远原则」区分：The baker, together with the assistants, is familiar with it."
     },
     {
-      q: "The sample ___ contaminated — the results matched the control group perfectly.",
-      options: ["can't have been", "mustn't have been", "needn't have been", "shouldn't have been"],
-      answer: 0,
-      explain: "考点：情态动词 + have done 表对过去的推测与评价的辨析。can't / couldn't have done 表示对过去情况的否定推测，意为「不可能曾经……」，语气很强。破折号后的证据「结果与对照组完全吻合」表明样本不可能被污染，故选 A（can't have been），整句意为「样本不可能被污染——结果与对照组完全吻合」。B（mustn't have been）不是否定推测：mustn't 表「禁止」，且 must 表推测时一般不用于否定式；C（needn't have been）意为「本不必……（但实际上发生了）」，强调多余；D（shouldn't have been）意为「本不该……（但实际上发生了）」，侧重责备或评价，均不表示否定推测。归纳：对过去的肯定推测用 must have done，否定推测用 can't / couldn't have done，可能性较小的推测用 may / might have done。"
+      q: "So quickly ___ that the loaves had to be removed from the oven ahead of schedule.",
+      options: ["the dough rose", "did the dough rise", "rose the dough", "the dough did rise"],
+      answer: 1,
+      explain: "考点：so + 形容词/副词置于句首引起的部分倒装。当 so + adj./adv. 位于句首，后接 that 引导的结果状语从句时，主句须用部分倒装，即把助动词提到主语之前，结构为「So + adj./adv. + 助动词 + 主语 + 动词原形 + that...」。本句中 quickly 为副词，主句谓语 rose 是一般过去时，需借助助动词 did 并置于主语 the dough 之前，后接动词原形 rise，故选 B（did the dough rise）。A 未倒装；C 把实义动词 rose 直接提前，混淆了完全倒装与部分倒装（仅当谓语为 be 或不及物动词且无助动词时某些完全倒装才如此，但 so...that 结构要求借助助动词）；D 把 did 留在主语之后，不是倒装语序。还原语序：The dough rose so quickly that the loaves had to be removed from the oven ahead of schedule. 类似例句：So fiercely did the wind blow that the shutters broke."
     }
   ]
 };
