@@ -665,5 +665,17 @@ window.ENGLISH_HISTORY = [
     topic: "Bread, Baking and the Science of Leavened Dough（面包、烘焙与发酵面团的科学）",
     articleTitle: "From Grain to Loaf: The Science of Bread",
     words: ["dough","flour","gluten","knead","leaven","leavening","sourdough","starter","loaf","crumb","oven","bake","baking","batter","pastry","wheat","rye","barley","bran","starch","malt","elastic","chewy","airy","flaky","stale","bakery","mill","proofing","sift"]
+  },
+  {
+    date: "2026-12-24",
+    topic: "Bridges, Tunnels and the Engineering of Connection（桥梁、隧道与连通工程）",
+    articleTitle: "Spanning the Gap: How Bridges and Tunnels Connect the World",
+    words: ["tunnel","arch","girder","truss","pier","abutment","span","suspension","viaduct","aqueduct","culvert","caisson","foundation","pylon","parapet","cantilever","buttress","vault","beam","load","compression","roadway","overpass","underpass","flyover","interchange","prestress","reinforcement","rivet","deflect"]
+  },
+  {
+    date: "2026-12-25",
+    topic: "Law, Courts and the Administration of Justice（法律、法庭与司法体系）",
+    articleTitle: "How Courts Turn Written Rules into Justice",
+    words: ["statute","amendment","codify","enforceable","adjudicate","plaintiff","defendant","jurisprudence","solicitor","barrister","testimony","affidavit","subpoena","perjury","proceeding","jury","deliberation","magistrate","tort","negligence","damages","compensation","plead","allegation","injunction","lawsuit","precedent","appellate","arbitration","tribunal"]
   }
 ];
