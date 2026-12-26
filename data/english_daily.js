@@ -1,127 +1,125 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-12-25",
-  topic: "Law, Courts and the Administration of Justice（法律、法庭与司法体系）",
+  date: "2026-12-26",
+  topic: "Cheese, Dairy and the Science of Fermented Milk（奶酪、乳制品与发酵乳的科学）",
   article: {
-    title: "How Courts Turn Written Rules into Justice",
-    titleCn: "法庭如何把成文规则转化为公正",
+    title: "The Science of Cheese: How Milk Becomes a Living Food",
+    titleCn: "奶酪的科学：牛奶如何变成有生命的食物",
     paras: [
       {
-        en: "Every society needs rules that turn private disputes into public decisions. A statute is a written law passed by a legislature, while an amendment revises its wording as times change. In many countries, legislators codify such rules so citizens can see which obligation is enforceable. Courts then adjudicate claims between a plaintiff and a defendant, balancing individual rights against community interests. This evolving body of reasoning, known as jurisprudence, guides how older principles meet new problems.",
-        cn: "每个社会都需要能把私人纠纷转化为公共裁决的规则。成文法是立法机构通过的法律，而修正条款则随时代变化修订其措辞。在许多国家，立法者把这些规则编纂起来，使公民能够看清哪一项义务具有可执行性。随后，法院在原告与被告之间裁决诉求，在个人权利与共同体利益之间取得平衡。这套不断演进的推理体系被称为法理学，它指引着古老原则如何应对新问题。"
+        en: "Long before refrigeration, people discovered that milk left in a warm vessel would curdle and separate into solid curd and watery whey. This accident became the foundation of cheese making, a craft that turned a perishable liquid into a durable food. Fresh milk from animals in lactation contains casein, butterfat and lactose, all of which invite microbial change. By straining the curd through cheesecloth and pressing it, early herders could keep the solids for weeks while the liquid drained away.",
+        cn: "早在冷藏技术出现之前，人们就发现留在温暖容器里的牛奶会凝结，分离成固态凝乳与液态乳清。这一偶然发现成了奶酪制作的起点：一门把易腐液体变成耐储食物的手艺。处于哺乳期的动物所产的鲜奶含有酪蛋白、乳脂和乳糖，这些成分都容易引发微生物变化。早期牧民用粗棉布滤出凝乳并压榨成型，便能把固体保存数周，同时让水分慢慢流走。"
       },
       {
-        en: "Inside a court, procedure matters as much as principle. A solicitor prepares the case, while a barrister presents arguments before the judge. Witnesses give testimony, sometimes backed by a written affidavit, and a subpoena can compel a reluctant person to attend. Giving false evidence is perjury, an offence that undermines the whole proceeding. In serious cases, a jury of citizens hears the facts and retires for deliberation, whereas a magistrate handles lesser matters alone.",
-        cn: "在法庭之内，程序与原则同等重要。事务律师负责准备案件，而出庭大律师则在法官面前陈述主张。证人提供证词，有时还附有书面宣誓书；传票可以强制不愿配合的人到庭。作伪证会破坏整个诉讼程序的可信度，本身即属违法行为。在较严重的案件中，由普通公民组成的陪审团听取事实后退庭评议，而治安法官则独自处理较轻的事项。"
+        en: "Modern dairies control what once happened by chance. A separator can skim milk to adjust its butterfat, and processors pasteurise or homogenise it before fermentation begins. To make firm cheese, rennet is added so that casein molecules coagulate into a gel, trapping fat and water. Meanwhile, harmless bacteria convert lactose into lactic acid, lowering acidity and helping the curd firm up. These steps make the outcome predictable without destroying the character of the milk.",
+        cn: "现代乳品厂掌控着过去全凭偶然发生的过程。离心分离器可以撇去部分乳脂以调节奶油含量，加工者还会对牛奶进行巴氏杀菌或均质处理，之后才开始发酵。制作硬质奶酪时需加入凝乳酶，使酪蛋白分子凝结成凝胶，把脂肪与水分包裹其中。与此同时，无害细菌把乳糖转化为乳酸，降低酸碱度并帮助凝乳收紧。这些步骤让结果更可预测，却不破坏牛奶本身的风味特质。"
       },
       {
-        en: "Not every dispute concerns crime. A tort is a civil wrong, such as negligence, where one party's carelessness causes harm to another. The injured person may sue for damages, asking the court to award compensation rather than impose a penalty. Both sides must plead their facts clearly, and the defendant may deny the allegation. Where immediate harm threatens, a judge can grant an injunction to halt the conduct before the lawsuit ends. Civil cases likewise depend on fairness and reason.",
-        cn: "并非所有纠纷都涉及犯罪。侵权行为属于民事不法，例如因疏忽致使他人受损。受损方可就损害赔偿提起诉讼，要求法院判给补偿而非施加刑罚。双方都必须清楚陈述事实，被告则可以否认指控。若迫在眉睫的损害仍在持续，法官可颁布禁令，在诉讼结束前制止该行为。民事案件同样依赖公正与情理。"
+        en: "Time transforms that fresh curd into hundreds of distinct varieties. During ripening, enzymes and microbes alter flavour, texture and aroma, while the rind protects the interior from drying out. A skilled affineur turns each wheel regularly and monitors humidity in the cellar. Some styles, such as cheddar, are pressed and aged for months; brie develops a soft white coat; parmesan hardens for years; and feta is cured in brine. Each technique reflects local climate, pasture and centuries of practical experiment.",
+        cn: "时间会把新鲜凝乳变成数百种各具特色的品类。在熟化过程中，酶与微生物改变风味、质地和香气，而外皮则保护内部不至于干裂失水。熟练的熟成师会定期翻动每一轮奶酪，并监测地窖里的湿度。有些品类如切达，需压制并陈化数月；布里会长出柔软的白色外皮；帕玛森要硬化数年；菲达则在盐水中腌渍成熟。每一种工艺都折射出当地的气候、牧草与数百年积累的实践经验。"
       },
       {
-        en: "Decisions in higher courts create precedent, guiding how lower courts read a statute later. A judge cannot simply dismiss a binding precedent, though an appellate court may overturn it as standards shift. Not every conflict needs full litigation: arbitration and mediation let disputing parties settle before a tribunal, saving time and money. Still, rulings are public and reasoned, which earns them trust. When someone defies an order, a judge may impose a sanction for contempt, preserving the authority of law.",
-        cn: "上级法院的裁决会形成先例，指导日后下级法院如何解读成文法。法官不能随意摒弃具有约束力的先例，不过随着标准变化，上诉法院可以将其推翻。并非每一场冲突都需要完整的诉讼：仲裁与调解让争议双方能在专门裁判庭之前达成和解，从而节省时间与金钱。尽管如此，裁决公开且说理充分，因而赢得信任。当有人抗拒命令时，法官可处以藐视法庭制裁，以维护法律本身的权威。"
+        en: "Cheese is only one branch of the dairy tradition. In a creamery, butter emerges when workers churn cream until fat separates from buttermilk, while cultured milk becomes yoghurt or kefir through fermentation. In warmer regions, simmering and clarifying milk produces ghee, which keeps without refrigeration. Such foods supply protein, calcium and energy, though their saturated fat has prompted debate among nutritionists. Understanding how milk curdles and ages reveals why a humble staple became one of humanity's most adaptable foods.",
+        cn: "奶酪只是乳制品传统的一个分支。在乳品厂里，工人搅拌奶油制成黄油，留下的酪乳带有微酸风味；牛奶经发酵则变成酸奶或开菲尔。在较温暖的地区，把牛奶慢煮澄清可制成酥油，无需冷藏也能久存。这类食物提供蛋白质、钙与能量，不过其饱和脂肪含量也在营养学家之间引发争论。理解牛奶如何凝结与陈化，就能明白一种朴素的主食何以成为人类最善于应变的食物之一。"
       }
     ],
     glossary: [
-      { w: "statute", pos: "n.", p: "/ˈstætjuːt/", cn: "成文法；法规" },
-      { w: "amendment", pos: "n.", p: "/əˈmendmənt/", cn: "修正案；修订" },
-      { w: "codify", pos: "v.", p: "/ˈkəʊdɪfaɪ/", cn: "把……编成法典；编纂" },
-      { w: "enforceable", pos: "adj.", p: "/ɪnˈfɔːsəbl/", cn: "可强制执行的；有效的" },
-      { w: "adjudicate", pos: "v.", p: "/əˈdʒuːdɪkeɪt/", cn: "裁决；审判" },
-      { w: "plaintiff", pos: "n.", p: "/ˈpleɪntɪf/", cn: "原告" },
-      { w: "defendant", pos: "n.", p: "/dɪˈfendənt/", cn: "被告" },
-      { w: "jurisprudence", pos: "n.", p: "/ˌdʒʊərɪsˈpruːdns/", cn: "法理学；法律体系" },
-      { w: "solicitor", pos: "n.", p: "/səˈlɪsɪtə(r)/", cn: "事务律师；初级律师" },
-      { w: "barrister", pos: "n.", p: "/ˈbærɪstə(r)/", cn: "出庭大律师" },
-      { w: "testimony", pos: "n.", p: "/ˈtestɪməni/", cn: "证词；证言" },
-      { w: "affidavit", pos: "n.", p: "/ˌæfɪˈdeɪvɪt/", cn: "宣誓书；书面证词" },
-      { w: "subpoena", pos: "n.", p: "/səˈpiːnə/", cn: "传票" },
-      { w: "perjury", pos: "n.", p: "/ˈpɜːdʒəri/", cn: "伪证；伪证罪" },
-      { w: "proceeding", pos: "n.", p: "/prəˈsiːdɪŋ/", cn: "诉讼程序；进程" },
-      { w: "jury", pos: "n.", p: "/ˈdʒʊəri/", cn: "陪审团" },
-      { w: "deliberation", pos: "n.", p: "/dɪˌlɪbəˈreɪʃn/", cn: "审议；仔细考虑" },
-      { w: "magistrate", pos: "n.", p: "/ˈmædʒɪstreɪt/", cn: "治安法官；地方法官" },
-      { w: "tort", pos: "n.", p: "/tɔːt/", cn: "侵权行为" },
-      { w: "negligence", pos: "n.", p: "/ˈneɡlɪdʒəns/", cn: "疏忽；过失" },
-      { w: "damages", pos: "n.", p: "/ˈdæmɪdʒɪz/", cn: "损害赔偿金" },
-      { w: "compensation", pos: "n.", p: "/ˌkɒmpenˈseɪʃn/", cn: "补偿；赔偿" },
-      { w: "plead", pos: "v.", p: "/pliːd/", cn: "陈述（诉讼主张）；辩护" },
-      { w: "allegation", pos: "n.", p: "/ˌæləˈɡeɪʃn/", cn: "指控；主张" },
-      { w: "injunction", pos: "n.", p: "/ɪnˈdʒʌŋkʃn/", cn: "禁令；强制令" },
-      { w: "lawsuit", pos: "n.", p: "/ˈlɔːsuːt/", cn: "诉讼；官司" },
-      { w: "precedent", pos: "n.", p: "/ˈpresɪdənt/", cn: "先例；判例" },
-      { w: "appellate", pos: "adj.", p: "/əˈpelət/", cn: "上诉的；受理上诉的" },
-      { w: "arbitration", pos: "n.", p: "/ˌɑːbɪˈtreɪʃn/", cn: "仲裁；公断" },
-      { w: "tribunal", pos: "n.", p: "/traɪˈbjuːnl/", cn: "裁判庭；专门法庭" }
+      { w: "curdle", pos: "v.", p: "/ˈkɜːdl/", cn: "使凝结；凝固" },
+      { w: "curd", pos: "n.", p: "/kɜːd/", cn: "凝乳；凝块" },
+      { w: "whey", pos: "n.", p: "/weɪ/", cn: "乳清" },
+      { w: "lactation", pos: "n.", p: "/lækˈteɪʃn/", cn: "泌乳；哺乳期" },
+      { w: "casein", pos: "n.", p: "/ˈkeɪsiːn/", cn: "酪蛋白" },
+      { w: "butterfat", pos: "n.", p: "/ˈbʌtəfæt/", cn: "乳脂；黄油脂肪" },
+      { w: "lactose", pos: "n.", p: "/ˈlæktəʊz/", cn: "乳糖" },
+      { w: "cheesecloth", pos: "n.", p: "/ˈtʃiːzklɒθ/", cn: "滤乳粗棉布" },
+      { w: "separator", pos: "n.", p: "/ˈsepəreɪtə(r)/", cn: "分离机；分离器" },
+      { w: "skim", pos: "v.", p: "/skɪm/", cn: "撇去（乳脂）；脱脂" },
+      { w: "pasteurise", pos: "v.", p: "/ˈpæstʃəraɪz/", cn: "对……进行巴氏杀菌" },
+      { w: "homogenise", pos: "v.", p: "/həˈmɒdʒənaɪz/", cn: "使均质化；使均匀" },
+      { w: "rennet", pos: "n.", p: "/ˈrenɪt/", cn: "凝乳酶" },
+      { w: "coagulate", pos: "v.", p: "/kəʊˈæɡjuleɪt/", cn: "凝结；凝固" },
+      { w: "lactic", pos: "adj.", p: "/ˈlæktɪk/", cn: "乳酸的" },
+      { w: "ripening", pos: "n.", p: "/ˈraɪpənɪŋ/", cn: "熟化；成熟过程" },
+      { w: "rind", pos: "n.", p: "/raɪnd/", cn: "外皮；硬壳" },
+      { w: "affineur", pos: "n.", p: "/ˌæfɪˈnjɜː(r)/", cn: "奶酪熟成师" },
+      { w: "cheddar", pos: "n.", p: "/ˈtʃedə(r)/", cn: "切达干酪" },
+      { w: "brie", pos: "n.", p: "/briː/", cn: "布里软质奶酪" },
+      { w: "parmesan", pos: "n.", p: "/ˌpɑːmɪˈzæn/", cn: "帕玛森硬质干酪" },
+      { w: "feta", pos: "n.", p: "/ˈfetə/", cn: "菲达羊乳酪" },
+      { w: "creamery", pos: "n.", p: "/ˈkriːməri/", cn: "乳品厂；奶油厂" },
+      { w: "churn", pos: "v.", p: "/tʃɜːn/", cn: "搅拌（奶油制黄油）" },
+      { w: "buttermilk", pos: "n.", p: "/ˈbʌtəmɪlk/", cn: "酪乳" },
+      { w: "yoghurt", pos: "n.", p: "/ˈjɒɡət/", cn: "酸奶" },
+      { w: "kefir", pos: "n.", p: "/kəˈfɪə(r)/", cn: "开菲尔（发酵乳饮料）" },
+      { w: "ghee", pos: "n.", p: "/ɡiː/", cn: "酥油（澄清黄油）" }
     ]
   },
   words: [
-    { w: "statute", pos: "n.", p: "/ˈstætjuːt/", cn: "成文法；法规", ex: "A new statute requires public bodies to publish their reasons for refusing a permit.", exCn: "一项新成文法要求公共机构公开拒绝许可的理由。" },
-    { w: "amendment", pos: "n.", p: "/əˈmendmənt/", cn: "修正案；修订", ex: "The amendment was passed after months of debate in the upper chamber.", exCn: "经过上议院数月辩论，这项修正案获得通过。" },
-    { w: "codify", pos: "v.", p: "/ˈkəʊdɪfaɪ/", cn: "把……编成法典；编纂", ex: "Legal scholars tried to codify the unwritten customs into a single document.", exCn: "法学家试图把这些不成文习惯编纂成一份统一文件。" },
-    { w: "enforceable", pos: "adj.", p: "/ɪnˈfɔːsəbl/", cn: "可强制执行的；有效的", ex: "A verbal promise is often difficult to make enforceable in court.", exCn: "口头承诺往往很难在法庭上获得强制执行力。" },
-    { w: "adjudicate", pos: "v.", p: "/əˈdʒuːdɪkeɪt/", cn: "裁决；审判", ex: "An independent panel was asked to adjudicate the competing land claims.", exCn: "一个独立小组受邀裁决相互冲突的土地诉求。" },
-    { w: "plaintiff", pos: "n.", p: "/ˈpleɪntɪf/", cn: "原告", ex: "The plaintiff must show that the defendant's action caused a real loss.", exCn: "原告必须证明被告的行为造成了实际损失。" },
-    { w: "defendant", pos: "n.", p: "/dɪˈfendənt/", cn: "被告", ex: "The defendant denied the allegation and requested a full hearing.", exCn: "被告否认了这项指控，并要求举行完整听证。" },
-    { w: "jurisprudence", pos: "n.", p: "/ˌdʒʊərɪsˈpruːdns/", cn: "法理学；法律体系", ex: "Comparative jurisprudence helps judges understand how other systems handle similar cases.", exCn: "比较法理学有助于法官理解其他法系如何处理类似案件。" },
-    { w: "solicitor", pos: "n.", p: "/səˈlɪsɪtə(r)/", cn: "事务律师；初级律师", ex: "Her solicitor prepared the documents before the case went to court.", exCn: "她的事务律师在案件开庭前准备好了文件。" },
-    { w: "barrister", pos: "n.", p: "/ˈbærɪstə(r)/", cn: "出庭大律师", ex: "The barrister argued that the statute could not apply to this contract.", exCn: "出庭大律师主张该成文法不适用于这份合同。" },
-    { w: "testimony", pos: "n.", p: "/ˈtestɪməni/", cn: "证词；证言", ex: "The witness gave testimony about what she had seen on the night of the fire.", exCn: "证人就火灾当晚所见作证。" },
-    { w: "affidavit", pos: "n.", p: "/ˌæfɪˈdeɪvɪt/", cn: "宣誓书；书面证词", ex: "He signed an affidavit confirming that the signature was genuinely his.", exCn: "他签署了一份宣誓书，确认签名确系本人所签。" },
-    { w: "subpoena", pos: "n.", p: "/səˈpiːnə/", cn: "传票", ex: "The court issued a subpoena requiring the accountant to produce the records.", exCn: "法院发出传票，要求会计师交出账目记录。" },
-    { w: "perjury", pos: "n.", p: "/ˈpɜːdʒəri/", cn: "伪证；伪证罪", ex: "Knowingly giving false testimony amounts to perjury and may lead to imprisonment.", exCn: "明知故犯地作伪证构成伪证罪，可能导致监禁。" },
-    { w: "proceeding", pos: "n.", p: "/prəˈsiːdɪŋ/", cn: "诉讼程序；进程", ex: "The judge postponed the proceeding until the missing report arrived.", exCn: "法官把诉讼程序推迟到缺失的报告送达之后。" },
-    { w: "jury", pos: "n.", p: "/ˈdʒʊəri/", cn: "陪审团", ex: "The jury retired to consider the evidence before announcing its decision.", exCn: "陪审团退庭评议证据，随后宣布裁决。" },
-    { w: "deliberation", pos: "n.", p: "/dɪˌlɪbəˈreɪʃn/", cn: "审议；仔细考虑", ex: "After long deliberation, the panel rejected the contractor's request.", exCn: "经过长时间审议，小组驳回了承包商的请求。" },
-    { w: "magistrate", pos: "n.", p: "/ˈmædʒɪstreɪt/", cn: "治安法官；地方法官", ex: "A magistrate can impose a fine for minor offences without a full trial.", exCn: "治安法官无需完整庭审即可对轻微违法行为判处罚金。" },
-    { w: "tort", pos: "n.", p: "/tɔːt/", cn: "侵权行为", ex: "A tort differs from a crime because it is a civil wrong against an individual.", exCn: "侵权不同于犯罪，因为它是对个人造成的民事不法行为。" },
-    { w: "negligence", pos: "n.", p: "/ˈneɡlɪdʒəns/", cn: "疏忽；过失", ex: "The inquiry found that negligence, rather than bad luck, caused the collapse.", exCn: "调查认定，造成坍塌的是疏忽而非运气不佳。" },
-    { w: "damages", pos: "n.", p: "/ˈdæmɪdʒɪz/", cn: "损害赔偿金", ex: "The court awarded damages to cover the cost of repairing the flooded flat.", exCn: "法院判给赔偿金，以支付被淹公寓的修缮费用。" },
-    { w: "compensation", pos: "n.", p: "/ˌkɒmpenˈseɪʃn/", cn: "补偿；赔偿", ex: "Victims of the delay were offered compensation for their lost wages.", exCn: "延误的受害者获得了误工补偿。" },
-    { w: "plead", pos: "v.", p: "/pliːd/", cn: "陈述（诉讼主张）；辩护", ex: "Both parties must plead their case within the period set by the court.", exCn: "双方必须在法院规定的期限内陈述诉讼主张。" },
-    { w: "allegation", pos: "n.", p: "/ˌæləˈɡeɪʃn/", cn: "指控；主张", ex: "The newspaper published the allegation without checking the underlying documents.", exCn: "该报未经核查原始文件便刊登了这项指控。" },
-    { w: "injunction", pos: "n.", p: "/ɪnˈdʒʌŋkʃn/", cn: "禁令；强制令", ex: "The court granted an injunction to stop the factory from dumping waste overnight.", exCn: "法院颁布禁令，阻止工厂夜间倾倒废料。" },
-    { w: "lawsuit", pos: "n.", p: "/ˈlɔːsuːt/", cn: "诉讼；官司", ex: "The lawsuit was settled out of court after two years of negotiation.", exCn: "经过两年谈判，这场诉讼在庭外达成和解。" },
-    { w: "precedent", pos: "n.", p: "/ˈpresɪdənt/", cn: "先例；判例", ex: "This ruling set a precedent that lower courts have followed ever since.", exCn: "这一裁决确立了先例，此后下级法院一直沿用。" },
-    { w: "appellate", pos: "adj.", p: "/əˈpelət/", cn: "上诉的；受理上诉的", ex: "The appellate court may uphold or overturn the earlier ruling.", exCn: "上诉法院可以维持或推翻先前的裁决。" },
-    { w: "arbitration", pos: "n.", p: "/ˌɑːbɪˈtreɪʃn/", cn: "仲裁；公断", ex: "Arbitration offers a faster and more private way to resolve commercial disputes.", exCn: "仲裁为解决商业争端提供了更快捷、更私密的方式。" },
-    { w: "tribunal", pos: "n.", p: "/traɪˈbjuːnl/", cn: "裁判庭；专门法庭", ex: "The dispute was heard by a specialist tribunal rather than an ordinary court.", exCn: "这起争议由专门裁判庭而非普通法院审理。" }
+    { w: "dairy", pos: "n./adj.", p: "/ˈdeəri/", cn: "乳制品；乳品业的", ex: "Local dairy farms have begun adopting stricter welfare standards.", exCn: "当地乳品农场已开始采用更严格的动物福利标准。" },
+    { w: "cheese", pos: "n.", p: "/tʃiːz/", cn: "奶酪；干酪", ex: "The cheese is left to mature in a cool stone cellar.", exCn: "这块奶酪被放在凉爽的石头地窖里熟成。" },
+    { w: "curd", pos: "n.", p: "/kɜːd/", cn: "凝乳；凝块", ex: "The farmer pressed the curd into a wooden mould overnight.", exCn: "农夫整夜把凝乳压进木模里定型。" },
+    { w: "whey", pos: "n.", p: "/weɪ/", cn: "乳清", ex: "Sweet whey can be dried and used as an ingredient in baked goods.", exCn: "甜乳清可以干燥后用作烘焙食品的配料。" },
+    { w: "rennet", pos: "n.", p: "/ˈrenɪt/", cn: "凝乳酶", ex: "A drop of rennet is enough to set a large vat of milk.", exCn: "只需一滴凝乳酶，就足以让一大桶牛奶凝结。" },
+    { w: "pasteurise", pos: "v.", p: "/ˈpæstʃəraɪz/", cn: "对……进行巴氏杀菌", ex: "Regulations require dairies to pasteurise milk sold in supermarkets.", exCn: "法规要求乳品厂对超市销售的牛奶进行巴氏杀菌。" },
+    { w: "casein", pos: "n.", p: "/ˈkeɪsiːn/", cn: "酪蛋白", ex: "The casein in milk responds quickly to changes in acidity.", exCn: "牛奶中的酪蛋白对酸度变化反应很快。" },
+    { w: "butterfat", pos: "n.", p: "/ˈbʌtəfæt/", cn: "乳脂；黄油脂肪", ex: "Cream contains a much higher proportion of butterfat than whole milk.", exCn: "奶油所含乳脂的比例远高于全脂牛奶。" },
+    { w: "yoghurt", pos: "n.", p: "/ˈjɒɡət/", cn: "酸奶", ex: "She serves plain yoghurt with honey and fresh fruit for breakfast.", exCn: "她早餐供应原味酸奶，配蜂蜜和新鲜水果。" },
+    { w: "kefir", pos: "n.", p: "/kəˈfɪə(r)/", cn: "开菲尔（发酵乳饮料）", ex: "Many households ferment milk into kefir using grains passed down for generations.", exCn: "许多家庭用代代相传的发酵颗粒把牛奶酿成开菲尔。" },
+    { w: "ripening", pos: "n.", p: "/ˈraɪpənɪŋ/", cn: "熟化；成熟过程", ex: "Careful ripening gives this cheese its nutty flavour and firm texture.", exCn: "细致的熟化赋予这款奶酪坚果般的香气和紧实质地。" },
+    { w: "rind", pos: "n.", p: "/raɪnd/", cn: "外皮；硬壳", ex: "The rind becomes thicker as the cheese loses moisture.", exCn: "随着水分流失，奶酪的外皮会变得越加厚实。" },
+    { w: "curdle", pos: "v.", p: "/ˈkɜːdl/", cn: "使凝结；凝固", ex: "Milk will curdle naturally if it is kept warm for too long.", exCn: "牛奶若保温过久，便会自然凝结。" },
+    { w: "creamery", pos: "n.", p: "/ˈkriːməri/", cn: "乳品厂；奶油厂", ex: "The village creamery processes milk from twelve nearby farms.", exCn: "这座乡村乳品厂加工周边十二个农场送来的牛奶。" },
+    { w: "skim", pos: "v.", p: "/skɪm/", cn: "撇去（乳脂）；脱脂", ex: "Workers skim the cream from the top before making low-fat products.", exCn: "工人在生产低脂产品前，先把顶层的奶油撇去。" },
+    { w: "homogenise", pos: "v.", p: "/həˈmɒdʒənaɪz/", cn: "使均质化；使均匀", ex: "Machines homogenise the milk so that the fat stays evenly dispersed.", exCn: "机器对牛奶进行均质处理，使脂肪均匀分散。" },
+    { w: "lactation", pos: "n.", p: "/lækˈteɪʃn/", cn: "泌乳；哺乳期", ex: "Milk composition changes considerably during late lactation.", exCn: "到了哺乳期后段，乳汁的成分会发生明显变化。" },
+    { w: "lactose", pos: "n.", p: "/ˈlæktəʊz/", cn: "乳糖", ex: "People with lactose intolerance cannot digest this sugar easily.", exCn: "乳糖不耐受的人难以消化这种糖分。" },
+    { w: "cheesecloth", pos: "n.", p: "/ˈtʃiːzklɒθ/", cn: "滤乳粗棉布", ex: "The curds were wrapped in cheesecloth and hung to drain.", exCn: "凝块被包进滤乳粗棉布，挂起来沥干水分。" },
+    { w: "cheddar", pos: "n.", p: "/ˈtʃedə(r)/", cn: "切达干酪", ex: "Aged cheddar has a sharp flavour and a crumbly consistency.", exCn: "陈年切达干酪风味浓烈，质地酥松易碎。" },
+    { w: "brie", pos: "n.", p: "/briː/", cn: "布里软质奶酪", ex: "Many guests prefer brie with a soft white coating.", exCn: "许多客人更喜欢裹着柔软白色外皮的布里奶酪。" },
+    { w: "parmesan", pos: "n.", p: "/ˌpɑːmɪˈzæn/", cn: "帕玛森硬质干酪", ex: "Grated parmesan adds a savoury note to pasta dishes.", exCn: "刨碎的帕玛森干酪为意面增添咸香风味。" },
+    { w: "feta", pos: "n.", p: "/ˈfetə/", cn: "菲达羊乳酪", ex: "Salty feta is often crumbled over salads and passed around as a meze.", exCn: "咸香的菲达羊乳酪常掰碎撒在沙拉上，或作为开胃小菜传食。" },
+    { w: "coagulate", pos: "v.", p: "/kəʊˈæɡjuleɪt/", cn: "凝结；凝固", ex: "Proteins coagulate when acid or rennet is added to warm milk.", exCn: "向温牛奶中加入酸或凝乳酶时，蛋白质便会凝结。" },
+    { w: "lactic", pos: "adj.", p: "/ˈlæktɪk/", cn: "乳酸的", ex: "Bacteria produce lactic acid as they break down milk sugar.", exCn: "细菌分解乳糖时会产生乳酸。" },
+    { w: "affineur", pos: "n.", p: "/ˌæfɪˈnjɜː(r)/", cn: "奶酪熟成师", ex: "The affineur checks each wheel for cracks and unusual smells.", exCn: "熟成师逐一检查每轮奶酪是否有裂纹或异味。" },
+    { w: "churn", pos: "v.", p: "/tʃɜːn/", cn: "搅拌（奶油制黄油）", ex: "Farmers still churn cream by hand for special market days.", exCn: "每逢特别集市日，农夫们仍会手工搅拌奶油制作黄油。" },
+    { w: "buttermilk", pos: "n.", p: "/ˈbʌtəmɪlk/", cn: "酪乳", ex: "A splash of buttermilk gives pancakes a light texture and a gentle tang.", exCn: "加一点酪乳能让薄饼口感松软，并带一丝微酸。" },
+    { w: "ghee", pos: "n.", p: "/ɡiː/", cn: "酥油（澄清黄油）", ex: "Cooks in South Asia often use ghee for frying and baking.", exCn: "南亚的厨师常用酥油煎炸和烘焙。" },
+    { w: "separator", pos: "n.", p: "/ˈsepəreɪtə(r)/", cn: "分离机；分离器", ex: "A centrifugal separator divides the milk into cream and skimmed milk.", exCn: "离心分离器把牛奶分为奶油和脱脂奶。" }
   ],
   vocabArticle: {
-    title: "A Roof, a Contract and the Courts（屋顶、合同与法庭）",
-    titleCn: "屋顶、合同与法庭",
+    title: "A Season's Milk at the Hillside Creamery（山坡乳品厂的一季牛奶）",
+    titleCn: "山坡乳品厂的一季牛奶",
     paras: [
       {
-        en: "When a small firm refused to repair a defective roof, the owners brought a lawsuit against it. The contract was clear, and a recent amendment to the local statute made such duties enforceable. Lawyers argued that legislators had sought to codify fair dealing rather than create new burdens. To adjudicate the dispute, the court had to balance the loss of the plaintiff against the claim of the defendant that the damage was unavoidable. Earlier jurisprudence offered little guidance, so both sides prepared carefully.",
-        cn: "当一家小公司拒绝修缮有缺陷的屋顶时，业主对它提起了诉讼。合同条款清楚，而且当地成文法的一项新修正案使这类义务具有可执行性。律师们认为，立法者本意是编纂公平交易原则，而非增设新负担。为裁决这起纠纷，法院必须在原告的损失与被告所称「损害无法避免」的主张之间权衡。先前的法理学几乎未提供指引，因此双方都做了充分准备。"
+        en: "On a hillside farm, cows in late lactation supplied rich milk to a small creamery. Rather than send it to a giant dairy plant, the owner used a centrifugal separator to skim the milk and adjust its butterfat. She chose not to homogenise or pasteurise every batch, believing that gentle handling preserved a fuller flavour. In the quiet room beside the barn, that milk would become cheese of a kind no factory could imitate.",
+        cn: "在山间的一座农场里，处于泌乳后期的奶牛为一个小型乳品厂提供浓稠的牛奶。农场主没有把牛奶送往大型乳品企业，而是用离心分离器撇去部分乳脂，把奶油含量调到合适水平。她没有对每一批牛奶都做均质或巴氏杀菌，认为温和的处理能保留更饱满的风味。谷仓旁安静的房间里，这些牛奶将变成工厂难以模仿的奶酪。"
       },
       {
-        en: "The solicitor gathered documents and interviewed the site manager, while the barrister planned the argument for the hearing. A written affidavit described the first inspection, and a subpoena required the supplier to give testimony about the materials used. Everyone knew that perjury would destroy credibility and could end the proceeding in disgrace. Because the sum claimed was modest, a magistrate heard the case without a jury; after brief deliberation, the court found for the owners.",
-        cn: "事务律师收集文件并走访现场经理，出庭大律师则筹划听证会上的辩论。一份书面宣誓书记录了首次勘查情况，传票要求供应商就所用材料提供证词。人人都清楚，作伪证会毁掉公信力，并可能让整个诉讼程序蒙羞。由于索赔金额不大，案件由治安法官审理而不设陪审团；经过简短评议，法院判业主胜诉。"
+        en: "First the milk was left to curdle and sour until bacteria turned lactose into lactic acid. When the acidity rose, the casein began to coagulate, and a soft curd formed beneath a thin layer of whey. The maker then added rennet to firm the curd and ladled everything into cheesecloth, letting the liquid drain slowly overnight. Nothing was rushed, because she knew that patience at this stage decides whether the finished wheel will be supple or crumbly.",
+        cn: "首先，牛奶被放置到变酸凝固，直到细菌把乳糖转化为乳酸。酸度升高后，酪蛋白开始凝结，在薄薄一层乳清下方形成柔软的凝乳。随后制作者加入凝乳酶让凝乳变紧，再把它舀进粗棉布，让液体整夜缓慢沥出。整个过程不能操之过急，因为她清楚，这一阶段的耐心决定了最终成品是柔韧还是易碎。"
       },
       {
-        en: "The legal issue was whether the contractor's carelessness amounted to a tort of negligence. To plead the case properly, the owners had to support every allegation with photographs and expert reports. They sought damages rather than a criminal sentence, and the judge awarded compensation for the repairs. Since water continued to enter the building, the court also granted an injunction requiring work to begin within a fortnight.",
-        cn: "法律争点在于承包商的粗心是否构成过失侵权。为妥善陈述主张，业主必须用照片与专家报告支撑每一项指控。他们请求的是损害赔偿而非刑事处罚，法官判给修缮补偿。由于雨水仍在渗入楼内，法院还颁布禁令，要求两周内开工。"
+        en: "An experienced affineur took charge of the ripening cellar, where temperature and humidity were recorded every morning. A young brie developed its white rind within weeks, while a firm cheddar was pressed and turned for months. In another corner, a hard parmesan rested for two years, and jars of feta matured in brine. Each variety demanded its own routine, yet all depended on the same careful balance of salt, air and time.",
+        cn: "一位经验丰富的熟成师负责照看熟成地窖，每天早晨都记录温度与湿度。年幼的布里几周内便长出白色外皮，紧实的切达则要压制并翻动数月。另一角，一块硬质帕玛森静置了两年，菲达则在盐水中慢慢腌熟。每个品类都有各自的操作规程，但都依赖盐、空气与时间之间同样的微妙平衡。"
       },
       {
-        en: "The contractor challenged the ruling, but an appellate court upheld it, noting that the earlier decision set a useful precedent for similar disputes. Rather than face further litigation, the two firms later agreed to arbitration before a specialist tribunal, which resolved a second contract argument in a single afternoon. The affair showed that clear rules, honest testimony and accessible procedures can turn a bitter conflict into a predictable outcome.",
-        cn: "承包商对裁决提出异议，但上诉法院予以维持，并指出该先前判决为类似纠纷确立了有益先例。为避免进一步诉讼，两家公司后来同意交由专门裁判庭仲裁，一个下午便解决了第二份合同争议。整件事表明，清晰的规则、诚实的证词与可及的程序，能够把激烈冲突转化为可预期的结果。"
+        en: "Before the cheese entered the cellar, the family had already used the same milk in other ways. They would churn cream for butter, saving the tangy buttermilk for bread, and leave a jug to ferment into yoghurt or kefir. In the summer, they simmered the remainder slowly to make ghee, a clear fat that kept for months without cooling. From one season's milk came a whole pantry of foods, each shaped by science, climate and habit.",
+        cn: "在奶酪进入地窖之前，这家人早已用同一批牛奶做了别的东西。他们会搅拌奶油做黄油，把略带酸味的酪乳留着做面包，也会让一罐牛奶发酵成酸奶或开菲尔。夏天，他们把余下的牛奶慢火熬煮做成酥油，这种清澈的油脂无需冷藏也能保存数月。一季的牛奶化作满架的食物，每一种都由科学、气候与习惯共同塑造。"
       }
     ]
   },
   grammar: [
     {
-      q: "By the time the new court rules take effect next January, the judiciary ___ hundreds of backlogged cases.",
-      options: ["will clear", "will have cleared", "has cleared", "would clear"],
-      answer: 1,
-      explain: "考点：by the time 引导时间状语从句与主句将来完成时的搭配。当 by the time 后接一般现在时表示将来某一时刻（本句 take effect next January 表「明年一月生效」，即「主将从现」），主句动作发生在该时刻之前并已完成，须用将来完成时 will have done，意为「到……时为止将已经……」，故选 B（will have cleared）。A（will clear）只表示将来会发生，无法体现「截至该时间点已清理完毕」的完成含义；C（has cleared）是现在完成时，不能与将来的 by the time 时间点连用；D（would clear）用于过去将来或含蓄虚拟语境，与 next January 的真实将来不符。对比：By the time the minister arrived, the hearing had already begun.（从句用一般过去时，主句用过去完成时 had begun）；By the end of this year, the reforms will have been implemented.（by + 将来时间点同样用将来完成时）。"
+      q: "Approximately two-thirds of the milk used in this creamery ___ sourced from farms within twenty kilometres.",
+      options: ["is", "are", "have been", "were"],
+      answer: 0,
+      explain: "考点：分数/百分数 + of + 名词作主语时的主谓一致。谓语的单复数由 of 后面的名词决定，而不是由分数本身决定；本句 of 后为不可数名词 milk，且陈述的是常态事实，故用一般现在时单数 is，选 A。对比：Two-thirds of the farms are family-run（of 后为可数复数名词 farms，谓语用复数 are）。B（are）、C（have been）、D（were）均与不可数主语 milk 在数上不一致，且句中没有过去时间或完成语态的语境。同类例句：Forty per cent of the water is recycled each year, while forty per cent of the wells are becoming dry."
     },
     {
-      q: "The amendments ___ at next month's hearing concern the rights of defendants in civil cases.",
-      options: ["discussing", "to be discussed", "being discussed", "discussed"],
-      answer: 1,
-      explain: "考点：非谓语动词作后置定语的语态与时态辨析。主语 The amendments（修正案）与 discuss（讨论）之间为被动关系，且定语动作发生在 next month's hearing（下个月的听证会），即「将来要被讨论」，故应用不定式的被动式 to be discussed，相当于定语从句 which will be discussed，选 B。A（discussing）为现在分词主动式，amendments 不能自己发出「讨论」这一动作，逻辑主语错误；C（being discussed）表示「此刻正在被讨论」，与 next month's 的将来时间冲突；D（discussed）为过去分词，表示「已经被讨论过」，同样与将来时间不符。归纳三组区别：the amendments discussed yesterday（已讨论，过去分词）；the amendments being discussed now（正在讨论，being done）；the amendments to be discussed next month（待讨论，to be done）。同类例句：The statute to be amended next session has drawn wide attention."
+      q: "What distinguishes this artisan cheese is not so much its fat content ___ the length of its ripening.",
+      options: ["but", "than", "as", "like"],
+      answer: 2,
+      explain: "考点：not so much A as B 固定比较结构，意为「与其说……不如说……」，用于否定前者、强调后者，A 与 B 须为平行成分。本句并列的两个名词短语 its fat content 与 the length of its ripening 由 not so much ... as ... 连接，故选 C（as）。A（but）用于 not ... but ...（不是……而是……），不能与 not so much 搭配；B（than）用于 more/less ... than ... 之类的比较级结构；D（like）不存在此固定搭配。全句意为：「这种手工奶酪的特别之处，与其说在于脂肪含量，不如说在于熟成时间的长短。」同类例句：The project's success owed not so much to generous funding as to the cooperation of local residents."
     }
   ]
 };

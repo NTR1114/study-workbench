@@ -677,5 +677,11 @@ window.ENGLISH_HISTORY = [
     topic: "Law, Courts and the Administration of Justice（法律、法庭与司法体系）",
     articleTitle: "How Courts Turn Written Rules into Justice",
     words: ["statute","amendment","codify","enforceable","adjudicate","plaintiff","defendant","jurisprudence","solicitor","barrister","testimony","affidavit","subpoena","perjury","proceeding","jury","deliberation","magistrate","tort","negligence","damages","compensation","plead","allegation","injunction","lawsuit","precedent","appellate","arbitration","tribunal"]
+  },
+  {
+    date: "2026-12-26",
+    topic: "Cheese, Dairy and the Science of Fermented Milk（奶酪、乳制品与发酵乳的科学）",
+    articleTitle: "The Science of Cheese: How Milk Becomes a Living Food",
+    words: ["dairy","cheese","curd","whey","rennet","pasteurise","casein","butterfat","yoghurt","kefir","ripening","rind","curdle","creamery","skim","homogenise","lactation","lactose","cheesecloth","cheddar","brie","parmesan","feta","coagulate","lactic","affineur","churn","buttermilk","ghee","separator"]
   }
 ];
