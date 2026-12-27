@@ -683,5 +683,11 @@ window.ENGLISH_HISTORY = [
     topic: "Cheese, Dairy and the Science of Fermented Milk（奶酪、乳制品与发酵乳的科学）",
     articleTitle: "The Science of Cheese: How Milk Becomes a Living Food",
     words: ["dairy","cheese","curd","whey","rennet","pasteurise","casein","butterfat","yoghurt","kefir","ripening","rind","curdle","creamery","skim","homogenise","lactation","lactose","cheesecloth","cheddar","brie","parmesan","feta","coagulate","lactic","affineur","churn","buttermilk","ghee","separator"]
+  },
+  {
+    date: "2026-12-27",
+    topic: "Postal Systems, Stamps and the Delivery of Messages（邮政系统、邮票与信息传递）",
+    articleTitle: "From Pigeon to Postcode: How Postal Systems Connect Societies",
+    words: ["postal","mail","stamp","envelope","parcel","courier","postman","postbox","sorting","postmark","postage","address","delivery","carrier","pigeon","stagecoach","carriage","clerk","depot","sender","correspondence","packet","bundle","seal","wax","postcode","philately","perforation","denomination","cancellation"]
   }
 ];

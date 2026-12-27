@@ -394,3 +394,11 @@
 - 信号：黄金=观望，恒指=持有，纳指=持有。四类各5 hot/5 picks、orderflow四维度+dir，sources 24。
 - 校验：node vm 解析通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / metrics 16 / sources 24），signal/dir/rating/probability 枚举合法、buy列表均带代码，以 `};` 结尾，无 Markdown 围栏/无 `</script>`；修正两处笔误，并标注新浪《国际金融要情》在岸人民币小数点排版错误及各资金口径分歧。
 - 提交：本地 commit `2c217a1` 成功（`chore: 金融分析每日三段更新 2026-12-26`，1 file changed 120+/122-）。推送失败——`git push origin main` 无法连接 github.com:443（超时 21079ms）。按规则未重试，文件已落盘、本地已提交，待网络恢复后手动 `git push origin main`。本次仅 add 金融文件。
+
+## 2026-12-27 10:12 (周日·圣诞假期) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2026-12-27，updatedAt=2026-12-27T10:12:41+08:00；周末版，行情基准为12-25 A股收盘、12-24港股半日市/美股提前收盘、黄金外汇至12-26早间，三段窗口为12-28周一预案。
+- 取数路径：加载 workbuddy-finance-skill 读红线/路由与 daily-briefing/market-state/macro-transmission/fund-flow；list_installed_plugins 显示无 connector；WebSearch deep 5 次（全球周末要闻与美股黄金美联储、A股收盘资金与周末策略、港股南向与机构观点、期指ETF汇率掉期隐波、上期所商品持仓与CFTC/SPDR）+ lite 2 次核实股票代码，未用旧模板编造。
+- 核心增量（相较12-26）：财联社12-27《环球下周看点》（12-31 03:00美联储12月纪要、下周1830亿美元2/5/7年期国债拍卖、标普距全年+10%差99.12点、费半周-4.4%、VIX 14.83创9/22来最低、大摩威尔逊看标普2027年底8700点）；高盛12-24上调港股至超配/沪深300目标4500点/2027 MSCI中国EPS+15%/南向1000亿美元；中信证券《2027投资全景图》恒科盈利增速2.2%→24.8%；中金刘刚恒指25500/恒科4500、黄金「看多期权」；12-27财经早餐（工信部2027智能制造与光伏锂电产能调控、数据局日均词元超1200万亿、蚂蚁百灵开源Ling-3.3-flash、国内企业限制Anthropic资源）；周末券商策略（申万宏源向下有底、开源沪深300七连阴跌幅全在开盘后/成长红利、国信最顺畅窗口1-2月、东吴内需胜负手）；12-25沪铜CU2702 92830(+1.63%)增仓1261手/资金净流入2.09亿/现货升水约4180元（修正旧稿95690口径）、沪金AU2702 781.72减仓3317手净流出4.56亿、沪银AG2702 10035减仓10776手净流出2.62亿；数据宝主力净流出375.97亿（较晚口径，另319.08亿）与申万仅5行业净流入；金饰1095-1098元/克；CFTC截至12-21净多169813手（12-23周报2027-01-01才发布，未提前引用）。
+- 信号：黄金=观望，恒指=持有，纳指=持有。四类各5 hot/5 picks、orderflow四维度+dir，sources 23。
+- 校验：node --check 与 vm 结构脚本（data/_validate_finance.js，已清理）通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / metrics 16 / sources 23），signal/dir/rating/probability 枚举合法、buy列表均带代码，以 `};` 结尾，无 Markdown 围栏/无 `</script>`。
+- 提交：本地 commit `0b77cf1` 成功（`chore: 金融分析每日三段更新 2026-12-27`，1 file changed 107+/108-）；推送成功——`git push origin main` 798f4d9..0b77cf1（git-credential-manager 缺失仅警告，不影响上传）。本次仅 add 金融文件。
