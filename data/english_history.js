@@ -689,5 +689,11 @@ window.ENGLISH_HISTORY = [
     topic: "Postal Systems, Stamps and the Delivery of Messages（邮政系统、邮票与信息传递）",
     articleTitle: "From Pigeon to Postcode: How Postal Systems Connect Societies",
     words: ["postal","mail","stamp","envelope","parcel","courier","postman","postbox","sorting","postmark","postage","address","delivery","carrier","pigeon","stagecoach","carriage","clerk","depot","sender","correspondence","packet","bundle","seal","wax","postcode","philately","perforation","denomination","cancellation"]
+  },
+  {
+    date: "2026-12-28",
+    topic: "Glass, Glaze and the Science of Vitrified Materials（玻璃、釉料与玻璃化材料的科学）",
+    articleTitle: "From Sand to Window: How Vitrified Materials Shaped Civilisation",
+    words: ["glass","silica","quartz","soda","borosilicate","cullet","vitrify","viscous","viscosity","silicate","pane","blowpipe","glazier","frosted","tinted","translucency","glossy","toughened","laminated","shatter","earthenware","stoneware","terracotta","porcelain","kaolin","feldspar","glaze","glazing","potter","firing"]
   }
 ];

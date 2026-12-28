@@ -1,127 +1,127 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-12-27",
-  topic: "Postal Systems, Stamps and the Delivery of Messages（邮政系统、邮票与信息传递）",
+  date: "2026-12-28",
+  topic: "Glass, Glaze and the Science of Vitrified Materials（玻璃、釉料与玻璃化材料的科学）",
   article: {
-    title: "From Pigeon to Postcode: How Postal Systems Connect Societies",
-    titleCn: "从信鸽到邮编：邮政系统如何连接社会",
+    title: "From Sand to Window: How Vitrified Materials Shaped Civilisation",
+    titleCn: "从沙粒到窗棂：玻璃化材料如何塑造文明",
     paras: [
       {
-        en: "For centuries, sending a message across distance depended on trust rather than machinery. Royal messengers carried sealed letters along roads, while a hired carrier travelled between markets with a bundle of correspondence. In some regions, a trained pigeon returned home with a packet tied beneath its wing, a swift but unreliable method. A seal of wax protected privacy, yet a lost courier meant that news could arrive late or never at all.",
-        cn: "几个世纪以来，跨越距离传递消息依靠的是信任，而非机械。王室信使沿路递送封缄的信件，受雇的承运人则带着一捆往来书信奔走于集市之间。在某些地区，受过训练的信鸽会把系在翼下的小包带回原地，这种方式虽快却并不可靠。一枚蜡封可以保护隐私，可一旦信使迷失在路上，消息便可能迟迟送达，甚至永远无法抵达。"
+        en: "Ordinary glass begins as a humble mixture of silica, drawn from sand or crushed quartz, together with soda that lowers the melting point. When heated until the batch grows viscous, the ingredients vitrify into a silicate network that cools without forming crystals. A little potash or lime can adjust durability and resistance to moisture. Long before windows were common, a potter coated earthenware with a thin glaze, creating a glossy, watertight surface fit for daily use.",
+        cn: "普通玻璃始于一种朴素的混合物：取自沙粒或碾碎石英的二氧化硅，加上能降低熔点的纯碱。加热至原料变得黏稠时，各种成分玻璃化，形成冷却后不结晶的硅酸盐网络。少量碳酸钾或石灰可以调节耐久性与抗潮能力。早在窗户普及之前，陶工便在陶器上覆一层薄釉，造就出有光泽、不透水的表面，使之适合日常使用。"
       },
       {
-        en: "The modern postal system emerged when governments made delivery a public duty. A uniform postage fee, paid by the sender rather than the recipient, allowed even modest households to write regularly. The adhesive stamp, introduced in the nineteenth century, proved surprisingly transformative: a small gummed label with a clear denomination showed that payment had been made. A clerk at each depot then applied a postmark to cancel the stamp, preventing reuse and creating a reliable record of dispatch.",
-        cn: "当各国政府把信件投递视为一项公共职责时，现代邮政体系便应运而生。统一邮资由寄件人而非收件人支付，就连普通家庭也能经常书信往来。十九世纪问世的背胶邮票带来了出人意料的变革：一枚带胶的小小标签，印着清晰的面值，便足以证明邮资已付。各分拣中心的办事员随后盖上邮戳注销邮票，既防止重复使用，也留下了可靠的寄递记录。"
+        en: "Molten glass can be blown through a blowpipe or poured into a flat sheet for a window pane. A skilled glazier once cut coloured panes and set them in lead to create mosaic screens for churches. Other methods produced frosted or tinted surfaces, controlling translucency for privacy and decoration. Because ordinary glass may shatter suddenly, makers developed toughened and laminated varieties: the first resists impact through internal stress, while the second holds fragments together.",
+        cn: "熔融的玻璃可经吹管吹制，或浇成平整的玻璃片，用作窗格玻璃。昔日的玻璃匠切割彩色玻璃，以铅条镶嵌，为教堂制成马赛克花窗。其他工艺则造出磨砂或着色表面，通过调控半透明性来兼顾私密与装饰。由于普通玻璃可能骤然碎裂，制造者开发出钢化与夹层两类产品：前者借内部应力抵抗冲击，后者则把碎片牢牢粘连在一起。"
       },
       {
-        en: "Behind the counter, efficiency depended on sorting. Letters were collected from each street postbox, brought to a central depot and separated by destination, often with the help of a postcode that narrowed the journey to a single neighbourhood. A postman then walked a fixed round, delivering an envelope or a parcel to each address in sequence. Mechanical sorters and, later, barcodes accelerated the process, yet the basic principle remained unchanged: many separate items moving through one shared system.",
-        cn: "柜台之后的效率取决于分拣。信件从街边每只邮筒中收齐，送往中央分拣中心，再按目的地分开，而邮政编码常常能把投递范围缩小到单个街区。随后邮递员沿固定路线步行，依次把信封或包裹送到每个地址。机械分拣机以及后来的条形码加快了流程，但基本原则始终未变：无数彼此独立的物件，经由同一套共享系统流转。"
+        en: "Ceramic ware follows a different path, yet relies on the same principle of vitrification. A potter shapes kaolin and feldspar with water, then dries the form before firing it at high temperature. Terracotta stays porous and warm in colour, whereas stoneware becomes denser and stronger. Porcelain, made from a purer white body, achieves striking translucency when thin. The glaze, a glassy coating, seals pores during firing and may carry a subtle crackle or soft lustre.",
+        cn: "陶瓷器走的是另一条路径，却同样依赖玻璃化原理。陶工用水将高岭土与长石塑形，晾干后再经高温烧制。赤陶保留孔隙、色泽温润，而炻器则更致密坚固。瓷器以更纯净的白色坯体制成，薄胎时能呈现惊人的半透明效果。釉是一层玻璃质涂层，在烧制中封住气孔，还可带有细腻的开片纹或柔和的光泽。"
       },
       {
-        en: "Today, electronic mail has replaced much of the correspondence that once sustained families and businesses, while private couriers compete with state operators for parcels. Even so, the postal service remains a public good, reaching remote settlements where commercial firms see little profit. Collectors still study perforation, cancellation and paper stamps through philately, preserving traces of ordinary communication. The history of the post is therefore not merely about transport; it reflects how much societies value staying in touch.",
-        cn: "如今，电子邮件取代了过去维系家庭与商往来的大量书信，私营快递公司也与国有运营商争夺包裹业务。即便如此，邮政服务仍是一项公共福祉，能够抵达商业机构认为无利可图的偏远聚落。集邮者仍通过集邮研究齿孔、盖销与纸质邮票，保存着普通人日常沟通的痕迹。因此，邮政史并不只是运输史，它更映照出各个社会何等看重彼此保持联系。"
+        en: "Modern chemistry has widened the uses of vitrified materials. Borosilicate, enriched with boric oxide, expands very little when heated, which is why laboratories trust it for flasks and demanding apparatus. Cullet, or broken recycled glass, melts at a lower temperature than fresh ingredients, saving fuel and raw sand. Engineers also coat panes with thin metallic films to reflect heat in summer and retain it in winter. Such refinements show how an ancient craft still answers contemporary environmental needs.",
+        cn: "现代化学拓宽了玻璃化材料的用途。添加三氧化二硼的硼硅酸盐受热时膨胀极小，因此实验室放心地用它制造烧瓶和高要求仪器。碎玻璃，即回收的废弃玻璃，熔点低于新鲜原料，可节省燃料与原沙。工程师还在玻璃片上镀极薄金属膜，使夏季反射热量、冬季留住热量。这些改良表明，一门古老手艺至今仍在回应当代的环境需求。"
       }
     ],
     glossary: [
-      { w: "correspondence", pos: "n.", p: "/ˌkɒrəˈspɒndəns/", cn: "通信；往来信件" },
-      { w: "carrier", pos: "n.", p: "/ˈkæriə(r)/", cn: "承运人；运送者" },
-      { w: "bundle", pos: "n.", p: "/ˈbʌndl/", cn: "捆；束；一批" },
-      { w: "pigeon", pos: "n.", p: "/ˈpɪdʒɪn/", cn: "鸽子；信鸽" },
-      { w: "packet", pos: "n.", p: "/ˈpækɪt/", cn: "小包；一小叠信件" },
-      { w: "seal", pos: "n.", p: "/siːl/", cn: "封印；印章" },
-      { w: "wax", pos: "n.", p: "/wæks/", cn: "蜡；封蜡" },
-      { w: "courier", pos: "n.", p: "/ˈkʊriə(r)/", cn: "信使；快递员" },
-      { w: "unreliable", pos: "adj.", p: "/ˌʌnrɪˈlaɪəbl/", cn: "不可靠的" },
-      { w: "postal", pos: "adj.", p: "/ˈpəʊstl/", cn: "邮政的；邮局的" },
-      { w: "delivery", pos: "n.", p: "/dɪˈlɪvəri/", cn: "投递；递送" },
-      { w: "postage", pos: "n.", p: "/ˈpəʊstɪdʒ/", cn: "邮资；邮费" },
-      { w: "sender", pos: "n.", p: "/ˈsendə(r)/", cn: "寄件人；发信者" },
-      { w: "adhesive", pos: "adj.", p: "/ədˈhiːsɪv/", cn: "有黏性的；背胶的" },
-      { w: "gummed", pos: "adj.", p: "/ɡʌmd/", cn: "涂胶的；带胶的" },
-      { w: "denomination", pos: "n.", p: "/dɪˌnɒmɪˈneɪʃn/", cn: "面值；面额" },
-      { w: "transformative", pos: "adj.", p: "/trænsˈfɔːmətɪv/", cn: "带来根本变革的" },
-      { w: "clerk", pos: "n.", p: "/klɑːk/", cn: "办事员；店员" },
-      { w: "depot", pos: "n.", p: "/ˈdepəʊ/", cn: "分拣中心；仓库；车站" },
-      { w: "postmark", pos: "n.", p: "/ˈpəʊstmɑːk/", cn: "邮戳" },
-      { w: "sorting", pos: "n.", p: "/ˈsɔːtɪŋ/", cn: "分拣；分类" },
-      { w: "postbox", pos: "n.", p: "/ˈpəʊstbɒks/", cn: "邮筒；信箱" },
-      { w: "postcode", pos: "n.", p: "/ˈpəʊstkəʊd/", cn: "邮政编码" },
-      { w: "neighbourhood", pos: "n.", p: "/ˈneɪbəhʊd/", cn: "街区；邻近地区" },
-      { w: "postman", pos: "n.", p: "/ˈpəʊstmən/", cn: "邮递员" },
-      { w: "envelope", pos: "n.", p: "/ˈenvələʊp/", cn: "信封" },
-      { w: "parcel", pos: "n.", p: "/ˈpɑːsl/", cn: "包裹；邮包" },
-      { w: "perforation", pos: "n.", p: "/ˌpɜːfəˈreɪʃn/", cn: "齿孔；打孔" },
-      { w: "cancellation", pos: "n.", p: "/ˌkænsəˈleɪʃn/", cn: "盖销；注销" },
-      { w: "philately", pos: "n.", p: "/fɪˈlætəli/", cn: "集邮；邮票学" }
+      { w: "silica", pos: "n.", p: "/ˈsɪlɪkə/", cn: "二氧化硅；硅石" },
+      { w: "quartz", pos: "n.", p: "/kwɔːts/", cn: "石英" },
+      { w: "soda", pos: "n.", p: "/ˈsəʊdə/", cn: "纯碱；苏打" },
+      { w: "viscous", pos: "adj.", p: "/ˈvɪskəs/", cn: "黏稠的；有黏性的" },
+      { w: "vitrify", pos: "v.", p: "/ˈvɪtrɪfaɪ/", cn: "玻璃化；使成玻璃状" },
+      { w: "silicate", pos: "n.", p: "/ˈsɪlɪkeɪt/", cn: "硅酸盐" },
+      { w: "potash", pos: "n.", p: "/pəˈtæʃ/", cn: "碳酸钾；钾碱" },
+      { w: "potter", pos: "n.", p: "/ˈpɒtə(r)/", cn: "陶工；制陶匠人" },
+      { w: "earthenware", pos: "n.", p: "/ˈɜːθənweə(r)/", cn: "陶器；粗陶" },
+      { w: "glaze", pos: "n.", p: "/ɡleɪz/", cn: "釉；釉料" },
+      { w: "glossy", pos: "adj.", p: "/ˈɡlɒsi/", cn: "有光泽的；光滑发亮的" },
+      { w: "blowpipe", pos: "n.", p: "/ˈbləʊpaɪp/", cn: "吹管（吹制玻璃用）" },
+      { w: "sheet", pos: "n.", p: "/ʃiːt/", cn: "薄片；板材" },
+      { w: "pane", pos: "n.", p: "/peɪn/", cn: "窗格玻璃；玻璃片" },
+      { w: "glazier", pos: "n.", p: "/ˈɡleɪziə(r)/", cn: "玻璃安装匠" },
+      { w: "mosaic", pos: "n.", p: "/məˈzeɪɪk/", cn: "马赛克；镶嵌画" },
+      { w: "frosted", pos: "adj.", p: "/ˈfrɒstɪd/", cn: "磨砂的；结霜的" },
+      { w: "tinted", pos: "adj.", p: "/ˈtɪntɪd/", cn: "着色的；带色调的" },
+      { w: "translucency", pos: "n.", p: "/ˌtrænzˈluːsənsi/", cn: "半透明性" },
+      { w: "shatter", pos: "v.", p: "/ˈʃætə(r)/", cn: "碎裂；粉碎" },
+      { w: "toughened", pos: "adj.", p: "/ˈtʌfənd/", cn: "钢化的；增强的" },
+      { w: "laminated", pos: "adj.", p: "/ˈlæmɪneɪtɪd/", cn: "夹层的；层压的" },
+      { w: "kaolin", pos: "n.", p: "/ˈkeɪəlɪn/", cn: "高岭土" },
+      { w: "feldspar", pos: "n.", p: "/ˈfeldspɑː(r)/", cn: "长石" },
+      { w: "firing", pos: "n.", p: "/ˈfaɪərɪŋ/", cn: "烧制；焙烧" },
+      { w: "terracotta", pos: "n.", p: "/ˌterəˈkɒtə/", cn: "赤陶；陶土" },
+      { w: "stoneware", pos: "n.", p: "/ˈstəʊnweə(r)/", cn: "炻器；粗瓷器" },
+      { w: "porcelain", pos: "n.", p: "/ˈpɔːsəlɪn/", cn: "瓷器" },
+      { w: "borosilicate", pos: "n.", p: "/ˌbɔːrəʊˈsɪlɪkeɪt/", cn: "硼硅酸盐" },
+      { w: "cullet", pos: "n.", p: "/ˈkʌlɪt/", cn: "碎玻璃（回收料）" }
     ]
   },
   words: [
-    { w: "postal", pos: "adj.", p: "/ˈpəʊstl/", cn: "邮政的；邮局的", ex: "The postal service now tracks every registered item online.", exCn: "邮政服务如今可在线追踪每一件挂号邮件。" },
-    { w: "mail", pos: "n.", p: "/meɪl/", cn: "邮件；邮政", ex: "A great deal of mail still passes through this small town office each day.", exCn: "每天仍有大量邮件经过这座小镇邮局。" },
-    { w: "stamp", pos: "n.", p: "/stæmp/", cn: "邮票；印章", ex: "She placed a rare stamp carefully into her collection album.", exCn: "她把一枚稀有邮票小心地放进集邮册。" },
-    { w: "envelope", pos: "n.", p: "/ˈenvələʊp/", cn: "信封", ex: "The envelope was sealed by hand and posted before noon.", exCn: "这封信封被手工封好，并在中午前寄出。" },
-    { w: "parcel", pos: "n.", p: "/ˈpɑːsl/", cn: "包裹；邮包", ex: "The parcel arrived two days late because the address was incomplete.", exCn: "由于地址不完整，这个包裹迟了两天才送到。" },
-    { w: "courier", pos: "n.", p: "/ˈkʊriə(r)/", cn: "信使；快递员", ex: "A private courier delivered the documents to the embassy by evening.", exCn: "一位私营快递员在傍晚前把文件送到了大使馆。" },
-    { w: "postman", pos: "n.", p: "/ˈpəʊstmən/", cn: "邮递员", ex: "The postman knows every family along his long country round.", exCn: "这位邮递员熟悉他漫长乡村投递路线上的每一户人家。" },
-    { w: "postbox", pos: "n.", p: "/ˈpəʊstbɒks/", cn: "邮筒；信箱", ex: "A red postbox stands at the corner of the village square.", exCn: "村庄广场的角落立着一只红色邮筒。" },
-    { w: "sorting", pos: "n.", p: "/ˈsɔːtɪŋ/", cn: "分拣；分类", ex: "Automatic sorting has reduced the time needed to handle bulk letters.", exCn: "自动分拣缩短了处理大宗信件所需的时间。" },
-    { w: "postmark", pos: "n.", p: "/ˈpəʊstmɑːk/", cn: "邮戳", ex: "The postmark shows that the letter was sent from a coastal town.", exCn: "邮戳显示这封信寄自一座海滨小镇。" },
-    { w: "postage", pos: "n.", p: "/ˈpəʊstɪdʒ/", cn: "邮资；邮费", ex: "Flat postage made it affordable to write to relatives abroad.", exCn: "统一邮资让给海外亲友写信变得负担得起。" },
-    { w: "address", pos: "n.", p: "/əˈdres/", cn: "地址；住址", ex: "Please check the address before sticking the stamp on the envelope.", exCn: "贴邮票前请核对信封上的地址。" },
-    { w: "delivery", pos: "n.", p: "/dɪˈlɪvəri/", cn: "投递；递送", ex: "Same-day delivery is now expected in most large cities.", exCn: "在多数大城市，当日送达如今已被视为理所当然。" },
-    { w: "carrier", pos: "n.", p: "/ˈkæriə(r)/", cn: "承运人；运送者", ex: "Each carrier is responsible for a particular district of the city.", exCn: "每位承运人都负责城市中一个特定的片区。" },
-    { w: "pigeon", pos: "n.", p: "/ˈpɪdʒɪn/", cn: "鸽子；信鸽", ex: "A homing pigeon could carry a brief message faster than a rider.", exCn: "信鸽传递简短消息的速度可以超过骑手。" },
-    { w: "stagecoach", pos: "n.", p: "/ˈsteɪdʒkəʊtʃ/", cn: "驿站马车；公共马车", ex: "In the eighteenth century, the stagecoach linked distant market towns.", exCn: "十八世纪，驿站马车把相距遥远的市场城镇连接起来。" },
-    { w: "carriage", pos: "n.", p: "/ˈkærɪdʒ/", cn: "马车；车厢", ex: "Letters were locked inside a carriage that changed horses every twenty miles.", exCn: "信件被锁在马车里，每走二十英里便换一次马。" },
-    { w: "clerk", pos: "n.", p: "/klɑːk/", cn: "办事员；职员", ex: "The clerk weighed the parcel and recorded its destination.", exCn: "办事员称了包裹的重量，并登记了目的地。" },
-    { w: "depot", pos: "n.", p: "/ˈdepəʊ/", cn: "分拣中心；仓库", ex: "Thousands of sacks are unloaded at the depot before dawn.", exCn: "天亮前，成千上万只邮袋在分拣中心卸下。" },
-    { w: "sender", pos: "n.", p: "/ˈsendə(r)/", cn: "寄件人；发信者", ex: "If the package is lost, the sender must complete a claim form.", exCn: "若包裹遗失，寄件人须填写索赔表。" },
-    { w: "correspondence", pos: "n.", p: "/ˌkɒrəˈspɒndəns/", cn: "通信；往来信件", ex: "The museum displays correspondence between two nineteenth-century scientists.", exCn: "博物馆陈列着两位十九世纪科学家之间的往来书信。" },
-    { w: "packet", pos: "n.", p: "/ˈpækɪt/", cn: "小包；一小叠信件", ex: "A small packet of letters was found inside the old wooden desk.", exCn: "在这张旧木桌里发现了一小叠信件。" },
-    { w: "bundle", pos: "n.", p: "/ˈbʌndl/", cn: "捆；束；一批", ex: "The courier tied a bundle of documents with a length of cord.", exCn: "信使用一根绳子把一捆文件扎紧。" },
-    { w: "seal", pos: "n.", p: "/siːl/", cn: "封印；印章", ex: "A broken seal warned the recipient that the letter had been opened.", exCn: "破损的封印提醒收件人，这封信曾被拆开过。" },
-    { w: "wax", pos: "n.", p: "/wæks/", cn: "蜡；封蜡", ex: "Molten wax was poured over the knot to protect the official dispatch.", exCn: "人们把熔化的蜡浇在绳结上，以保护这份官方公文。" },
-    { w: "postcode", pos: "n.", p: "/ˈpəʊstkəʊd/", cn: "邮政编码", ex: "Including the postcode helps the sorting machine route the letter correctly.", exCn: "写上邮政编码有助于分拣机把信件正确分流。" },
-    { w: "philately", pos: "n.", p: "/fɪˈlætəli/", cn: "集邮；邮票学", ex: "Philately attracts enthusiasts who study printing errors and historic issues.", exCn: "集邮吸引着研究印刷差错与历史版别的热衷者。" },
-    { w: "perforation", pos: "n.", p: "/ˌpɜːfəˈreɪʃn/", cn: "齿孔；打孔", ex: "A clear line of perforation allows collectors to separate the stamps neatly.", exCn: "清晰的一排齿孔让集邮者能整齐地分开邮票。" },
-    { w: "denomination", pos: "n.", p: "/dɪˌnɒmɪˈneɪʃn/", cn: "面值；面额", ex: "This stamp carries a low denomination and was used for printed matter.", exCn: "这枚邮票面值很低，曾用于寄送印刷品。" },
-    { w: "cancellation", pos: "n.", p: "/ˌkænsəˈleɪʃn/", cn: "盖销；注销", ex: "A faint cancellation still identifies the office that handled the letter.", exCn: "即便盖销印记已模糊，仍能辨认出处理该信件的邮局。" }
+    { w: "glass", pos: "n.", p: "/ɡlɑːs/", cn: "玻璃；玻璃制品", ex: "Thick glass insulates the greenhouse against winter frost.", exCn: "厚玻璃为温室隔绝冬日的寒霜。" },
+    { w: "silica", pos: "n.", p: "/ˈsɪlɪkə/", cn: "二氧化硅；硅石", ex: "Most commercial glass is made from silica extracted from pure sand.", exCn: "大多数商用玻璃由从纯净沙子里提取的二氧化硅制成。" },
+    { w: "quartz", pos: "n.", p: "/kwɔːts/", cn: "石英", ex: "Crushed quartz supplies the silica needed for high-grade optics.", exCn: "碾碎的石英提供了高端光学器件所需的二氧化硅。" },
+    { w: "soda", pos: "n.", p: "/ˈsəʊdə/", cn: "纯碱；苏打（碳酸钠）", ex: "Adding soda lowers the temperature at which the batch melts.", exCn: "加入纯碱可降低原料熔融所需的温度。" },
+    { w: "borosilicate", pos: "n.", p: "/ˌbɔːrəʊˈsɪlɪkeɪt/", cn: "硼硅酸盐（玻璃）", ex: "A borosilicate beaker tolerates sudden heating far better than ordinary glass.", exCn: "硼硅酸盐烧杯耐受骤然加热的能力远胜普通玻璃。" },
+    { w: "cullet", pos: "n.", p: "/ˈkʌlɪt/", cn: "碎玻璃（回收料）", ex: "Factories mix cullet with fresh sand to cut both energy use and waste.", exCn: "工厂把碎玻璃与新沙混合，以降低能耗和废料。" },
+    { w: "vitrify", pos: "v.", p: "/ˈvɪtrɪfaɪ/", cn: "玻璃化；使变成玻璃状", ex: "At extreme heat the clay coating will vitrify and seal the surface.", exCn: "在极高温度下，这层泥釉会玻璃化并封住表面。" },
+    { w: "viscous", pos: "adj.", p: "/ˈvɪskəs/", cn: "黏稠的；有黏性的", ex: "The molten mixture becomes viscous before it can be poured into a mould.", exCn: "熔融的混合物在浇入模具前会变得黏稠。" },
+    { w: "viscosity", pos: "n.", p: "/vɪˈskɒsəti/", cn: "黏度；黏性", ex: "Temperature directly controls the viscosity of the liquid glass.", exCn: "温度直接决定液态玻璃的黏度。" },
+    { w: "silicate", pos: "n.", p: "/ˈsɪlɪkeɪt/", cn: "硅酸盐", ex: "A stable silicate network gives the finished pane its strength.", exCn: "稳定的硅酸盐网络赋予成品窗玻璃强度。" },
+    { w: "pane", pos: "n.", p: "/peɪn/", cn: "窗格玻璃；玻璃片", ex: "A single cracked pane can compromise the insulation of an entire window.", exCn: "一块裂纹玻璃就可能破坏整扇窗的隔热性能。" },
+    { w: "blowpipe", pos: "n.", p: "/ˈbləʊpaɪp/", cn: "吹管（吹制玻璃用）", ex: "The artisan shaped the glowing bulb at the end of a long blowpipe.", exCn: "工匠在长吹管末端将炽热的玻璃泡塑形。" },
+    { w: "glazier", pos: "n.", p: "/ˈɡleɪziə(r)/", cn: "玻璃安装工；玻璃匠", ex: "The glazier measured each pane before fitting it into the timber frame.", exCn: "玻璃安装工先把每块玻璃量好，再嵌入木框。" },
+    { w: "frosted", pos: "adj.", p: "/ˈfrɒstɪd/", cn: "磨砂的；结霜的", ex: "Bathrooms often use frosted glass to admit daylight without sacrificing privacy.", exCn: "浴室常用磨砂玻璃引入自然光，同时不牺牲隐私。" },
+    { w: "tinted", pos: "adj.", p: "/ˈtɪntɪd/", cn: "着色的；带色调的", ex: "Architects sometimes specify tinted glass to reduce glare in sunny offices.", exCn: "建筑师有时指定使用有色玻璃，以减轻阳光充足办公室里的眩光。" },
+    { w: "translucency", pos: "n.", p: "/ˌtrænzˈluːsənsi/", cn: "半透明性", ex: "Thin porcelain is prized for its delicate translucency.", exCn: "薄胎瓷器因细腻的半透明性而备受珍视。" },
+    { w: "glossy", pos: "adj.", p: "/ˈɡlɒsi/", cn: "有光泽的；光滑发亮的", ex: "A well-fired glaze produces a glossy surface that resists stains.", exCn: "烧制得当的釉料会形成耐污的光泽表面。" },
+    { w: "toughened", pos: "adj.", p: "/ˈtʌfənd/", cn: "钢化的；增强的", ex: "Public buildings are required to install toughened glass in high-traffic areas.", exCn: "公共建筑被要求在人流量大的区域安装钢化玻璃。" },
+    { w: "laminated", pos: "adj.", p: "/ˈlæmɪneɪtɪd/", cn: "层压的；夹层的", ex: "Safety doors often rely on laminated glass that holds its fragments together.", exCn: "安全门常采用夹层玻璃，破碎时能把碎片粘连在一起。" },
+    { w: "shatter", pos: "v.", p: "/ˈʃætə(r)/", cn: "碎裂；粉碎", ex: "Cheap glass may shatter into razor-sharp pieces on impact.", exCn: "廉价玻璃受撞击时可能碎成锋利的碎片。" },
+    { w: "earthenware", pos: "n.", p: "/ˈɜːθənweə(r)/", cn: "陶器；粗陶", ex: "Unsealed earthenware stays porous and absorbs water quickly.", exCn: "未上釉密封的陶器仍有孔隙，会迅速吸水。" },
+    { w: "stoneware", pos: "n.", p: "/ˈstəʊnweə(r)/", cn: "炻器；粗瓷器", ex: "Well-made stoneware is denser than earthenware and survives daily washing well.", exCn: "做工精良的炻器比陶器更致密，经得起日常洗涤。" },
+    { w: "terracotta", pos: "n.", p: "/ˌterəˈkɒtə/", cn: "陶土；赤陶", ex: "Gardeners favour terracotta pots because the raw clay is inexpensive.", exCn: "园丁偏爱赤陶花盆，因为原料黏土价格低廉。" },
+    { w: "porcelain", pos: "n.", p: "/ˈpɔːsəlɪn/", cn: "瓷器", ex: "Museums display fine porcelain from several imperial kilns.", exCn: "博物馆陈列着来自数座官窑的精美瓷器。" },
+    { w: "kaolin", pos: "n.", p: "/ˈkeɪəlɪn/", cn: "高岭土", ex: "Deposits of kaolin near the kiln made the region famous for ceramics.", exCn: "窑场附近的高岭土矿藏使该地区以陶瓷闻名。" },
+    { w: "feldspar", pos: "n.", p: "/ˈfeldspɑː(r)/", cn: "长石", ex: "Potters add feldspar because it helps bind the ceramic body during firing.", exCn: "陶工加入长石，因为它有助于在烧制时把坯体结合牢固。" },
+    { w: "glaze", pos: "n.", p: "/ɡleɪz/", cn: "釉；釉料", ex: "A thin glaze seals the tiny pores left by the firing process.", exCn: "一层薄釉封住了烧制过程留下的微小气孔。" },
+    { w: "glazing", pos: "n.", p: "/ˈɡleɪzɪŋ/", cn: "上釉；釉料工艺", ex: "The studio treats glazing as a separate craft requiring years of practice.", exCn: "这间工作室把上釉视为一门需要多年练习的独立手艺。" },
+    { w: "potter", pos: "n.", p: "/ˈpɒtə(r)/", cn: "陶工；制陶匠人", ex: "Each potter signs the base of a finished piece before it leaves the studio.", exCn: "每件作品离开工作室前，陶工都会在底部签名。" },
+    { w: "firing", pos: "n.", p: "/ˈfaɪərɪŋ/", cn: "烧制；焙烧", ex: "A second firing at a lower temperature fixes the decorative glaze.", exCn: "第二次低温烧制可将装饰釉料固定下来。" }
   ],
   vocabArticle: {
-    title: "A Letter's Journey（一封信的旅程）",
-    titleCn: "一封信的旅程",
+    title: "The Craft of Glass and Clay（玻璃与陶土的手艺）",
+    titleCn: "玻璃与陶土的手艺",
     paras: [
       {
-        en: "Before the postal service became a public institution, a merchant who needed to send correspondence across the country hired a courier rather than trusting chance. The courier rode a stagecoach or a carriage between towns, carrying a bundle of letters tied with cord and protected by a seal of wax. A carrier on foot took shorter routes, while a trained pigeon could bring a tiny packet home faster than any horse. Each seal of wax showed the sender's intent, but if the messenger lost the way, the news never reached its destination.",
-        cn: "在邮政服务成为公共机构之前，需要将书信寄往全国各地的商人会雇用信使，而不愿听凭运气。信使乘驿站马车或公共马车往返城镇，随身带着一捆用细绳扎好、以蜡封保护的信件。步行的承运人走较短的路线，而受过训练的信鸽能把一只小包带回原地，比任何马匹都更快。每一枚蜡封都表明寄件人的用意，可一旦信使迷路，消息便永远到不了目的地。"
+        en: "Long before factories mass-produced glass, a potter who understood heat could turn sand into a vessel. The essential ingredient is silica, obtained from quartz-rich sand or crushed rock. Mixed with soda to lower its melting point and sometimes with recycled cullet, the batch is heated until it turns viscous. As the temperature climbs, the viscosity of the melt drops and the ingredients vitrify into a workable silicate mass. In a parallel tradition, the potter coated earthenware with a liquid glaze; careful glazing and controlled firing sealed the pores and produced a glossy, durable surface.",
+        cn: "早在工厂大规模生产玻璃之前，懂得掌控火候的陶工就能把沙粒变成器皿。关键原料是二氧化硅，取自富含石英的沙或碾碎的岩石。为降低熔点，原料中掺入纯碱，有时还加入回收的碎玻璃，随后加热至变得黏稠。随着温度攀升，熔体的黏度下降，各种成分玻璃化，成为可塑形的硅酸盐料团。在另一条并行传统中，陶工给陶器覆上液态釉料；细致上釉与控温烧制封住了气孔，造就出有光泽且耐用的表面。"
       },
       {
-        en: "Reform began when the state made mail affordable. A uniform postage fee meant that the sender, not the receiver, paid for an envelope regardless of how far it travelled. At the counter, a clerk weighed the letter, sold a stamp of the right denomination and checked that the gummed edge was damp before pressing it onto the paper. The stamp showed its denomination clearly, and at the depot a postmark was applied to prevent reuse. That simple cancellation turned a fragile piece of paper into proof of payment.",
-        cn: "改革始于国家让邮资变得人人可负担之时。统一的邮费由寄件人而非收件人承担，无论信封要走多远都一样。柜台上，办事员称好信的重量，售出面值合适的邮票，并确认背胶边缘已经润湿，再把它压到纸上。邮票清楚标明面值，到了分拣中心，工作人员再盖上邮戳以防重复使用。这道简单的盖销手续，把一张薄薄的纸变成了已付费的凭证。"
+        en: "A skilled glazier could turn that mass into a flat sheet for a window pane, while a glassblower used a blowpipe to form bottles and bowls. Decorative workshops introduced frosted and tinted finishes, adjusting translucency so that daylight entered without exposing every room to the street. Yet fragility remained a serious drawback: an ordinary pane might shatter at a single blow. Modern makers responded with toughened panels for facades and laminated layers for vehicle windscreens. For laboratory use, borosilicate resists thermal shock far better, which explains its place in every chemistry room.",
+        cn: "技艺娴熟的玻璃匠可把料团制成平整的玻璃片，用作窗格玻璃，而吹玻璃匠则借吹管吹出瓶与碗。装饰作坊推出磨砂与着色工艺，调控半透明性，让日光进入室内而不把每个房间暴露在街景之下。然而易碎始终是严重短板：一块普通玻璃可能因一次撞击便碎裂。现代制造者以钢化板材应对建筑外墙，以夹层材料制作汽车挡风玻璃。在实验室里，硼硅酸盐抗热震能力远胜一筹，这也解释了它为何出现在每一间化学实验室。"
       },
       {
-        en: "Every evening, sorting began in the central depot. Letters collected from each street postbox were read by address and grouped by postcode, so that a postman could walk a fixed round without retracing his steps. Alongside the letters lay each parcel, wrapped in brown paper and labelled for a distant town. Reliable delivery depended on this quiet routine: the postman knew which households expected a letter, and the depot kept a record of every delivery.",
-        cn: "每天傍晚，中央分拣中心便开始分拣。从每只街边邮筒收来的信件按地址阅读，再依邮政编码归类，好让邮递员沿固定路线行走而不必走回头路。信件旁边放着一件件包裹，用牛皮纸包好，贴上远方城镇的标签。可靠的投递正依赖这套无声的例行程序：邮递员知道哪几户人家在等信，分拣中心也为每一次投递留存记录。"
+        en: "Ceramic bodies tell a related story. Terracotta, fired from common red clay, stays porous and is suited to planters rather than storage jars. By adding feldspar and firing at a higher temperature, craftspeople produce stoneware that resists chipping and holds heat well. The finest white porcelain depends on kaolin, whose purity allows thin walls to show a delicate glow. Once again the surface matters: a well-chosen glaze not only decorates the piece but also makes it hygienic, while restrained glazing preserves the subtle texture of the clay beneath.",
+        cn: "陶瓷坯体讲述着相近的故事。以普通红土烧成的赤陶保留孔隙，更适合做花盆而非储物罐。加入长石并提高烧制温度，匠人便能制出抗磕碰、蓄热性好的炻器。最上等的白瓷依赖高岭土，其纯净度使薄壁呈现细腻的透光感。表面处理同样关键：选得恰当的釉既装点器物，又使其洁净易洗，而克制的施釉还能保留坯土底下微妙的肌理。"
       },
       {
-        en: "When electronic messages became cheap, ordinary letter writing declined, yet private couriers and the postal service still carry parcels to places that few firms visit. For collectors, philately keeps the older world alive: a paper stamp with a neat perforation along its edge, a clear postmark from a village office, and a faded cancellation from a ship at sea. Such small objects record how ordinary people once stayed in touch, and why reliable delivery was regarded as a public good rather than a mere business.",
-        cn: "当电子消息变得廉价，寻常的书信往来减少了，然而私营快递员与邮政服务仍把包裹送往少有商家问津的地方。对收藏者而言，集邮让旧日世界得以延续：边缘齿孔整齐的纸质邮票、乡村邮局清晰的邮戳，以及远洋船上留下的褪色盖销。这些小小的物件记录着普通人曾经如何保持联系，也说明可靠的投递为何被视为公共福祉，而非一桩单纯的生意。"
+        en: "Today the science of these materials is inseparable from environmental policy. Recycled cullet melts at a lower temperature than fresh silica, so furnaces consume less fuel and emit less carbon. Engineers also manipulate viscosity with remarkable precision, coating sheets so that buildings stay cool in summer and warm in winter. Experiments with metallic oxides continue to produce tinted and frosted effects once impossible to control. Whether the object is a laboratory flask, a toughened window pane or a thin porcelain bowl, the underlying principle is unchanged: controlled vitrification turns fragile raw matter into something both useful and enduring.",
+        cn: "如今，这类材料的科学与环境政策密不可分。回收碎玻璃的熔点低于新鲜二氧化硅，因此熔炉耗燃料更少、排碳也更低。工程师还能极精确地调控黏度，为玻璃片镀膜，使建筑冬暖夏凉。对金属氧化物的持续试验，不断带来昔日难以掌控的着色与磨砂效果。无论是实验室烧瓶、钢化窗玻璃，还是薄胎瓷碗，其背后的原理始终未变：受控的玻璃化把脆弱的原料变成既实用又耐久的材料。"
       }
     ]
   },
   grammar: [
     {
-      q: "___ , the postman set out on his morning round before the depot grew busy.",
-      options: ["The letters sorted", "The letters were sorted", "Sorting the letters", "To sort the letters"],
-      answer: 0,
-      explain: "考点：独立主格结构（名词 + 过去分词）作时间状语。逗号前后没有连词，故 B（The letters were sorted）会形成两个缺少连接词的完整分句，属于典型病句；逗号后主句的主语是 the postman，而「分拣」这一动作的逻辑主语应是 the letters，两者不一致，因此不能用分词短语作状语的 C（Sorting the letters，会错误地暗示邮递员主动分拣信件），也不能用表目的且逻辑主语同样应指向主句主语的 D（To sort the letters）。A 中 the letters 作 sorted 的逻辑主语，信件与分拣之间为被动关系，构成「名词 + 过去分词」独立主格，相当于 After the letters were sorted，故选 A。同类例句：The postmark applied, the clerk handed the envelope back to the sender."
+      q: "The new coating is ___ more resistant to sudden temperature changes than the traditional formula, according to laboratory tests.",
+      options: ["very", "far", "so", "quite"],
+      answer: 1,
+      explain: "考点：程度副词修饰比较级。空格后为 more resistant ... than 构成的比较结构，需要能修饰比较级的程度副词。far 与 much、a great deal、even、still 一样可以修饰比较级，表示「……得多」，故选 B（far more resistant）。very、so、quite 一般只修饰形容词原级（如 very resistant），不能直接修饰 more resistant；若想表达同样意思，要么改用 much / far / a lot，要么用 very 修饰原级并改写句式。全句意为：「据实验室测试，这种新镀层耐受温度骤变的能力比传统配方强得多。」拓展：far 还可修饰整个比较结构，如 far better than expected（远好于预期）。"
     },
     {
-      q: "Had the state not subsidised rural mail routes in the nineteenth century, many remote villages ___ without any postal service today.",
-      options: ["would have been", "would be", "will be", "had been"],
+      q: "___ to temperatures above 1,500 degrees Celsius, the silica mixture softens into a workable mass.",
+      options: ["Heating", "Heated", "To heat", "Having heated"],
       answer: 1,
-      explain: "考点：错综时间（混合时间）虚拟条件句，兼考省略 if 的条件倒装。句首 Had the state not subsidised ... 是 If the state had not subsidised ... 的倒装形式，表示与过去事实相反的条件；但主句的时间状语 today 指向现在，故主句必须用「would + 动词原形」表示与现在事实相反的结果，选 B（would be）。A（would have been）用于主句同样指过去结果的一般第三条件句，与 today 矛盾；C（will be）属于真实条件句的主句形式，不能与虚拟条件搭配；D（had been）不能作虚拟主句的结果谓语。全句意为：「若非国家在十九世纪补贴了乡村邮路，许多偏远村庄如今就会没有任何邮政服务。」对比：Had the subsidy been withdrawn last year, those village offices would have closed already（主句指过去发生并延续至今的结果，用 would have done）。"
+      explain: "考点：状语从句的省略与过去分词作状语（被动关系）。完整形式为 When the silica mixture is heated to temperatures above 1,500 degrees Celsius；从句主语与主句主语 the silica mixture 一致，且含有 be 动词 is，故可省略 When it is，仅保留过去分词 Heated 表被动，选 B。A（Heating）是现在分词，表主动，会错误地暗示混合物自身去加热别物；C（To heat）为不定式，多表目的或将来，与「受热后软化」的时间、条件语境不符；D（Having heated）是现在分词完成式，既表主动又强调先于谓语发生，语态与语义双重错误。全句意为：「当这种二氧化硅混合物被加热到 1500 摄氏度以上时，便软化成可塑形的料团。」解题要诀：先锁定主句主语，再判断它与分词之间是主动还是被动。"
     }
   ]
 };
