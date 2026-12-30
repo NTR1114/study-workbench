@@ -410,3 +410,11 @@
 - 信号：黄金=观望，恒指=持有，纳指=持有。四类各5 hot/5 picks、orderflow四维度+dir，sources 22。
 - 校验：node --check 与 vm 结构脚本（data/_validate_finance.js，已清理）通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / metrics 16 / sources 22），signal/dir/rating/probability 枚举合法、buy列表均带代码，以 `};` 结尾，无 Markdown 围栏/无 `</script>`。
 - 提交：本地 commit `a9845fa` 成功（`chore: 金融分析每日三段更新 2026-12-28`，1 file changed 118+/119-）；推送成功——`git push origin main` 6cc69b7..a9845fa（git-credential-manager 缺失仅警告，不影响上传）。本次仅 add 金融文件。
+
+## 2026-12-29 09:54 (周二) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2026-12-29，updatedAt=2026-12-29T09:54:11+08:00；A股/港股早盘交易中，美股基准12-28收盘，黄金外汇为12-29亚市盘中。
+- 取数路径：加载 workbuddy-finance-skill 并读取 daily-briefing/market-state/macro-transmission/fund-flow/forex-commodity；确认无金融 connector；WebSearch deep 8 次 + lite 3 次完成取数，明确排除12-29收盘与12-30披露数据。
+- 核心行情：美军打击古巴/美古断交压制风险偏好；美国11月贸易逆差1627亿美元创纪录，CME 1月加息82.7%/3月累计50bp 60.7%，DXY 12-28收106.44、29日09:52约106.37，10Y美债5.026%。美股12-28纳指25090.63(-0.38%)但费半+0.84%。现货金12-28收3594.12(-1.24%)、29日09:10约3606.19(+0.35%)，SPDR减0.57吨至1036.356吨。恒指12-28收22383.55(-1.38%)、29日09:52约22583(+0.89%)，恒科+1.38%，半导体/PCB强而AI应用重挫。A股12-28成交1.13万亿地量，29日09:49沪指3554.38(+0.02%)、早盘2580.12亿元缩307.83亿元，网安/信创/后量子密码领涨，启明星辰+4.46亿、中际旭创+3.77亿。12-28 ETF净申购238.80亿元；四大期指12-28集体减仓；人民币中间价6.7002、在岸6.6743/离岸6.6755，1Y掉期-2145.5点。
+- 信号：黄金=观望，恒指=持有，纳指=持有。四类各5 hot/5 picks，orderflow四维度+dir，sources 20。
+- 校验：node --check 与 vm 结构校验通过（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / metrics 16 / sources 20），signal/dir/rating/probability 枚举合法、buy列表均带代码，以 `};` 结尾，无 Markdown 围栏/无 `</script>`。
+- 提交：本地 commit `4501bac` 成功；推送成功——`git push origin main` 4e4cfc5..4501bac（git-credential-manager 缺失仅警告，不影响上传）。本次仅 add 金融文件。

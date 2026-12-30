@@ -695,5 +695,17 @@ window.ENGLISH_HISTORY = [
     topic: "Glass, Glaze and the Science of Vitrified Materials（玻璃、釉料与玻璃化材料的科学）",
     articleTitle: "From Sand to Window: How Vitrified Materials Shaped Civilisation",
     words: ["glass","silica","quartz","soda","borosilicate","cullet","vitrify","viscous","viscosity","silicate","pane","blowpipe","glazier","frosted","tinted","translucency","glossy","toughened","laminated","shatter","earthenware","stoneware","terracotta","porcelain","kaolin","feldspar","glaze","glazing","potter","firing"]
+  },
+  {
+    date: "2026-12-29",
+    topic: "Heraldry, Flags and the Language of Symbols（纹章、旗帜与符号的语言）",
+    articleTitle: "Reading the Shield: How Heraldry Turned Symbols into a Language",
+    words: ["heraldry","herald","escutcheon","crest","blazon","tincture","gules","azure","sable","chevron","saltire","quartered","supporter","motto","banner","pennant","emblem","insignia","genealogy","ancestry","peerage","knight","joust","armorial","armiger","heraldic","bordure","mullet","mantling","livery"]
+  },
+  {
+    date: "2026-12-30",
+    topic: "Horses, Domestication and the Science of Equine Movement（马、驯化与马科运动科学）",
+    articleTitle: "Hooves and History: How Horses Shaped Human Movement",
+    words: ["equine","domestication","stallion","mare","foal","pedigree","sire","gestation","weaning","yearling","thoroughbred","gelding","gait","trot","canter","gallop","stride","hoof","fetlock","farrier","saddle","bridle","stirrup","rein","equestrian","dressage","jockey","racecourse","cavalry","chariot"]
   }
 ];
