@@ -707,5 +707,11 @@ window.ENGLISH_HISTORY = [
     topic: "Horses, Domestication and the Science of Equine Movement（马、驯化与马科运动科学）",
     articleTitle: "Hooves and History: How Horses Shaped Human Movement",
     words: ["equine","domestication","stallion","mare","foal","pedigree","sire","gestation","weaning","yearling","thoroughbred","gelding","gait","trot","canter","gallop","stride","hoof","fetlock","farrier","saddle","bridle","stirrup","rein","equestrian","dressage","jockey","racecourse","cavalry","chariot"]
+  },
+  {
+    date: "2026-12-31",
+    topic: "Locks, Keys and the Science of Security（锁、钥匙与安全科学）",
+    articleTitle: "The Quiet Revolution of the Lock",
+    words: ["lock","key","latch","bolt","hasp","shackle","padlock","deadbolt","tumbler","pin","spool","disc","wafer","combination","code","ciphertext","cryptogram","cryptology","riddle","keyhole","keyway","lockpick","locksmith","safekeeping","security","unlocked","locking","rekey","keyed","keyless"]
   }
 ];
