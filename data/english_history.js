@@ -713,5 +713,11 @@ window.ENGLISH_HISTORY = [
     topic: "Locks, Keys and the Science of Security（锁、钥匙与安全科学）",
     articleTitle: "The Quiet Revolution of the Lock",
     words: ["lock","key","latch","bolt","hasp","shackle","padlock","deadbolt","tumbler","pin","spool","disc","wafer","combination","code","ciphertext","cryptogram","cryptology","riddle","keyhole","keyway","lockpick","locksmith","safekeeping","security","unlocked","locking","rekey","keyed","keyless"]
+  },
+  {
+    date: "2027-01-02",
+    topic: "Shoes, Leather and the Science of Footwear（鞋履、皮革与制鞋科学）",
+    articleTitle: "The Hidden Engineering of Footwear",
+    words: ["boot","sandal","slipper","loafer","sneaker","brogue","moccasin","clog","sole","heel","instep","toe","upper","leather","hide","tanning","tanner","cobbler","shoemaker","last","awl","welt","strap","buckle","lace","eyelet","orthotic","traction","cushion","ergonomic"]
   }
 ];

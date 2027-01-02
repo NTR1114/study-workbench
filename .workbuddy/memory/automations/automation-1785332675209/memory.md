@@ -434,3 +434,11 @@
 - 信号：黄金=观望，恒指=持有，纳指=观望。四类各5 hot/5 picks、orderflow四维度+dir，sources 25。
 - 校验：node --check 与 vm 结构脚本（.tmp_fin/_validate_finance.js，已清理）通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / metrics 16 / sources 25），signal/dir/rating/probability 枚举合法、buy列表均带代码，以 `};` 结尾，无 Markdown 围栏/无 `</script>`；修正一处中英混排笔误。
 - 提交：本地 commit `88a245c` 成功（`chore: 金融分析每日三段更新 2026-12-31`，1 file changed）；推送失败——`git push origin main` 无法连接 github.com:443（curl 28，21052ms）。按规则未重试，文件已落盘、本地已提交，待网络恢复后手动 `git push origin main`。本次仅 add 金融文件。
+
+## 2027-01-02 11:08 (周六·元旦假期) 执行
+- 操作：重新生成 `data/finance_daily.js`（覆盖），date=2027-01-02，updatedAt=2027-01-02T11:08:27+08:00；周末假期版，行情基准为2026-12-31收盘（A股/港股/美股最近完整交易日）及1月2日暗盘与新闻，三段窗口为1月4日周一预案。
+- 取数路径：加载 workbuddy-finance-skill 读红线/路由与 daily-briefing/market-state；list_installed_plugins 显示无 connector；WebSearch deep 5 次（全球要闻与美股黄金美联储、A股12-31收盘与1月券商策略、港股恒指南向与2027展望、期指ETF汇率掉期隐波结售汇、黄金CFTC/SPDR与机构目标价）完成取数，未用旧模板编造。
+- 核心行情：鹰派纪要+美债破5.2%+美伊新一轮空袭。CME 1月加息25bp 87.3%/3月累计50bp 72.2%，DXY 107.47创22个月高（全年+9.36%）、10Y美债5.18%-5.21%；美股12-31四连跌（纳指24493.17/-0.96%、全年+5.38%），1月2日暗盘布油涨超6%至95.62、AI硬件跌超2%；现货金12-31收3577.17(+1.44%，全年-17.18%)、休市冻结3577.03，CFTC净多降至104963手、SPDR 1034.362吨；恒指12-31半日市22773.48(+0.22%)、南向净买117.94亿扫四大行约48.46亿；A股12-31沪指3610.97(+0.76%)、成交1.31万亿、主力上证+93.74亿/深成+93.89亿，网安与沪铜+8.18%领涨、银行全跌；ETF净流入327.90亿(510300+146.43亿)；2703四品种贴水年化-4.42%~-7.88%、前20全合约净空89639手；12-31中间价6.6988/在岸6.6688、1Y掉期-2130点、1M隐波2.1833%、11月结售汇顺差532亿美元（12月待1/15发布）。
+- 信号：黄金=观望，恒指=持有，纳指=卖出。四类各5 hot/5 picks、orderflow四维度+dir，sources 34。
+- 校验：node --check 与 vm 结构脚本（.tmp_fin_validate.js，已清理）通过，结构完整（focus 3 / windows 3 / categories 4 / hot 20 / picks 20 / metrics 16 / sources 34），signal/dir/rating/probability 枚举合法、buy列表均带代码，以 `};` 结尾，无 Markdown 围栏/无 `</script>`。
+- 提交：本地 commit `56cd808` 成功（`chore: 金融分析每日三段更新 2027-01-02`，1 file changed）；推送失败——`git push origin main` 报 Recv failure: Connection was reset。按规则未重试，文件已落盘、本地已提交，待网络恢复后手动 `git push origin main`。本次仅 add 金融文件。

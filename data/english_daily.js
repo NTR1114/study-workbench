@@ -1,127 +1,127 @@
 // 每日雅思学习内容 —— 由 WorkBuddy 每日自动更新
 window.ENGLISH_DAILY = {
-  date: "2026-12-31",
-  topic: "Locks, Keys and the Science of Security（锁、钥匙与安全科学）",
+  date: "2027-01-02",
+  topic: "Shoes, Leather and the Science of Footwear（鞋履、皮革与制鞋科学）",
   article: {
-    title: "The Quiet Revolution of the Lock",
-    titleCn: "锁的静默革命",
+    title: "The Hidden Engineering of Footwear",
+    titleCn: "鞋履背后的隐藏工程",
     paras: [
       {
-        en: "A lock is a small negotiation between exclusion and access. Its history stretches back to ancient wooden bolts and Egyptian pin locks, where a key lifted several pins until the bolt could slide. Today, the familiar padlock protects a bicycle with a steel shackle, while a hasp and latch secure a gate. Although outward forms vary, the underlying problem remains unchanged: how to admit an authorised person while keeping everyone else outside.",
-        cn: "锁是排斥与准入之间的一场小小协商。它的历史可追溯到古代木制门闩和埃及弹子锁，当时的钥匙通过顶起若干弹子，让门闩得以滑动。如今，人们熟悉的挂锁以钢制锁梁守护自行车，而门搭扣与门闩则用于固定大门。尽管外形各异，根本问题始终未变：如何放行获准者，同时把其他人挡在外面。"
+        en: "Footwear is among the most understated technologies of daily life. A sandal protects the sole against hot ground, a wooden clog lifts the wearer above mud, and a fur-lined moccasin insulates the foot in winter. Formal traditions added the leather brogue, the polished loafer and the tall riding boot, while a soft leather slipper stayed indoors. Even today, the shoe we choose signals climate, occupation and occasion, quietly negotiating between protection, modesty and comfort.",
+        cn: "鞋履是日常生活中最不起眼的技术之一。凉鞋保护脚底免受滚烫地面灼伤，木屐把穿着者抬离泥泞，毛衬莫卡辛鞋则在冬天为双脚保暖。正式传统添上了皮革布洛克鞋、锃亮的乐福鞋和高筒马靴，而柔软的皮拖鞋则留在室内。即便在今天，我们所选的鞋仍悄然透露着气候、职业与场合，在保护、体面与舒适之间做着无声的权衡。"
       },
       {
-        en: "Inside a modern cylinder, each tiny tumbler must reach a precise height before the plug can rotate. A spool pin or disc wafer complicates this sequence, forcing a lockpick to imitate the legitimate key. The ward, an early obstruction cut into metal, performed a similar role but offered limited protection. Consequently, safekeeping depends not only on the lock itself but also on the keyhole, the keyway and the integrity of the surrounding door.",
-        cn: "在现代锁芯内部，每个微小的弹子都必须达到精确高度，锁芯才能转动。保险弹子或叶片弹片使这一序列更为复杂，迫使开锁工具模拟合法钥匙的动作。锁匠称为锁片的早期金属障碍也承担类似功能，但提供的保护有限。因此，妥善保管不仅取决于锁本身，还取决于锁孔、钥匙槽以及周边门体的完好程度。"
+        en: "Before a pair can be worn, raw hide must pass through tanning, a slow chemical process that prevents decay and leaves a flexible material. The tanner supplies the shoemaker, who cuts the upper and shapes it over a wooden last. A cobbler then joins the sole to the upper with an awl and a stitched welt, adding a heel for balance. A strap and buckle, or a lace passed through each eyelet, hold the instep and toe securely in place.",
+        cn: "一双鞋制成之前，生皮须先经鞣制——这是一道缓慢的化学工序，既能防止腐坏，又能让皮革柔韧。制革匠把皮革交给制鞋匠，后者裁出鞋面，套在木鞋楦上定型。修鞋匠接着用锥子与缝线把鞋底和鞋面沿条缝合，再加上鞋跟以维持平衡。皮带与搭扣，或穿过金属鞋带孔的鞋带，则把脚背与鞋头稳稳固定住。"
       },
       {
-        en: "Security also involves conventions that prevent information from becoming public knowledge. A simple combination can replace a physical key, while a code entered on a keypad controls an electric deadbolt. Cryptology studies secret writing, not physical locking; a cryptogram conceals its message, while ciphertext protects language rather than property. A locksmith must understand both mechanical weakness and user habits, because an unlocked door or a careless keyless system can defeat the strongest mechanism.",
-        cn: "安全还涉及防止信息变成公开知识的种种规则。简单密码可以取代实体钥匙，键盘上输入的代码则控制着电控锁舌。密码学研究秘密书写，而非实体上锁；密文隐藏信息，而密码文本保护的是语言，而非财产。锁匠既懂机械弱点，也了解使用者习惯，因为一扇未上锁的门或一个使用草率的无钥匙系统，就能让最坚固的机构形同虚设。"
+        en: "Fit matters as much as craftsmanship. A rigid sole without traction can cause slips on wet pavement, whereas a thick cushion may weaken the foot's natural grip and alter posture. Modern designers study the heel, the arch and the toe to distribute pressure evenly, and some insert an orthotic for people with flat feet or diabetes. There is an ergonomic tension here: cushioned sneakers protect joints during running, yet they can encourage a heavy, careless stride.",
+        cn: "合脚与否和工艺同样重要。缺乏抓地力的硬鞋底容易在湿滑路面上打滑，而过厚的缓冲垫则可能削弱脚掌的自然抓握并改变姿势。现代设计者研究鞋跟、足弓与鞋头，以均匀分散压力，有些人还会为扁平足或糖尿病患者加装矫形鞋垫。这里存在符合人体工学的内在张力：缓震运动鞋能在跑步时保护关节，却也可能让人养成沉重而草率的步态。"
       },
       {
-        en: "The distinction matters when cities introduce keyed locks in shared entrance halls. Residents gain privacy, yet renters may be unable to rekey a cylinder after moving out, leaving previous occupants theoretically able to return. Rekeying changes the pins without replacing the entire lock, offering a practical compromise. The riddle of security is therefore social as well as technical: a mechanism succeeds only when trust, maintenance and responsibility surround it.",
-        cn: "当城市在共用门厅引入需要钥匙的锁具时，这一区别便显得重要。居民获得了私密性，但租客在搬离后可能无法更换锁芯弹子，使前任住户在理论上仍能返回。换芯改簧无需替换整把锁，只改变内部弹子，因而是一种可行的折中办法。因此，安全之题既是技术的，也是社会的：只有当信任、维护与责任环绕其外，机构才能真正发挥作用。"
+        en: "Today, footwear is a global industry as well as a personal habit. Mass production has made the sneaker affordable, yet concealed glue and synthetic upper materials complicate repair and recycling. Larger brands increasingly sell a resoling service, inviting owners to replace a worn sole instead of discarding the whole shoe. Handmade brogues and clogs still command a premium, suggesting that durability and local craft retain value when manufacturing becomes anonymous and fast.",
+        cn: "如今，鞋履既是个人习惯，也是全球产业。大规模生产让运动鞋价格亲民，但隐藏的胶水与合成鞋面材料使修补和回收变得复杂。大品牌越来越多地推出换底服务，鼓励穿着者更换磨损的鞋底，而非丢弃整只鞋。手工布洛克鞋与木屐依然能卖出溢价，这表明当制造变得匿名而高速时，耐用性与本地手艺仍保有价值。"
       }
     ],
     glossary: [
-      { w: "lock", pos: "n.", p: "/lɒk/", cn: "锁；锁具" },
-      { w: "key", pos: "n.", p: "/kiː/", cn: "钥匙；关键" },
-      { w: "latch", pos: "n.", p: "/lætʃ/", cn: "门闩；碰锁" },
-      { w: "bolt", pos: "n.", p: "/bəʊlt/", cn: "门闩；锁舌" },
-      { w: "hasp", pos: "n.", p: "/hæsp/", cn: "门窗搭扣" },
-      { w: "shackle", pos: "n.", p: "/ˈʃækl/", cn: "锁梁；钩环" },
-      { w: "padlock", pos: "n.", p: "/ˈpædlɒk/", cn: "挂锁" },
-      { w: "deadbolt", pos: "n.", p: "/ˈdedbəʊlt/", cn: "锁舌；死锁" },
-      { w: "tumbler", pos: "n.", p: "/ˈtʌmblə(r)/", cn: "锁芯弹子；翻牌" },
-      { w: "pin", pos: "n.", p: "/pɪn/", cn: "销；弹子" },
-      { w: "spool", pos: "n.", p: "/spuːl/", cn: "线轴；保险弹子" },
-      { w: "disc", pos: "n.", p: "/dɪsk/", cn: "圆盘；锁片" },
-      { w: "wafer", pos: "n.", p: "/ˈweɪfə(r)/", cn: "薄片；叶片弹片" },
-      { w: "combination", pos: "n.", p: "/ˌkɒmbɪˈneɪʃn/", cn: "密码；组合" },
-      { w: "code", pos: "n.", p: "/kəʊd/", cn: "代码；密码" },
-      { w: "ciphertext", pos: "n.", p: "/ˈsaɪfətekst/", cn: "密文；密码文本" },
-      { w: "cryptogram", pos: "n.", p: "/ˈkrɪptəɡræm/", cn: "密码文；密报" },
-      { w: "cryptology", pos: "n.", p: "/krɪpˈtɒlədʒi/", cn: "密码学" },
-      { w: "riddle", pos: "n.", p: "/ˈrɪdl/", cn: "谜语；难题" },
-      { w: "keyhole", pos: "n.", p: "/ˈkiːhəʊl/", cn: "锁孔" },
-      { w: "keyway", pos: "n.", p: "/ˈkiːweɪ/", cn: "钥匙槽" },
-      { w: "lockpick", pos: "n.", p: "/ˈlɒkpɪk/", cn: "开锁工具；撬锁器" },
-      { w: "locksmith", pos: "n.", p: "/ˈlɒksmɪθ/", cn: "锁匠" },
-      { w: "safekeeping", pos: "n.", p: "/ˈseɪfkiːpɪŋ/", cn: "妥善保管；安全存放" },
-      { w: "security", pos: "n.", p: "/sɪˈkjʊərəti/", cn: "安全；安保" },
-      { w: "unlocked", pos: "adj.", p: "/ʌnˈlɒkt/", cn: "未上锁的" },
-      { w: "locking", pos: "n.", p: "/ˈlɒkɪŋ/", cn: "锁定；上锁" },
-      { w: "rekey", pos: "v.", p: "/ˌriːˈkiː/", cn: "更换锁芯弹子；重新配匙" },
-      { w: "keyed", pos: "adj.", p: "/kiːd/", cn: "用钥匙开启的" },
-      { w: "keyless", pos: "adj.", p: "/ˈkiːləs/", cn: "无钥匙的" }
+      { w: "footwear", pos: "n.", p: "/ˈfʊtweə(r)/", cn: "鞋类；鞋履" },
+      { w: "shoe", pos: "n.", p: "/ʃuː/", cn: "鞋；鞋子" },
+      { w: "boot", pos: "n.", p: "/buːt/", cn: "靴子；靴形罩" },
+      { w: "sandal", pos: "n.", p: "/ˈsændl/", cn: "凉鞋；便鞋" },
+      { w: "slipper", pos: "n.", p: "/ˈslɪpə(r)/", cn: "拖鞋；室内便鞋" },
+      { w: "loafer", pos: "n.", p: "/ˈləʊfə(r)/", cn: "乐福鞋；一脚蹬便鞋" },
+      { w: "sneaker", pos: "n.", p: "/ˈsniːkə(r)/", cn: "运动鞋；胶底鞋" },
+      { w: "brogue", pos: "n.", p: "/brəʊɡ/", cn: "布洛克雕花皮鞋" },
+      { w: "moccasin", pos: "n.", p: "/ˈmɒkəsɪn/", cn: "莫卡辛软皮鞋" },
+      { w: "clog", pos: "n.", p: "/klɒɡ/", cn: "木屐；木底鞋" },
+      { w: "sole", pos: "n.", p: "/səʊl/", cn: "鞋底；脚底" },
+      { w: "heel", pos: "n.", p: "/hiːl/", cn: "鞋跟；脚跟" },
+      { w: "instep", pos: "n.", p: "/ˈɪnstep/", cn: "脚背；鞋面中部" },
+      { w: "upper", pos: "n.", p: "/ˈʌpə(r)/", cn: "鞋面；鞋帮" },
+      { w: "leather", pos: "n.", p: "/ˈleðə(r)/", cn: "皮革；皮制品" },
+      { w: "hide", pos: "n.", p: "/haɪd/", cn: "兽皮；生皮" },
+      { w: "tanning", pos: "n.", p: "/ˈtænɪŋ/", cn: "鞣制；制革工艺" },
+      { w: "tanner", pos: "n.", p: "/ˈtænə(r)/", cn: "制革匠；鞣皮工" },
+      { w: "cobbler", pos: "n.", p: "/ˈkɒblə(r)/", cn: "修鞋匠；鞋匠" },
+      { w: "shoemaker", pos: "n.", p: "/ˈʃuːmeɪkə(r)/", cn: "制鞋匠；制鞋工" },
+      { w: "last", pos: "n.", p: "/lɑːst/", cn: "鞋楦；制鞋模型" },
+      { w: "awl", pos: "n.", p: "/ɔːl/", cn: "锥子；鞋匠钻" },
+      { w: "welt", pos: "n.", p: "/welt/", cn: "沿条；鞋底边缝" },
+      { w: "strap", pos: "n.", p: "/stræp/", cn: "带子；扣带" },
+      { w: "buckle", pos: "n.", p: "/ˈbʌkl/", cn: "搭扣；带扣" },
+      { w: "eyelet", pos: "n.", p: "/ˈaɪlət/", cn: "金属孔眼；鞋带孔" },
+      { w: "orthotic", pos: "n.", p: "/ɔːˈθɒtɪk/", cn: "矫形鞋垫；矫形支具" },
+      { w: "traction", pos: "n.", p: "/ˈtrækʃn/", cn: "抓地力；牵引力" },
+      { w: "cushion", pos: "n.", p: "/ˈkʊʃn/", cn: "缓冲垫；减震层" },
+      { w: "ergonomic", pos: "adj.", p: "/ˌɜːɡəˈnɒmɪk/", cn: "符合人体工学的" }
     ]
   },
   words: [
-    { w: "lock", pos: "n.", p: "/lɒk/", cn: "锁；锁具", ex: "The bicycle lock was tested against a pair of heavy cutters.", exCn: "这把自行车锁接受了粗重断线钳的测试。" },
-    { w: "key", pos: "n.", p: "/kiː/", cn: "钥匙；关键", ex: "She kept a spare key with a trusted neighbour.", exCn: "她把一把备用钥匙放在一位可信赖的邻居那里。" },
-    { w: "latch", pos: "n.", p: "/lætʃ/", cn: "门闩；碰锁", ex: "A loose latch allowed the garden gate to swing open.", exCn: "松动的门闩让园门被风吹开了。" },
-    { w: "bolt", pos: "n.", p: "/bəʊlt/", cn: "门闩；锁舌", ex: "He slid the bolt across before going to bed.", exCn: "睡觉前，他把门闩横插过去。" },
-    { w: "hasp", pos: "n.", p: "/hæsp/", cn: "门窗搭扣", ex: "The wooden chest had an iron hasp and a small padlock.", exCn: "这只木箱上有一个铁搭扣和一把小挂锁。" },
-    { w: "shackle", pos: "n.", p: "/ˈʃækl/", cn: "锁梁；钩环", ex: "The hardened shackle resisted bending under pressure.", exCn: "淬硬锁梁在受压时没有弯曲。" },
-    { w: "padlock", pos: "n.", p: "/ˈpædlɒk/", cn: "挂锁", ex: "A bright padlock hung from the locker door.", exCn: "储物柜门上挂着一把明亮的挂锁。" },
-    { w: "deadbolt", pos: "n.", p: "/ˈdedbəʊlt/", cn: "锁舌；死锁", ex: "The deadbolt extends deep into the door frame.", exCn: "这种锁舌会深深伸入门框。" },
-    { w: "tumbler", pos: "n.", p: "/ˈtʌmblə(r)/", cn: "锁芯弹子；翻牌", ex: "Each tumbler must align at the correct height.", exCn: "每个弹子都必须在正确高度上对齐。" },
-    { w: "pin", pos: "n.", p: "/pɪn/", cn: "销；弹子", ex: "A worn pin prevented the plug from turning smoothly.", exCn: "磨损的弹子使锁芯无法顺畅转动。" },
-    { w: "spool", pos: "n.", p: "/spuːl/", cn: "线轴；保险弹子", ex: "The spool pin creates false feedback during picking.", exCn: "保险弹子会在撬锁过程中制造虚假反馈。" },
-    { w: "disc", pos: "n.", p: "/dɪsk/", cn: "圆盘；锁片", ex: "A rotating disc must reach a precise angle.", exCn: "旋转锁片必须达到精确角度。" },
-    { w: "wafer", pos: "n.", p: "/ˈweɪfə(r)/", cn: "薄片；叶片弹片", ex: "The cabinet used a simple wafer mechanism.", exCn: "这个柜子采用的是简易叶片弹片机构。" },
-    { w: "combination", pos: "n.", p: "/ˌkɒmbɪˈneɪʃn/", cn: "密码；组合", ex: "The safe combination was known to only two managers.", exCn: "只有两位主管知道保险箱密码。" },
-    { w: "code", pos: "n.", p: "/kəʊd/", cn: "代码；密码", ex: "Visitors receive a temporary code for the side door.", exCn: "访客会收到侧门的临时密码。" },
-    { w: "ciphertext", pos: "n.", p: "/ˈsaɪfətekst/", cn: "密文；密码文本", ex: "The intercepted ciphertext revealed nothing without its key.", exCn: "没有密钥，截获的密文看不出任何信息。" },
-    { w: "cryptogram", pos: "n.", p: "/ˈkrɪptəɡræm/", cn: "密码文；密报", ex: "The newspaper published a cryptogram for readers to solve.", exCn: "报纸刊登了一则密文，供读者破解。" },
-    { w: "cryptology", pos: "n.", p: "/krɪpˈtɒlədʒi/", cn: "密码学", ex: "Cryptology includes both creating and analysing secret writing.", exCn: "密码学既研究秘密书写的创制，也研究其分析。" },
-    { w: "riddle", pos: "n.", p: "/ˈrɪdl/", cn: "谜语；难题", ex: "Designers face the riddle of convenience versus protection.", exCn: "设计者面临着便利与保护之间难以兼顾的难题。" },
-    { w: "keyhole", pos: "n.", p: "/ˈkiːhəʊl/", cn: "锁孔", ex: "Dust had gathered around the narrow keyhole.", exCn: "狭窄锁孔周围积满了灰尘。" },
-    { w: "keyway", pos: "n.", p: "/ˈkiːweɪ/", cn: "钥匙槽", ex: "The groove guides the blade along the keyway.", exCn: "凹槽引导钥匙齿沿钥匙槽插入。" },
-    { w: "lockpick", pos: "n.", p: "/ˈlɒkpɪk/", cn: "开锁工具；撬锁器", ex: "The instructor demonstrated how a lockpick engages each pin.", exCn: "讲师演示了开锁工具如何逐一拨动弹子。" },
-    { w: "locksmith", pos: "n.", p: "/ˈlɒksmɪθ/", cn: "锁匠", ex: "A licensed locksmith replaced the damaged cylinder.", exCn: "一位持证锁匠更换了损坏的锁芯。" },
-    { w: "safekeeping", pos: "n.", p: "/ˈseɪfkiːpɪŋ/", cn: "妥善保管；安全存放", ex: "The documents were left in the bank's safekeeping.", exCn: "这些文件交由银行妥善保管。" },
-    { w: "security", pos: "n.", p: "/sɪˈkjʊərəti/", cn: "安全；安保", ex: "Residents requested better security at the main entrance.", exCn: "居民要求改善主入口的安保。" },
-    { w: "unlocked", pos: "adj.", p: "/ʌnˈlɒkt/", cn: "未上锁的", ex: "An unlocked window undermined the building's security.", exCn: "一扇未上锁的窗户破坏了楼宇的安全。" },
-    { w: "locking", pos: "n.", p: "/ˈlɒkɪŋ/", cn: "锁定；上锁", ex: "Automatic locking prevents the door from being left ajar.", exCn: "自动上锁可防止门被虚掩。" },
-    { w: "rekey", pos: "v.", p: "/ˌriːˈkiː/", cn: "更换锁芯弹子；重新配匙", ex: "The landlord agreed to rekey every external lock.", exCn: "房东同意为所有外门锁更换锁芯弹子。" },
-    { w: "keyed", pos: "adj.", p: "/kiːd/", cn: "用钥匙开启的", ex: "The historic building has keyed locks throughout.", exCn: "这栋历史建筑内都使用钥匙开启的锁。" },
-    { w: "keyless", pos: "adj.", p: "/ˈkiːləs/", cn: "无钥匙的", ex: "The keyless entry system records each attempted access.", exCn: "无钥匙进入系统会记录每一次访问尝试。" }
+    { w: "boot", pos: "n.", p: "/buːt/", cn: "靴子；靴形罩", ex: "A waterproof boot kept his feet dry during the long walk.", exCn: "一双防水靴让他在长途步行中双脚保持干爽。" },
+    { w: "sandal", pos: "n.", p: "/ˈsændl/", cn: "凉鞋；便鞋", ex: "She packed a light sandal for the summer holiday.", exCn: "她为暑假带了一双轻便凉鞋。" },
+    { w: "slipper", pos: "n.", p: "/ˈslɪpə(r)/", cn: "拖鞋；室内便鞋", ex: "He changed into a soft slipper as soon as he entered the house.", exCn: "一进屋他就换上了柔软的拖鞋。" },
+    { w: "loafer", pos: "n.", p: "/ˈləʊfə(r)/", cn: "乐福鞋；一脚蹬便鞋", ex: "The polished loafer suited the formal dress code.", exCn: "锃亮的乐福鞋符合正式着装要求。" },
+    { w: "sneaker", pos: "n.", p: "/ˈsniːkə(r)/", cn: "运动鞋；胶底鞋", ex: "A worn sneaker can still be recycled for its rubber.", exCn: "磨损的运动鞋仍可回收利用其中的橡胶。" },
+    { w: "brogue", pos: "n.", p: "/brəʊɡ/", cn: "布洛克雕花皮鞋", ex: "A hand-stitched brogue often takes several weeks to complete.", exCn: "一双手工缝制的布洛克皮鞋往往要数周才能完成。" },
+    { w: "moccasin", pos: "n.", p: "/ˈmɒkəsɪn/", cn: "莫卡辛软皮鞋", ex: "The soft moccasin was made from a single piece of hide.", exCn: "这只柔软的莫卡辛鞋由一整块皮革制成。" },
+    { w: "clog", pos: "n.", p: "/klɒɡ/", cn: "木屐；木底鞋", ex: "A carved wooden clog protected workers from wet floors.", exCn: "雕凿的木屐保护工人免受潮湿地面的侵袭。" },
+    { w: "sole", pos: "n.", p: "/səʊl/", cn: "鞋底；脚底", ex: "The rubber sole wore thin after years of daily use.", exCn: "橡胶鞋底在多年日常穿着后磨薄了。" },
+    { w: "heel", pos: "n.", p: "/hiːl/", cn: "鞋跟；脚跟", ex: "A low heel distributes weight more evenly than a stiletto.", exCn: "低鞋跟比细高跟更均匀地分散体重。" },
+    { w: "instep", pos: "n.", p: "/ˈɪnstep/", cn: "脚背；鞋面中部", ex: "A tight strap across the instep caused discomfort.", exCn: "横跨脚背的紧带造成了不适。" },
+    { w: "toe", pos: "n.", p: "/təʊ/", cn: "脚趾；鞋头", ex: "A reinforced toe protects the foot from falling objects.", exCn: "加固的鞋头可保护脚趾免受坠物伤害。" },
+    { w: "upper", pos: "n.", p: "/ˈʌpə(r)/", cn: "鞋面；鞋帮", ex: "The leather upper was stitched by hand to the sole.", exCn: "皮革鞋面以手工缝在鞋底上。" },
+    { w: "leather", pos: "n.", p: "/ˈleðə(r)/", cn: "皮革；皮制品", ex: "Vegetable-tanned leather develops a warm sheen with age.", exCn: "植鞣皮革会随岁月形成温润的光泽。" },
+    { w: "hide", pos: "n.", p: "/haɪd/", cn: "兽皮；生皮", ex: "Each animal hide is graded before tanning begins.", exCn: "每张兽皮在鞣制前都要分级。" },
+    { w: "tanning", pos: "n.", p: "/ˈtænɪŋ/", cn: "鞣制；制革工艺", ex: "Tanning converts perishable skin into durable material.", exCn: "鞣制把易腐的生皮变成耐用材料。" },
+    { w: "tanner", pos: "n.", p: "/ˈtænə(r)/", cn: "制革匠；鞣皮工", ex: "The tanner checked the acidity of the soaking bath.", exCn: "制革匠检查了浸泡槽的酸度。" },
+    { w: "cobbler", pos: "n.", p: "/ˈkɒblə(r)/", cn: "修鞋匠；鞋匠", ex: "The cobbler replaced the stitched welt in an afternoon.", exCn: "修鞋匠一个下午就换好了缝制沿条。" },
+    { w: "shoemaker", pos: "n.", p: "/ˈʃuːmeɪkə(r)/", cn: "制鞋匠；制鞋工", ex: "A skilled shoemaker measures each foot individually.", exCn: "技艺娴熟的制鞋匠会逐一测量脚型。" },
+    { w: "last", pos: "n.", p: "/lɑːst/", cn: "鞋楦；制鞋模型", ex: "Every pair is shaped around a wooden last.", exCn: "每双鞋都围绕一只木鞋楦定型。" },
+    { w: "awl", pos: "n.", p: "/ɔːl/", cn: "锥子；鞋匠钻", ex: "The awl made neat holes for the waxed thread.", exCn: "锥子为蜡线钻出整齐的小孔。" },
+    { w: "welt", pos: "n.", p: "/welt/", cn: "沿条；鞋底边缝", ex: "A stitched welt allows the sole to be replaced later.", exCn: "缝制沿条使日后更换鞋底成为可能。" },
+    { w: "strap", pos: "n.", p: "/stræp/", cn: "带子；扣带", ex: "A narrow strap held the sandal firmly in place.", exCn: "一条细带把凉鞋牢牢固定在脚上。" },
+    { w: "buckle", pos: "n.", p: "/ˈbʌkl/", cn: "搭扣；带扣", ex: "The brass buckle corroded after years in the rain.", exCn: "黄铜搭扣在多年雨淋后生锈了。" },
+    { w: "lace", pos: "n.", p: "/leɪs/", cn: "鞋带", ex: "A loose lace can cause a sudden fall on stairs.", exCn: "松开的鞋带可能导致在楼梯上突然摔倒。" },
+    { w: "eyelet", pos: "n.", p: "/ˈaɪlət/", cn: "金属孔眼；鞋带孔", ex: "A broken eyelet makes the shoe difficult to fasten.", exCn: "损坏的鞋带孔让鞋子难以系紧。" },
+    { w: "orthotic", pos: "n.", p: "/ɔːˈθɒtɪk/", cn: "矫形鞋垫；矫形支具", ex: "An orthotic may relieve pain caused by flat feet.", exCn: "矫形鞋垫可能缓解扁平足引起的疼痛。" },
+    { w: "traction", pos: "n.", p: "/ˈtrækʃn/", cn: "抓地力；牵引力", ex: "Deep grooves improve traction on icy pavements.", exCn: "深沟纹能改善结冰路面上的抓地力。" },
+    { w: "cushion", pos: "n.", p: "/ˈkʊʃn/", cn: "缓冲垫；减震层", ex: "A foam cushion absorbs the shock of each footfall.", exCn: "泡沫缓冲垫吸收每一步落地时的冲击。" },
+    { w: "ergonomic", pos: "adj.", p: "/ˌɜːɡəˈnɒmɪk/", cn: "符合人体工学的", ex: "An ergonomic design reduces strain on the joints.", exCn: "符合人体工学的设计能减轻关节负担。" }
   ],
   vocabArticle: {
-    title: "More Than a Keyhole（不止于锁孔）",
-    titleCn: "不止于锁孔",
+    title: "From Hide to Habit（从生皮到日常习惯）",
+    titleCn: "从生皮到日常习惯",
     paras: [
       {
-        en: "A lock promises security, yet its strength begins with humble parts. A gate may rely on a latch and hasp, while a sturdy padlock joins its body to a curved shackle. Behind the keyhole, a narrow keyway guides the key towards pins and a ward. The locksmith who installed the deadbolt explained how each bolt moves, warning that a single worn tumbler can leave an expensive mechanism unreliable.",
-        cn: "锁承诺安全，但它的坚固始于朴素的零件。大门可能依赖门闩与搭扣，而结实的挂锁则把锁体与弯曲锁梁连在一起。锁孔背后，狭窄钥匙槽引导钥匙接近弹子与锁片。安装锁舌的锁匠解释了每根锁舌如何运动，并警告说，哪怕只有一个磨损的弹子，也会让昂贵的机构变得不可靠。"
+        en: "Every boot, sandal and slipper begins with a hide. Through tanning, the tanner turns raw skin into supple leather that resists water and wear. The shoemaker cuts the upper over a wooden last, shaping the instep and toe before the sole is attached. A cobbler uses an awl to pierce the edge, then stitches a welt around the heel, so that broken seams can be repaired rather than discarded.",
+        cn: "每一只靴子、凉鞋与拖鞋都始于一张生皮。经过鞣制，制革匠把生皮变成柔韧、耐水耐磨的皮革。制鞋匠在木鞋楦上裁出鞋面，塑好脚背与鞋头，再接上鞋底。修鞋匠用锥子刺穿边缘，沿鞋跟缝好沿条，使开线的接缝日后可以修补，而不必丢弃。"
       },
       {
-        en: "Modern mechanisms add layers of calculated resistance. A disc must rotate to the right angle, a wafer must rise, and a spool pin may mislead an inexperienced lockpick. Instead of carrying metal, residents can memorise a combination or enter a code at the entrance. These keyless systems record every attempt, although a forgotten password can be as troublesome as a misplaced key.",
-        cn: "现代机构增加了层层精心设计的阻力。锁片必须转到正确角度，叶片弹片必须升起，保险弹子则可能误导缺乏经验的开锁工具。居民不必携带金属钥匙，可以记住密码，或在入口输入代码。这些无钥匙系统会记录每次尝试，不过忘记密码也可能和丢钥匙一样麻烦。"
+        en: "Styles reflect both climate and custom. A wooden clog once protected workers from mud, while a soft moccasin suited quiet indoor life. The polished loafer and the perforated brogue became markers of formal dress, and the canvas sneaker turned sport into everyday wear. A strap and buckle, or a lace drawn through a metal eyelet, keeps the foot secure; even a small eyelet can determine whether the fit holds.",
+        cn: "款式同时反映气候与习俗。木屐曾保护工人免于踩进泥泞，柔软的莫卡辛鞋则适合安静的室内生活。锃亮的乐福鞋与带雕花孔的布洛克鞋成为正装标志，帆布运动鞋则把体育带进日常穿着。皮带与搭扣，或穿过金属鞋带孔的鞋带，让脚部稳固；哪怕一个小小的孔眼，也决定着鞋子是否合脚牢靠。"
       },
       {
-        en: "Language offers a useful analogy. A cryptogram resembles a locked door because outsiders cannot read its ciphertext without the right key. Cryptology, however, seeks different goals from locking a door: it protects information rather than controlling passage. A combination of substitution and arrangement may hide a message, yet analysts can solve the riddle when a pattern reveals itself.",
-        cn: "语言提供了一个有益的类比。密码文像一扇锁住的门，因为局外人没有正确钥匙便读不懂密文。然而，密码学追求的目标不同于给门上锁：它保护信息，而不是控制通道。替换与排列的组合或许能隐藏信息，但当某种规律显露时，分析者就能解开这道难题。"
+        en: "Comfort is a matter of mechanics. A sole with deep traction reduces slipping on wet streets, whereas a soft cushion under the heel absorbs impact during long walks. For people with flat feet, an orthotic can align the arch and relieve pressure on the instep. Designers now seek an ergonomic balance: enough support to protect the toe and ankle, but enough flexibility for the foot to move naturally.",
+        cn: "舒适其实是个力学问题。沟纹深、抓地力强的鞋底能减少湿滑街道上的打滑，而鞋跟下柔软的缓冲垫则在长距离行走时吸收冲击。对扁平足者而言，矫形鞋垫可以调整足弓、减轻脚背压力。如今的设计者追求符合人体工学的平衡：既要有足够支撑保护脚趾与脚踝，也要保留让双脚自然活动的柔韧性。"
       },
       {
-        en: "Good security also requires sensible habits. Leaving a window unlocked defeats the purpose of a keyed lock, just as sharing a code weakens keyless entry. When tenants change, owners may rekey the cylinder instead of buying another lock. Safekeeping of spare keys, regular maintenance and cautious access all matter. The real riddle is not merely how to keep a door shut, but how to make protection compatible with everyday life.",
-        cn: "良好的安全还需要明智的习惯。窗户未上锁会使钥匙锁失去意义，泄露代码也会削弱无钥匙进入。租客更替时，业主可以更换锁芯弹子，而不必另买整把锁。备用钥匙的妥善保管、定期维护以及谨慎授权都很重要。真正的难题不只是如何把门关紧，而是如何让保护与日常生活相兼容。"
+        en: "Although these objects seem ordinary, they encode centuries of practical knowledge. A well-made shoe lets the cobbler's craft outlast fashion, while careless glue and synthetic lining turn a pair into waste within a season. Repairing a welt, replacing a worn heel or reusing leather respects both the wearer and the materials. The next time you tie a lace or step into a brogue, consider the hidden engineering beneath your feet.",
+        cn: "尽管这些物件看似寻常，却凝结着数百年积累的实用知识。做工精良的鞋能让修鞋匠的手艺比流行更耐久，而草率使用的胶水与合成内衬，会让一双鞋在一个季节内沦为垃圾。修补沿条、更换磨损的鞋跟或再利用皮革，既善待穿着者，也善待材料。下次系紧鞋带或穿上布洛克鞋时，不妨想想脚下这套看不见的工程。"
       }
     ]
   },
   grammar: [
     {
-      q: "___ surprised the museum staff was that the antique lock contained several unfamiliar discs.",
-      options: ["That", "What", "Whether", "Where"],
-      answer: 1,
-      explain: "考点：what 引导的主语从句。句首空格在从句中作 contained 的宾语，表示「使博物馆员工惊讶的事情」，须用 What，选 B。What surprised the museum staff was that... 是常见的主系表结构：What...was that... 中 what 既引导主语从句，又在从句内充当句子成分。A 的 That 在从句中不能作宾语，若用于句首则缺少主语从句所缺的成分；C 的 Whether 表示「是否」，同样不能在从句中充当宾语，且「是否使员工惊讶」不合语境；D 的 Where 是地点副词，不能作 contained 的宾语。注意不要把整个主语从句误认为定语从句，因为 surprised 在此为及物动词，后面需要宾语。全句意为：「使博物馆员工惊讶的是，这把古锁内部含有几个陌生的锁片。」"
+      q: "A pair of hand-stitched brogues ___ on display in the museum since last month.",
+      options: ["has been", "have been", "was", "were"],
+      answer: 0,
+      explain: "考点：a pair of + 复数名词作主语时的主谓一致，兼考现在完成时。句子的真正主语中心词是单数名词 pair，而不是介词 of 后的复数名词 brogues，因此谓语动词须用单数，排除 B 的 have been 和 D 的 were。since last month 表示「自上个月以来一直持续到现在」，必须与现在完成时连用，故排除一般过去时的 C 的 was。只有 A 的 has been 同时满足单数一致与完成时要求，选 A。类似地，two pairs of brogues 作主语时才用复数谓语。全句意为：「自上个月起，一双手工缝制的布洛克皮鞋一直在博物馆展出。」"
     },
     {
-      q: "Not until the caretaker checked every window ___ that the side entrance had been left unlocked.",
-      options: ["he realised", "did he realise", "he had realised", "realised he"],
-      answer: 1,
-      explain: "考点：否定词 Not until 置于句首时，主句必须部分倒装。Not until... 本身引导时间状语从句，只有主句需要倒装，所以应将助动词 did 放在主语 he 之前，形成 did he realise，选 B。A 和 C 都是正常语序，违反了句首 Not until 引起的主句倒装要求；D 把实义动词放在主语之前，却没有助动词，属于完全倒装，而实义动词 realize 不能像 be 动词那样直接提前构成所需的倒装。还要注意时态：主句叙述过去发生的事实，用一般过去时 did realise；从句用 had been left 表示在检查之前已经发生的状态，是过去完成时，两者不冲突。全句意为：「直到管理员检查完每一扇窗户，他才意识到侧门一直未上锁。」"
+      q: "The sole is to a shoe ___ the foundation is to a building.",
+      options: ["what", "that", "which", "where"],
+      answer: 0,
+      explain: "考点：固定类比结构 A is to B what C is to D，意为「A 之于 B，犹如 C 之于 D」。what 引导表语从句，同时在从句中充当表语，表示「C 对 D 所起的作用或所处的关系」，即 the foundation is what to a building，故选 A。B 的 that 引导表语从句时只起连接作用、不充当从句成分，而从句 the foundation is ___ to a building 缺少表语；C 的 which 含「哪一个」的选择意义，不能在该固定类比结构中作表语；D 的 where 是地点副词，无法充当表语。掌握这一结构有助于在雅思写作中写出形象的类比句，例如 Reading is to the mind what exercise is to the body。全句意为：「鞋底之于鞋，犹如地基之于建筑。」"
     }
   ]
 };
